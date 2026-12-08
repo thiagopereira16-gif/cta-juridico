@@ -1,33 +1,33 @@
-# Carteira de processos – CTA Empreendimentos Ltda. e Consorcio CCC
+# Carteira de processos – CTA Empreendimentos Ltda. e Consórcio CCC
 
-Atualizado em: 08/12/2026. Fonte: levantamento enviado ao Dr. Pedro em 04/12/2026 e consulta do Projudi de 08/12/2026, 05h12.
+Atualizado em: 08/12/2026. Fontes: levantamento enviado ao Dr. Pedro em 04/12/2026 e consulta ao Projudi em 08/12/2026, às 05h12.
 Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 
-## Prioridade maxima
+## Prioridade máxima
 
-| Processo | Tribunal / orgao | Partes e posicao da CTA | Fase atual | Proxima providencia |
+| Processo | Tribunal / órgão | Partes e posição da CTA | Fase atual | Próxima providência |
 |---|---|---|---|---|
-| MS 0176307-74.2026.8.16.0000 | TJPR – Orgao Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | A confirmar se e o MS da CTA contra o Conselheiro Relator do TCE-PR | Distribuido em 07/12/2026; concluso para despacho inicial; liminar pendente | Monitorar a decisao liminar; atender emenda no mesmo dia |
+| MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | A confirmar se é o MS da CTA contra o Conselheiro Relator do TCE-PR | Distribuído em 07/12/2026; concluso para despacho inicial; liminar pendente | Monitorar a decisão liminar; atender eventual emenda no mesmo dia |
 
-## Movimentacao recente (04/11 a 04/12/2026)
+## Movimentação recente (04/11 a 04/12/2026)
 
-| Processo | Tribunal / orgao | Partes e posicao da CTA | Situacao | Providencia |
+| Processo | Tribunal / órgão | Partes e posição da CTA | Situação | Providência |
 |---|---|---|---|---|
-| 5002708-66.2022.8.24.0019 | TJSC – 2a Vara Civel de Concordia | Re (cadastrada como "CTA Empreendimentos EIRELI"); adv. Julia D'Affonseca Barreiros (OAB/BA 40.196) e Hugo Valverde Melo (OAB/BA 22.737) | Publicacao em 13/11/2026, teor nao identificado | Verificar teor; eventual prazo de 15 dias uteis venceria em 07/12/2026 |
-| 0000301-83.2026.5.05.0029 | TRT5 – 29a VT de Salvador | Reclamante: Antonio Marinho Nunes Neto | Duas publicacoes em 05/11/2026, teor nao identificado | Verificar teor e situacao |
-| 6000355-06.2026.8.16.0088 | TJPR – Vara da Fazenda Publica de Guaratuba | Impetrante Transresiduos Ambiental S/A; CTA litisconsorte passiva | Sentenca de 13/11/2026: extinto sem merito por desistencia; cessou a suspensao da Concorrencia Presencial 10/2026 | Verificar transito em julgado |
+| 5002708-66.2022.8.24.0019 | TJSC – 2ª Vara Cível de Concórdia | Ré (cadastrada como "CTA Empreendimentos EIRELI"); advs. Júlia D'Affonsêca Barreiros (OAB/BA 40.196) e Hugo Valverde Melo (OAB/BA 22.737) | Publicação em 13/11/2026, teor não identificado | Verificar o teor; eventual prazo de 15 dias úteis venceria em 07/12/2026 |
+| 0000301-83.2026.5.05.0029 | TRT5 – 29ª Vara do Trabalho de Salvador | Reclamante: Antonio Marinho Nunes Neto | Duas publicações em 05/11/2026, teor não identificado | Verificar o teor e a situação |
+| 6000355-06.2026.8.16.0088 | TJPR – Vara da Fazenda Pública de Guaratuba | Impetrante Transresíduos Ambiental S/A; CTA litisconsorte passiva | Sentença de 13/11/2026: extinção sem mérito por desistência; cessou a suspensão da Concorrência Presencial nº 10/2026 | Verificar o trânsito em julgado |
 
 ## A verificar
 
-| Processo | Tribunal | Observacao |
+| Processo | Tribunal | Observação |
 |---|---|---|
-| 6000490-18.2026.8.16.0088 | TJPR – Guaratuba | MS Transresiduos x Prefeito; CTA litisconsorte passiva; liminar indeferida em 29/10/2026 |
-| 6000371-57.2026.8.16.0088 | TJPR – Guaratuba | Confirmar se a CTA integra a relacao processual |
-| AI 6000150-47.2026.8.16.0000 | TJPR | Confirmar se a CTA integra a relacao processual |
-| 0020082-48.2025.8.05.0103 | TJBA | CTA no polo passivo; confirmar situacao |
+| 6000490-18.2026.8.16.0088 | TJPR – Guaratuba | MS Transresíduos x Prefeito; CTA litisconsorte passiva; liminar indeferida em 29/10/2026 |
+| 6000371-57.2026.8.16.0088 | TJPR – Guaratuba | Confirmar se a CTA integra a relação processual |
+| AI 6000150-47.2026.8.16.0000 | TJPR | Confirmar se a CTA integra a relação processual |
+| 0020082-48.2025.8.05.0103 | TJBA | CTA no polo passivo; confirmar a situação atual |
 
-## Pendencias gerais
+## Pendências gerais
 
-- O monitoramento de publicacoes usa apenas "CTA EMPREENDIMENTOS EIRELI"; incluir "CTA EMPREENDIMENTOS LTDA" e o CNPJ.
-- Certidoes de distribuicao civel de 1o e 2o graus: TJBA, TJES, TJPR, TJSC, TJSP.
-- Consultar o Domicilio Judicial Eletronico da CTA.
+- O monitoramento de publicações usa apenas "CTA EMPREENDIMENTOS EIRELI"; incluir "CTA EMPREENDIMENTOS LTDA" e o CNPJ.
+- Certidões de distribuição cível de 1º e 2º graus: TJBA, TJES, TJPR, TJSC e TJSP.
+- Consultar o Domicílio Judicial Eletrônico da CTA.

@@ -1,9 +1,9 @@
-# CTA Juridico – instrucoes do repositorio
+# CTA Jurídico – instruções do repositório
 
-Repositorio de apoio juridico da CTA Empreendimentos Ltda. (CNPJ 08.366.615/0001-48) e do Consorcio CCC (CNPJ 61.606.867/0001-80). Responsavel: Thiago Nunes Pereira, Diretor Comercial.
+Repositório de apoio jurídico da CTA Empreendimentos Ltda. (CNPJ 08.366.615/0001-48) e do Consórcio CCC (CNPJ 61.606.867/0001-80). Responsável: Thiago Nunes Pereira, Diretor Comercial.
 
-- Responder sempre em portugues do Brasil, linguagem formal e juridica, sem emojis.
-- Para analises e pecas juridicas, usar o agente `advogado-senior` (.claude/agents/advogado-senior.md).
-- Antes de tratar de qualquer processo, ler `carteira/processos.md` e atualiza-lo ao final quando houver movimentacao nova.
-- Citacoes de lei e jurisprudencia: preferir as ja conferidas em `jurisprudencia/base-verificada.md`; nova citacao so entra ali depois de confirmada em fonte primaria.
-- Pecas em .docx; modelos em `modelos/`. Dados ausentes ficam como [PREENCHER].
+- Responder sempre em português do Brasil, em linguagem formal e jurídica, sem emojis.
+- Para análises e peças jurídicas, usar o agente `advogado-senior` (.claude/agents/advogado-senior.md).
+- Antes de tratar de qualquer processo, ler `carteira/processos.md` e atualizá-lo ao final, sempre que houver movimentação nova.
+- Citações de lei e jurisprudência: preferir as já conferidas em `jurisprudencia/base-verificada.md`; nova citação só entra ali depois de confirmada em fonte primária.
+- Peças em .docx; modelos em `modelos/`. Dados ausentes ficam como [PREENCHER].

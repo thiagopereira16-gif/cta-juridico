@@ -1,7 +1,7 @@
-# Base de jurisprudencia e dispositivos verificados
+# Base de jurisprudência e dispositivos verificados
 
-Regra: so entra aqui o que tiver sido conferido em fonte primaria. Indicar a fonte e a data da conferencia.
+Regra: só entra aqui o que tiver sido conferido em fonte primária. Indicar a fonte e a data da conferência.
 
-| Referencia | Teor resumido | Fonte | Conferido em |
+| Referência | Teor resumido | Fonte | Conferido em |
 |---|---|---|---|
 | [PREENCHER] | | | |

@@ -7,7 +7,7 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 
 | Processo | Tribunal / órgão | Partes e posição da CTA | Fase atual | Próxima providência |
 |---|---|---|---|---|
-| MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | A confirmar se é o MS da CTA contra o Conselheiro Relator do TCE-PR | Distribuído em 07/12/2026; concluso para despacho inicial; liminar pendente | Monitorar a decisão liminar; atender eventual emenda no mesmo dia |
+| MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | Impetrante: CTA; impetrados: Conselheiro Relator e Presidente do TCE-PR; litisconsorte: Transresíduos. Objeto: inabilitação da CTA nos Lotes 01 e 02 da Concorrência 10/2026 de Guaratuba (Despacho 1622/26, homologado pelo Acórdão 3179/2026) | Despacho de 08/12/2026 (mov. 14.1): determinada emenda/complementação em 48 horas, sob pena de apreciação da liminar sem os dados; ofício ao Município no mesmo prazo | Responder itens III-a a III-d (contrato da Dispensa 30/2026; tutela na ação 6000339-52.2026.8.16.0088; fase da concorrência; íntegra dos processos TCE 565579/26 e 577585/26 e Acórdão 3179/2026); recolher custas pendentes |
 
 ## Movimentação recente (04/11 a 04/12/2026)
 
@@ -21,6 +21,8 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 
 | Processo | Tribunal | Observação |
 |---|---|---|
+| 6000952-45.2026 (TJPR) | TJPR | Monitorado em outra sessão; ainda sem registro no DataJud em 08/12/2026 |
+| 6000339-52.2026.8.16.0088 | TJPR – Guaratuba | Ação cominatória com tutela de urgência para manutenção do serviço pela atual prestadora (60 dias); situação a informar no MS |
 | 6000490-18.2026.8.16.0088 | TJPR – Guaratuba | MS Transresíduos x Prefeito; CTA litisconsorte passiva; liminar indeferida em 29/10/2026 |
 | 6000371-57.2026.8.16.0088 | TJPR – Guaratuba | Confirmar se a CTA integra a relação processual. DataJud: MS ajuizado em 24/09/2026; concluso para julgamento em 03/11/2026 (sentença iminente) |
 | AI 6000150-47.2026.8.16.0000 | TJPR | Confirmar se a CTA integra a relação processual |

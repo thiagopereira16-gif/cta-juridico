@@ -1,6 +1,6 @@
 # Carteira de processos – CTA Empreendimentos Ltda. e Consórcio CCC
 
-Atualizado em: 08/12/2026. Fontes: levantamento enviado ao Dr. Pedro em 04/12/2026 e consulta ao Projudi em 08/12/2026, às 05h12.
+Atualizado em: 09/12/2026 (inclusão do processo DNIT 50605.000897/2026-88). Fontes: levantamento enviado ao Dr. Pedro em 04/12/2026 e consulta ao Projudi em 08/12/2026, às 05h12.
 Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 
 ## Prioridade máxima
@@ -8,6 +8,8 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 | Processo | Tribunal / órgão | Partes e posição da CTA | Fase atual | Próxima providência |
 |---|---|---|---|---|
 | MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | Impetrante: CTA; impetrados: Conselheiro Relator e Presidente do TCE-PR; litisconsorte: Transresíduos. Objeto: inabilitação da CTA nos Lotes 01 e 02 da Concorrência 10/2026 de Guaratuba (Despacho 1622/26, homologado pelo Acórdão 3179/2026) | Despacho de 08/12/2026 (mov. 14.1): determinada emenda/complementação em 48 horas, sob pena de apreciação da liminar sem os dados; ofício ao Município no mesmo prazo | Responder itens III-a a III-d (contrato da Dispensa 30/2026; tutela na ação 6000339-52.2026.8.16.0088; fase da concorrência; íntegra dos processos TCE 565579/26 e 577585/26 e Acórdão 3179/2026); recolher custas pendentes |
+
+| Processo SEI 50605.000897/2026-88 | DNIT – SR/BA, Unidade Local de Jequié (Contrato 05 00747/2025, BR-116/BA, km 499,10–609,10) | Contratada: CTA | Nota Técnica 27/2026 (17/11/2026) propõe a extinção unilateral do contrato (arts. 137, I e II, e 138, I, da Lei 14.133/2021), alegando abandono do tapa-buraco; cita os PAAR 50605.002284/2026-85 e 50605.004492/2026-19 | Verificar se houve notificação formal para defesa e o prazo. A 12ª Medição (nov/2026), montada em 09/12/2026, traz relatório fotográfico com execução em 03, 09, 16, 24, 25 e 30/11, utilizável como contraprova. BMS 11 (out/2026, Rev. 02, R$ 79.342,33) recebida em 09/12/2026 e usada como base; BM 11 já protocolada; erro de DMT nas linhas 997 e 1004 a 1007 (1.295,745 t·km, R$ 997,72 a PI, a maior) compensado na BMS 12 em linhas de correção, declaradas no ofício |
 
 ## Movimentação recente (04/11 a 04/12/2026)
 

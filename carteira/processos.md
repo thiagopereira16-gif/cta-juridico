@@ -1,13 +1,15 @@
 # Carteira de processos – CTA Empreendimentos Ltda. e Consórcio CCC
 
-Atualizado em: 08/12/2026. Fontes: levantamento enviado ao Dr. Pedro em 04/12/2026 e consulta ao Projudi em 08/12/2026, às 05h12.
+Atualizado em: 10/12/2026. Fontes: levantamento enviado ao Dr. Pedro em 04/12/2026 e consulta ao Projudi em 08/12/2026, às 05h12.
 Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 
 ## Prioridade máxima
 
 | Processo | Tribunal / órgão | Partes e posição da CTA | Fase atual | Próxima providência |
 |---|---|---|---|---|
-| MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | Impetrante: CTA; impetrados: Conselheiro Relator e Presidente do TCE-PR; litisconsorte: Transresíduos. Objeto: inabilitação da CTA nos Lotes 01 e 02 da Concorrência 10/2026 de Guaratuba (Despacho 1622/26, homologado pelo Acórdão 3179/2026) | Despacho de 08/12/2026 (mov. 14.1): determinada emenda/complementação em 48 horas, sob pena de apreciação da liminar sem os dados; ofício ao Município no mesmo prazo | Responder itens III-a a III-d (contrato da Dispensa 30/2026; tutela na ação 6000339-52.2026.8.16.0088; fase da concorrência; íntegra dos processos TCE 565579/26 e 577585/26 e Acórdão 3179/2026); recolher custas pendentes |
+| MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | Impetrante: CTA; impetrados: Conselheiro Relator e Presidente do TCE-PR; litisconsorte: Transresíduos. Objeto: inabilitação da CTA nos Lotes 01 e 02 da Concorrência 10/2026 de Guaratuba (Despacho 1622/26, homologado pelo Acórdão 3179/2026) | Despacho de 08/12/2026 (mov. 14.1): determinada emenda/complementação em 48 horas, sob pena de apreciação da liminar sem os dados; ofício ao Município no mesmo prazo | Em 07/12/2026 a Transresíduos foi declarada vencedora do Lote 01 (R$ 18.652.541,21); adjudicação e homologação após a decisão sobre a petição da CTA, prevista até 17/12/2026. Petição da CTA ao Município: prazo até 23h59 de 10/12/2026. Resposta ao despacho (v2) em pecas/. Itens pendentes: responder III-a a III-d (contrato da Dispensa 30/2026; tutela na ação 6000339-52.2026.8.16.0088; fase da concorrência; íntegra dos processos TCE 565579/26 e 577585/26 e Acórdão 3179/2026); recolher custas pendentes |
+
+| 8001493-87.2024.8.05.0269 | TJBA – Vara dos Feitos de Rel. de Cons., Cív. e Comerciais de Uruçuca (Juiz Daniel Álvaro Ramos) | Autora: CTA (ação de cobrança, subempreitada, valor da causa R$ 1.587.684,46); réus: Consórcio TCR 10, China Railway No. 10 Engineering Construtora do Brasil, TIISA, Bahia Ferrovias e Bahia Mineração (esta não mencionada no despacho); advs. Júlia Daffonsêca Barreiros e Hugo Valverde Melo | Despacho de 09/12/2026 (ID 593074282): indeferida a prova oral do Consórcio TCR 10; prazo comum de 10 dias aos réus sobre os documentos dos IDs 498230022, 500784653 e 500784654; depois, conclusos para sentença | Sem prazo para a CTA. Acompanhar as manifestações dos réus; confirmar a situação processual da Bahia Mineração |
 
 ## Movimentação recente (04/11 a 04/12/2026)
 

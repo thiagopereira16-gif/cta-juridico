@@ -1,7 +1,7 @@
 KIT DE PROTOCOLO - MS 0176307-74.2026.8.16.0000 (TJPR - Orgao Especial) - resposta ao despacho mov. 14.1
 
 PRONTOS:
-00 - Peticao (minuta v4; preencher campos amarelos no .docx em pecas/, assinar e gerar PDF final)
+00 - Peticao (minuta v5; preencher campos amarelos no .docx em pecas/, assinar e gerar PDF final)
 Doc 01 - Contrato 502/2026 + Oficio 527/2026 com OS 01/2026
 Doc 02 - Comunicacoes da CTA de 10/11 e 17/11/2026
 Doc 03 - Defesa previa PA 44143/2026 (conferir se e a versao protocolada)

@@ -7,16 +7,21 @@
 <meta name="description" content="Política de privacidade.">
 <meta property="og:title" content="Política de privacidade | Dra. Lays Reis">
 <meta property="og:description" content="Política de privacidade.">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#1f5f5b">
+
+<meta name="theme-color" content="#24174a">
+
 
 <link rel="stylesheet" href="../static/style.css">
+<link rel="preload" href="../static/fonts/great-vibes.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../static/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 
 </head>
 <body>
 
 <header class="topo"><div class="wrap"><a class="marca" href="../"><strong>Dra. Lays Reis</strong>
-<span>MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA · CRM-BA <span class="pendente">[PREENCHER: número do CRM-BA]</span></span></a></div></header>
+<span>MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA · CRM-BA 36245</span></a></div></header>
 <main><section><div class="wrap" style="max-width:780px">
 <h1>Política de privacidade</h1>
 <p><strong>Responsável pelo tratamento dos dados:</strong> <span class="pendente">[PREENCHER: nome ou razão social,
@@ -35,5 +40,16 @@ agendar e organizar o atendimento. Não enviamos mensagens promocionais sem a su
 consentimento, nos termos do art. 18 da Lei 13.709/2018 (LGPD), pelo contato indicado acima.</p>
 <p><a href="../">Voltar ao site</a></p>
 </div></section></main>
+<script>window.ROBO = {"wa": "5577981043392", "nome": "Dra. Lays Reis", "foto": "../static/img/dra-lays-reis.jpg", "faqs": [{"p": "Onde é o consultório?", "r": "Av. Jorge Teixeira, 29 – Candeias, 6º andar – Sala 607, Vitória da Conquista/BA."}, {"p": "Atende plano de saúde?", "r": "Planos de saúde e atendimento particular. Consulte pelo WhatsApp os planos aceitos."}, {"p": "Quais os horários?", "r": "Essa informação será confirmada pelo WhatsApp."}, {"p": "Quanto tempo dura a consulta?", "r": "Essa informação será confirmada pelo WhatsApp."}, {"p": "O que levar na primeira consulta?", "r": "Documento com foto, carteirinha do plano (se houver), todos os remédios em uso ou as receitas, exames recentes e, se possível, um acompanhante que conheça a rotina do paciente."}, {"p": "Atende em casa?", "r": "Essa informação será confirmada pelo WhatsApp."}, {"p": "É uma emergência", "r": "Em caso de emergência, não aguarde: ligue 192 (SAMU) ou procure o pronto-atendimento mais próximo."}]};</script><script src="../static/robo.js" defer></script>
+<script>
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var alvos = document.querySelectorAll('.item, .lista-check li, details, section h2, .sinais li');
+  var obs = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -40px 0px' });
+  alvos.forEach(function (el, i) { el.classList.add('revelar'); el.style.transitionDelay = (i % 4) * 70 + 'ms'; obs.observe(el); });
+})();
+</script>
 </body>
 </html>

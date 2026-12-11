@@ -6,15 +6,15 @@ Fonte única de dados do agente `marketing-clinica-geriatrica`. Campos não pree
 
 - Nome fantasia: [PREENCHER]
 - Razão social e CNPJ: [PREENCHER]
-- Endereço completo: [PREENCHER]
-- Telefone e WhatsApp: [PREENCHER]
+- Endereço de atendimento: Av. Jorge Teixeira, 29, Candeias, 6º andar, sala 607, Vitória da Conquista/BA
+- WhatsApp profissional da médica: (77) 98104-3392 (WhatsApp Business)
 - Site e redes sociais existentes: [PREENCHER]
 - Situação: [PREENCHER: em implantação / em funcionamento desde ...]
 
 ## Médica de atendimento
 
 - Nome profissional: Dra. Lays Reis
-- CRM-BA: [PREENCHER]
+- CRM-BA: 36245
 - Nome civil: Lays Santana Reis Nunes (conferir o nome de registro no CRM)
 - Título de especialista em geriatria com RQE: não
 - Pós-graduação lato sensu em Geriatria, 360 h, Faculdade Israelita de Ciências da Saúde Albert Einstein, 01/09/2025 a 31/08/2026 (declaração de conclusão de 12/11/2026; certificado em emissão). Disciplinas: avaliação global do idoso, gestão do idoso, manejo de comorbidades no idoso, síndromes geriátricas.
@@ -22,7 +22,7 @@ Fonte única de dados do agente `marketing-clinica-geriatrica`. Campos não pree
 - Forma obrigatória de divulgação: "MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA".
 - Restrição: não aparece no Instagram (sem foto, vídeo ou voz).
 - Autoriza o uso do nome, CRM e RQE nos anúncios e nas peças: [PREENCHER: sim / não]
-- Autoriza foto no site: [PREENCHER: sim / não]
+- Autoriza foto no site: fotos fornecidas por Thiago em 11/12/2026 para o site (confirmar com a médica)
 - Autoriza foto no Google Perfil da Empresa: [PREENCHER: sim / não]
 - Autoriza foto ou vídeo em outros canais (Facebook, impressos): [PREENCHER]
 - Revisa e aprova as peças com conteúdo médico: [PREENCHER: sim / quem revisa]

@@ -9,6 +9,7 @@ Uso:
 import html
 import json
 import re
+import datetime
 import shutil
 import sys
 from pathlib import Path
@@ -95,7 +96,7 @@ DOMINIO = CFG.get("dominio", "").rstrip("/")
 
 
 def botao(origem, texto="Agendar pelo WhatsApp", classe="btn btn-zap"):
-    return (f'<a class="{classe}" data-zap data-origem="{origem}" href="{link_wa(origem)}" '
+    return (f'<a class="{classe}" data-zap data-robo data-origem="{origem}" href="{link_wa(origem)}" '
             f'target="_blank" rel="noopener">{ICONE_ZAP}<span>{texto}</span></a>')
 
 
@@ -149,8 +150,22 @@ def rastreamento():
 </script>"""
 
 
-def pagina(titulo, descricao, corpo, raiz="", extra_head=""):
-    canon = f'<link rel="canonical" href="{DOMINIO}/">' if DOMINIO and not raiz else ""
+def pagina(titulo, descricao, corpo, raiz="", extra_head="", caminho=None, robo=True):
+    canon = f'<link rel="canonical" href="{DOMINIO}/{caminho}">' if DOMINIO and caminho is not None else ""
+    verif = CFG.get("google_site_verification", "").strip()
+    verif = f'<meta name="google-site-verification" content="{html.escape(verif)}">' if verif else ""
+    foto_og = CFG.get("foto_principal", "")
+    og_img = f'<meta property="og:image" content="{DOMINIO}/static/img/{foto_og}">' if DOMINIO and foto_og else ""
+    robo_js = ""
+    if robo:
+        conf = {
+            "wa": WA or "",
+            "nome": CFG["medica_nome"],
+            "foto": f"{raiz}static/img/{CFG.get('foto_principal', '')}",
+            "faqs": [{"p": p, "r": html.escape(r)} for p, r in faqs_robo()],
+        }
+        robo_js = (f'<script>window.ROBO = {json.dumps(conf, ensure_ascii=False)};</script>'
+                   f'<script src="{raiz}static/robo.js" defer></script>')
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -160,17 +175,191 @@ def pagina(titulo, descricao, corpo, raiz="", extra_head=""):
 <meta name="description" content="{descricao}">
 <meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{descricao}">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#1f5f5b">
+{og_img}
+<meta name="theme-color" content="#24174a">
+{verif}
 {canon}
 <link rel="stylesheet" href="{raiz}static/style.css">
+<link rel="preload" href="{raiz}static/fonts/great-vibes.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{raiz}static/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 {extra_head}
 </head>
 <body>
 {corpo}
+{robo_js}
+<script>
+(function () {{
+  if (!('IntersectionObserver' in window)) return;
+  var alvos = document.querySelectorAll('.item, .lista-check li, details, section h2, .sinais li');
+  var obs = new IntersectionObserver(function (es) {{
+    es.forEach(function (e) {{ if (e.isIntersecting) {{ e.target.classList.add('visivel'); obs.unobserve(e.target); }} }});
+  }}, {{ rootMargin: '0px 0px -40px 0px' }});
+  alvos.forEach(function (el, i) {{ el.classList.add('revelar'); el.style.transitionDelay = (i % 4) * 70 + 'ms'; obs.observe(el); }});
+}})();
+</script>
 </body>
 </html>
 """
+
+
+def faqs_robo():
+    def val(k):
+        x = CFG.get(k, "")
+        return "Essa informação será confirmada pelo WhatsApp." if pend(x) else x
+    return [
+        ("Onde é o consultório?", f"{val('endereco')}, {val('local_nome')}, {CFG['cidade']}."),
+        ("Atende plano de saúde?", val("convenios")),
+        ("Quais os horários?", val("horarios")),
+        ("Quanto tempo dura a consulta?", val("duracao_consulta")),
+        ("O que levar na primeira consulta?", "Documento com foto, carteirinha do plano (se houver), todos os remédios em uso "
+         "ou as receitas, exames recentes e, se possível, um acompanhante que conheça a rotina do paciente."),
+        ("Atende em casa?", val("atende_domicilio")),
+        ("É uma emergência", "Em caso de emergência, não aguarde: ligue 192 (SAMU) ou procure o pronto-atendimento mais próximo."),
+    ]
+
+
+# ---------------------------------------------------------------- conteúdos
+def carregar_posts():
+    import yaml
+    import markdown
+    hoje = datetime.date.today()
+    posts = []
+    for arq in sorted((RAIZ / "conteudos").glob("*.md")):
+        bruto = arq.read_text(encoding="utf-8")
+        _, fm, corpo = bruto.split("---", 2)
+        meta = yaml.safe_load(fm)
+        data = meta["data"] if isinstance(meta["data"], datetime.date) else datetime.date.fromisoformat(str(meta["data"]))
+        if data > hoje:
+            continue  # agendado: só publica na data
+        meta["data"] = data
+        meta["slug"] = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", arq.stem)
+        meta["html"] = markdown.markdown(corpo, extensions=["extra"])
+        posts.append(meta)
+    posts.sort(key=lambda p: (p["data"], p["slug"]), reverse=True)
+    return posts
+
+
+def data_br(d):
+    meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+             "setembro", "outubro", "novembro", "dezembro"]
+    return f"{d.day} de {meses[d.month - 1]} de {d.year}"
+
+
+def cartao_post(p, raiz):
+    return (f'<a class="item card-post" data-cat="{html.escape(p["categoria"])}" href="{raiz}conteudos/{p["slug"]}/">'
+            f'<span class="cat">{html.escape(p["categoria"])}</span><h3>{html.escape(p["titulo"])}</h3>'
+            f'<p>{html.escape(p["resumo"])}</p><time datetime="{p["data"]}">{data_br(p["data"])}</time></a>')
+
+
+def topo(raiz):
+    return f"""<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="wrap">
+  <a class="marca" href="{raiz or './'}"><strong class="assinatura">{NOME}</strong><span>Médica · {REGISTRO}</span></a>
+  <nav class="menu" aria-label="Seções"><a href="{raiz}#atendimento">Atendimento</a><a href="{raiz}conteudos/">Conteúdos</a>
+  <a href="{raiz}#sobre">A médica</a><a href="{raiz}#onde">Onde</a></nav>
+  <a class="btn btn-zap" href="{link_wa('site')}" data-robo>{ICONE_ZAP}<span>Fale comigo</span></a>
+</div></header>"""
+
+
+def rodape(raiz):
+    return f"""<footer><div class="wrap">
+  <div><strong>{NOME}</strong> · {TITULO} · {REGISTRO}</div>
+  <div>{v('local_nome')} · {v('endereco')} · {html.escape(CFG['cidade'])}</div>
+  <div class="aviso">As informações deste site têm caráter informativo e não substituem a consulta médica.
+  Em caso de emergência, ligue 192 (SAMU).</div>
+  <div><a href="{raiz}conteudos/">Conteúdos</a> · <a href="{raiz}privacidade/">Política de privacidade</a></div>
+</div></footer>"""
+
+
+def chamada_robo(raiz):
+    return f"""<aside class="chamada-robo"><img src="{raiz}static/img/{CFG.get('foto_principal', '')}" alt="">
+  <div><strong>Ficou com alguma dúvida?</strong><br>Converse com a assistente e fale direto com a {NOME} pelo WhatsApp.</div>
+  <a class="btn btn-zap" href="{link_wa('site')}" data-robo>{ICONE_ZAP}<span>Conversar agora</span></a></aside>"""
+
+
+def pagina_conteudos(posts):
+    raiz = "../"
+    cats = sorted({p["categoria"] for p in posts})
+    filtros = '<button type="button" aria-pressed="true" data-f="">Todos</button>' + "".join(
+        f'<button type="button" aria-pressed="false" data-f="{html.escape(c)}">{html.escape(c)}</button>' for c in cats)
+    cards = "\n".join(cartao_post(p, raiz) for p in posts)
+    corpo = f"""{topo(raiz)}
+<main id="conteudo"><section><div class="wrap">
+  <h1>Conteúdos sobre saúde da pessoa idosa</h1>
+  <p class="intro">Pesquisas, curiosidades e respostas às dúvidas mais frequentes de pacientes e familiares,
+  com referências científicas. Novos conteúdos toda semana.</p>
+  <div class="filtros" role="group" aria-label="Filtrar por tema">{filtros}</div>
+  <div class="grade" id="lista">{cards}</div>
+  {chamada_robo(raiz)}
+</div></section></main>
+{rodape(raiz)}
+<script>
+document.querySelectorAll('.filtros button').forEach(function (b) {{
+  b.onclick = function () {{
+    document.querySelectorAll('.filtros button').forEach(function (x) {{ x.setAttribute('aria-pressed', x === b); }});
+    document.querySelectorAll('#lista .card-post').forEach(function (c) {{
+      c.style.display = !b.dataset.f || c.dataset.cat === b.dataset.f ? '' : 'none';
+    }});
+  }};
+}});
+</script>
+{rastreamento()}"""
+    return pagina(f"Conteúdos sobre saúde do idoso | {NOME}",
+                  "Dúvidas frequentes, pesquisas e curiosidades sobre a saúde da pessoa idosa, com referências científicas.",
+                  corpo, raiz=raiz, caminho="conteudos/")
+
+
+def pagina_post(p):
+    raiz = "../../"
+    refs = "".join(f'<li>{html.escape(r["texto"])} <a href="{html.escape(r["url"])}" target="_blank" rel="noopener">Acessar</a></li>'
+                   for r in p.get("referencias", []))
+    faq = p.get("faq") or []
+    faq_html = "".join(f"<details><summary>{html.escape(q['p'])}</summary><p>{html.escape(q['r'])}</p></details>" for q in faq)
+    revisao = (f"Revisado pela {NOME} em {data_br(p['revisado_em'])}." if p.get("revisado_em")
+               else f"Conteúdo informativo. Responsável técnica: {NOME}, {TITULO}, {REGISTRO}.")
+    schema = [{
+        "@context": "https://schema.org", "@type": "MedicalWebPage", "headline": p["titulo"],
+        "description": p["resumo"], "datePublished": str(p["data"]), "inLanguage": "pt-BR",
+        "keywords": ", ".join(p.get("palavras_chave", [])),
+        "publisher": {"@type": "Person", "name": CFG["medica_nome"]},
+        "citation": [r["url"] for r in p.get("referencias", [])],
+    }]
+    if faq:
+        schema.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["p"], "acceptedAnswer": {"@type": "Answer", "text": q["r"]}} for q in faq]})
+    head = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in schema)
+    outros = [x for x in POSTS if x["slug"] != p["slug"]][:3]
+    corpo = f"""{topo(raiz)}
+<main id="conteudo"><section><div class="wrap artigo">
+  <p class="meta"><a href="../">Conteúdos</a> · {html.escape(p['categoria'])} · <time datetime="{p['data']}">{data_br(p['data'])}</time></p>
+  <h1>{html.escape(p['titulo'])}</h1>
+  <p class="intro">{html.escape(p['resumo'])}</p>
+  {p['html']}
+  {('<h2>Perguntas frequentes</h2>' + faq_html) if faq else ''}
+  {chamada_robo(raiz)}
+  <div class="referencias"><strong>Referências</strong><ol>{refs}</ol>
+  <p>{revisao} Este conteúdo não substitui a consulta médica.</p></div>
+</div></section>
+{('<section class="alt"><div class="wrap"><h2>Leia também</h2><div class="grade">' + ''.join(cartao_post(x, raiz) for x in outros) + '</div></div></section>') if outros else ''}
+</main>
+{rodape(raiz)}
+{rastreamento()}"""
+    return pagina(f"{p['titulo']} | {NOME}", html.escape(p["resumo"]), corpo, raiz=raiz,
+                  extra_head=head, caminho=f"conteudos/{p['slug']}/")
+
+
+POSTS = []
+
+
+def foto(chave, classe, eager=False, raiz=""):
+    arq = CFG.get(chave, "").strip()
+    if not arq:
+        return ""
+    carga = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<div class="{classe}"><img src="{raiz}static/img/{html.escape(arq)}" '
+            f'alt="{NOME}, médica" {carga}></div>')
 
 
 def site():
@@ -181,12 +370,30 @@ def site():
     if any(pend(f) for f in CFG.get("formacao", [])):
         pendencias.append("formacao")
     mapa = "https://www.google.com/maps/search/?api=1&query=" + quote(
-        f"{CFG.get('local_nome', '')} {CFG.get('endereco', '')} {CFG['cidade']}")
-    titulo_pag = (f"{NOME} – Médica | Atendimento ao idoso em Vitória da Conquista")
-    descricao = ("Consultas com tempo para ouvir o paciente idoso e a família, revisar medicamentos e "
-                 "organizar o acompanhamento. Vitória da Conquista/BA. Agende pelo WhatsApp.")
+        f"{CFG.get('endereco', '')} {CFG['cidade']}")
+    foto_hero = foto("foto_principal", "foto-hero", eager=True)
+    if foto_hero:
+        chips = ('<a class="chip chip-1" href="#" data-robo><span class="ponto"></span><span>Agende pelo WhatsApp'
+                 '<small>Converse direto com a médica</small></span></a>'
+                 '<div class="chip chip-2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+                 'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/>'
+                 '<path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span>Pós-graduação em Geriatria'
+                 '<small>Albert Einstein · NÃO ESPECIALISTA</small></span></div>')
+        foto_hero = foto_hero[:-len("</div>")] + chips + "</div>"
+    foto_sobre = foto("foto_sobre", "foto-sobre") or f'<div class="monograma" aria-hidden="true">{INICIAIS}</div>'
+    titulo_pag = f"{NOME} | Médica – Saúde do Idoso em Vitória da Conquista"
+    recentes = ""
+    if POSTS:
+        recentes = ('<section id="conteudos-recentes"><div class="wrap"><span class="eyebrow">Novidades toda semana</span><h2>Conteúdos recentes</h2>'
+                    '<p class="intro">Pesquisas, curiosidades e dúvidas frequentes sobre a saúde da pessoa idosa.</p>'
+                    '<div class="grade">' + "".join(cartao_post(p, "") for p in POSTS[:3]) +
+                    '</div><div class="acoes"><a class="btn btn-borda" href="conteudos/">Ver todos os conteúdos</a></div></div></section>')
+    descricao = (f"{CFG['medica_nome']}, médica com pós-graduação em Geriatria (não especialista), atende pessoas idosas "
+                 "em Vitória da Conquista/BA. Avaliação global, revisão de medicamentos e acompanhamento. Fale pelo WhatsApp.")
     schema = {
         "@context": "https://schema.org", "@type": "Physician", "name": CFG["medica_nome"],
+        "telephone": ("+" + WA) if WA else "", "description": TITULO.replace("–", "-"),
+        "image": (DOMINIO + "/static/img/" + CFG.get("foto_principal", "")) if DOMINIO else "",
         "address": {"@type": "PostalAddress", "streetAddress": CFG.get("endereco", ""),
                     "addressLocality": "Vitória da Conquista", "addressRegion": "BA", "addressCountry": "BR"},
     }
@@ -197,39 +404,38 @@ def site():
     head = f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
 
     corpo = f"""
-<a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo"><div class="wrap">
-  <a class="marca" href="./"><strong>{NOME}</strong><span>Médica · {REGISTRO}</span></a>
-  <nav class="menu" aria-label="Seções"><a href="#atendimento">Atendimento</a><a href="#temas">Temas</a>
-  <a href="#sobre">A médica</a><a href="#onde">Onde</a></nav>
-  {botao('site', 'Agendar')}
-</div></header>
+{topo("")}
 
 <main id="conteudo">
 <section class="hero"><div class="wrap">
   <div>
-    <span class="selo">{html.escape(CFG['cidade'])}</span>
-    <h1>Cuidado médico atento para quem você ama</h1>
-    <p class="lead">Consultas com tempo para ouvir o paciente e a família, revisar todos os medicamentos
-    e organizar o acompanhamento da saúde na maturidade.</p>
-    <div class="acoes">{botao('site', 'Agendar consulta pelo WhatsApp')}
-      <a class="btn btn-borda" href="#como-funciona">Como funciona</a></div>
-    <p class="nota">A mensagem já vai pronta. É só tocar no botão e enviar.</p>
+    <h1 class="assinatura">{NOME}</h1>
+    <span class="filete"></span>
+    <p class="tema">Saúde do idoso</p>
+    <p class="credencial">{TITULO}<br>{REGISTRO}</p>
+    <p class="lead">Cuidado integral e personalizado para mais qualidade de vida e autonomia, com tempo
+    para ouvir o paciente e a família.</p>
+    <div class="acoes"><a class="btn btn-zap" href="{link_wa('site')}" data-robo>{ICONE_ZAP}<span>Conversar com a {NOME}</span></a>
+      <a class="btn btn-borda" href="#atendimento">Conheça o atendimento</a></div>
+    <p class="nota">{html.escape(CFG['cidade'])} · A mensagem já vai pronta. É só tocar no botão e enviar.</p>
   </div>
-  <aside class="cartao-hero">
-    <h2>Quando vale a pena marcar uma consulta</h2>
-    <ul>
-      <li>Quedas ou medo de cair</li>
-      <li>Esquecimentos ou mudança de comportamento</li>
-      <li>Uso de muitos medicamentos ao mesmo tempo</li>
-      <li>Depois de internação ou cirurgia</li>
-      <li>Pressão alta, diabetes e outras condições de longa duração</li>
-      <li>Perda de peso, de apetite ou de ânimo</li>
-    </ul>
-  </aside>
+  {foto_hero}
 </div></section>
 
-<section class="alt" id="atendimento"><div class="wrap">
+<section class="sinais"><div class="wrap">
+  <h2>Quando vale a pena marcar uma consulta</h2>
+  <ul>
+    <li>Quedas ou medo de cair</li>
+    <li>Esquecimentos ou mudança de comportamento</li>
+    <li>Uso de muitos medicamentos ao mesmo tempo</li>
+    <li>Depois de internação ou cirurgia</li>
+    <li>Pressão alta, diabetes e outras condições de longa duração</li>
+    <li>Perda de peso, de apetite ou de ânimo</li>
+  </ul>
+</div></section>
+
+<section id="atendimento"><div class="wrap">
+  <span class="eyebrow">Como é o atendimento</span>
   <h2>Atendimento voltado à pessoa idosa</h2>
   <p class="intro">A consulta olha para a pessoa como um todo, e não apenas para cada doença
   isoladamente. O objetivo é preservar a autonomia, a segurança e a qualidade de vida.</p>
@@ -247,6 +453,7 @@ def site():
 </div></section>
 
 <section id="temas"><div class="wrap">
+  <span class="eyebrow">Informação de qualidade</span>
   <h2>Temas de saúde da pessoa idosa</h2>
   <p class="intro">Informações gerais para pacientes e familiares. Elas não substituem a avaliação
   individual em consulta.</p>
@@ -265,7 +472,9 @@ def site():
   <div class="acoes">{botao('site', 'Agendar consulta pelo WhatsApp')}</div>
 </div></section>
 
+{recentes}
 <section class="alt" id="como-funciona"><div class="wrap">
+  <span class="eyebrow">Passo a passo</span>
   <h2>Como funciona</h2>
   <div class="grade passos">
     <div class="item passo"><h3>Fale pelo WhatsApp</h3><p>Toque no botão verde. A equipe responde
@@ -279,6 +488,7 @@ def site():
 </div></section>
 
 <section id="o-que-levar"><div class="wrap">
+  <span class="eyebrow">Prepare-se</span>
   <h2>O que levar na primeira consulta</h2>
   <ul class="lista-check">
     <li>Documento com foto e, se houver, carteirinha do convênio</li>
@@ -289,15 +499,17 @@ def site():
 </div></section>
 
 <section class="alt" id="sobre"><div class="wrap medica">
-  <div class="monograma" aria-hidden="true">{INICIAIS}</div>
+  {foto_sobre}
   <div>
-    <h2>{NOME}</h2>
+    <span class="eyebrow">Quem vai cuidar de você</span>
+    <h2 class="assinatura">{NOME}</h2>
     <p class="registro">{TITULO} · {REGISTRO}</p>
     <ul>{formacao}</ul>
   </div>
 </div></section>
 
 <section id="onde"><div class="wrap">
+  <span class="eyebrow">Localização</span>
   <h2>Onde e quando</h2>
   <div class="grade">
     <div class="item"><h3>Endereço</h3><p>{v('local_nome')}<br>{v('endereco')}<br>{html.escape(CFG['cidade'])}</p>
@@ -308,6 +520,7 @@ def site():
 </div></section>
 
 <section class="alt" id="duvidas"><div class="wrap">
+  <span class="eyebrow">Perguntas e respostas</span>
   <h2>Dúvidas frequentes</h2>
   <details><summary>Atende convênio?</summary><p>{v('convenios')}</p></details>
   <details><summary>Faz atendimento em casa?</summary><p>{v('atende_domicilio')}</p></details>
@@ -327,18 +540,10 @@ def site():
 </div></section>
 </main>
 
-<footer><div class="wrap">
-  <div><strong>{NOME}</strong> · {TITULO} · {REGISTRO}</div>
-  <div>{v('local_nome')} · {v('endereco')} · {html.escape(CFG['cidade'])}</div>
-  <div class="aviso">As informações deste site têm caráter informativo e não substituem a consulta médica.
-  Em caso de emergência, ligue 192 (SAMU).</div>
-  <div><a href="privacidade/">Política de privacidade</a> · <a href="links/">Links</a></div>
-</div></footer>
+{rodape("")}
 
-<a class="zap-flutuante" data-zap data-origem="site" href="{link_wa('site')}" target="_blank" rel="noopener"
-   aria-label="Agendar pelo WhatsApp">{ICONE_ZAP}<span>Agendar</span></a>
 {rastreamento()}"""
-    return pagina(titulo_pag, descricao, corpo, extra_head=head)
+    return pagina(titulo_pag, descricao, corpo, extra_head=head, caminho="")
 
 
 def links():
@@ -368,7 +573,7 @@ def redirecionamento(origem):
 </div></main>
 <script>location.replace({json.dumps(destino)});</script>"""
     head = f'<meta http-equiv="refresh" content="1;url={html.escape(destino)}"><meta name="robots" content="noindex">'
-    return pagina(f"{NOME} | WhatsApp", "Redirecionando para o WhatsApp.", corpo, raiz="../../", extra_head=head)
+    return pagina(f"{NOME} | WhatsApp", "Redirecionando para o WhatsApp.", corpo, raiz="../../", extra_head=head, robo=False)
 
 
 def privacidade():
@@ -447,7 +652,7 @@ def impressos():
   {v('local_nome')} · {v('endereco')} · {html.escape(CFG['cidade'])}<br>{v('horarios')}</p>
   <p style="font-size:8.5pt;color:#555">Material informativo. Não substitui a consulta médica. Emergência: 192 (SAMU).</p>
 </div>"""
-    return pagina(f"Impressos | {NOME}", "Impressos para impressão.", corpo, raiz="../")
+    return pagina(f"Impressos | {NOME}", "Impressos para impressão.", corpo, raiz="../", robo=False)
 
 
 def gravar(caminho, conteudo):
@@ -462,7 +667,11 @@ def main():
         shutil.rmtree(DIST)
     shutil.copytree(RAIZ / "static", DIST / "static")
 
+    POSTS.extend(carregar_posts())
     gravar("index.html", site())
+    gravar("conteudos/index.html", pagina_conteudos(POSTS))
+    for p in POSTS:
+        gravar(f"conteudos/{p['slug']}/index.html", pagina_post(p))
     gravar("links/index.html", links())
     gravar("privacidade/index.html", privacidade())
     gravar("impressos/index.html", impressos())
@@ -476,8 +685,11 @@ def main():
 
     if DOMINIO:
         gravar("robots.txt", f"User-agent: *\nDisallow: /agendar/\nDisallow: /impressos/\nSitemap: {DOMINIO}/sitemap.xml\n")
+        urls = [("", datetime.date.today()), ("conteudos/", POSTS[0]["data"] if POSTS else datetime.date.today())]
+        urls += [(f"conteudos/{p['slug']}/", p["data"]) for p in POSTS]
+        corpo_sm = "".join(f"<url><loc>{DOMINIO}/{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
         gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-               f"<url><loc>{DOMINIO}/</loc></url><url><loc>{DOMINIO}/privacidade/</loc></url></urlset>\n")
+               + corpo_sm + "</urlset>\n")
 
     # Tabela de links rastreáveis, por canal
     linhas = ["# Links de agendamento por canal", "",
@@ -491,6 +703,7 @@ def main():
     unicas = sorted(set(pendencias))
     print(f"Site gerado em {DIST}")
     print("Título profissional usado:", TITULO)
+    print("Conteúdos publicados:", len(POSTS))
     if unicas:
         print("Campos pendentes:", ", ".join(unicas))
         if producao:

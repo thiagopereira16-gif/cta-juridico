@@ -30,7 +30,7 @@ Arquivos: `palavras-chave.csv` e `anuncios.csv`, gerados por `gerar_campanha.py`
 | Temas – memória, quedas e remédios | Busca por problema, ainda sem nome de médico | Ativo |
 | Geriatria | Pessoas que pesquisam "geriatra" | **Pausado**. Ver o item 5 |
 
-Os anúncios usam 15 títulos e 4 descrições. A descrição 1 é fixada na posição 1 com a fórmula do CFM: "MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA. CRM-BA 36245." Se a importação não fixar sozinha, fixe manualmente no editor do anúncio (ícone de alfinete).
+Os anúncios usam 15 títulos e 4 descrições. A descrição 1 é fixada na posição 1, para que nome e CRM apareçam em todo anúncio: "Dra. Lays Reis, médica, CRM-BA 36245. Atendimento ao idoso em Vitória da Conquista." A pós-graduação não é mencionada, porque só poderia sê-lo com a expressão "NÃO ESPECIALISTA". Se a importação não fixar sozinha, fixe manualmente no editor do anúncio (ícone de alfinete).
 
 ## 4. Recursos do anúncio (antigas extensões)
 

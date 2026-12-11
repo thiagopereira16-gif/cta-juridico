@@ -7,7 +7,7 @@ CAMP = "Pesquisa | Dra. Lays Reis | Vitória da Conquista"
 # (ex.: python3 gerar_campanha.py https://www.dralaysreis.com.br/)
 BASE = sys.argv[1] if len(sys.argv) > 1 else "https://thiagopereira16-gif.github.io/site-dra-lays-reis/"
 URL = BASE + "?utm_source=google-ads&utm_medium=cpc&utm_campaign=busca-vca"
-FORMULA = "MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA. CRM-BA 36245."
+FORMULA = "Dra. Lays Reis, médica, CRM-BA 36245. Atendimento ao idoso em Vitória da Conquista."
 
 GRUPOS = {
     "Marca – nome da médica": {
@@ -46,7 +46,7 @@ TITULOS = [
     "Fale Direto com a Médica", "Cuidado Integral ao Idoso", "Quedas, Memória e Remédios", "Bairro Candeias",
 ]
 DESCRICOES = [
-    FORMULA,  # fixada na posição 1: garante a fórmula exigida pelo CFM em todo anúncio
+    FORMULA,  # fixada na posição 1: nome e CRM sempre visíveis em todo anúncio
     "Consulta com tempo para ouvir o paciente e a família. Agende pelo WhatsApp.",
     "Avaliação global, revisão de medicamentos e plano de cuidado. Av. Jorge Teixeira, 29.",
     "Planos de saúde e particular. Converse com a assistente e fale direto com a médica.",

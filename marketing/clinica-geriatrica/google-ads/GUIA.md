@@ -35,7 +35,7 @@ Os anúncios usam 15 títulos e 4 descrições. A descrição 1 é fixada na pos
 ## 4. Recursos do anúncio (antigas extensões)
 
 - **Sitelinks:** Fale pelo WhatsApp; Como é o atendimento; Conteúdos de saúde; Onde fica.
-- **Frases de destaque:** Planos e Particular; Família Bem-vinda; Agendamento pelo WhatsApp; Bairro Candeias; Revisão de Medicamentos; Avaliação Global.
+- **Frases de destaque:** Atendimento Particular; Família Bem-vinda; Agendamento pelo WhatsApp; Bairro Candeias; Revisão de Medicamentos; Avaliação Global.
 - **Snippet estruturado (Serviços):** Avaliação global; Revisão de medicamentos; Plano de cuidado; Acompanhamento.
 - **Chamada:** (77) 98104-3392.
 - **Mensagem/WhatsApp:** verificar na conta se o recurso de mensagem para WhatsApp está disponível. Se estiver, usar o mesmo número.

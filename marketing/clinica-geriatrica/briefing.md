@@ -43,7 +43,7 @@ Captação de pacientes de geriatria, medida em consultas agendadas e realizadas
 
 - Consultas e avaliação geriátrica ampla: [PREENCHER]
 - Outros serviços (fisioterapia, nutrição, fonoaudiologia, psicologia, terapia ocupacional, enfermagem, atendimento domiciliar, cuidados paliativos, day care): [PREENCHER]
-- Convênios aceitos e atendimento particular: [PREENCHER]
+- Forma de atendimento: somente particular (não atende planos de saúde). Decisão de 11/12/2026.
 - Horário de funcionamento: [PREENCHER]
 
 ## Posicionamento

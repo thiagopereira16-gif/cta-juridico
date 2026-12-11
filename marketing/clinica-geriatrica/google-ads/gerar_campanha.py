@@ -37,25 +37,26 @@ GRUPOS = {
 
 NEGATIVAS = ["vaga", "vagas", "emprego", "salario", "concurso", "curso", "cursos", "residencia", "residência",
              "pos graduacao", "faculdade", "pdf", "o que é", "o que e", "significado", "gratis", "gratuito",
-             "sus", "asilo", "casa de repouso", "lar de idosos", "cuidador vaga", "veterinario", "dentista"]
+             "sus", "asilo", "casa de repouso", "lar de idosos", "cuidador vaga", "veterinario", "dentista",
+             "convenio", "plano de saude", "unimed", "hapvida", "planserv"]
 
 TITULOS = [
     "Dra. Lays Reis – Médica", "Atendimento ao Idoso", "Vitória da Conquista – BA", "Agende pelo WhatsApp",
     "Consulta para Idosos", "Atendimento Humanizado", "Revisão de Medicamentos", "Avaliação Global do Idoso",
-    "Planos de Saúde e Particular", "Família Junto na Consulta", "Tempo para Ouvir o Paciente",
+    "Atendimento Particular", "Família Junto na Consulta", "Tempo para Ouvir o Paciente",
     "Fale Direto com a Médica", "Cuidado Integral ao Idoso", "Quedas, Memória e Remédios", "Bairro Candeias",
 ]
 DESCRICOES = [
     FORMULA,  # fixada na posição 1: nome e CRM sempre visíveis em todo anúncio
     "Consulta com tempo para ouvir o paciente e a família. Agende pelo WhatsApp.",
     "Avaliação global, revisão de medicamentos e plano de cuidado. Av. Jorge Teixeira, 29.",
-    "Planos de saúde e particular. Converse com a assistente e fale direto com a médica.",
+    "Atendimento particular. Converse com a assistente e fale direto com a médica.",
 ]
 SITELINKS = [("Fale pelo WhatsApp", "Converse com a assistente", "Agende sua consulta", "#atendimento"),
              ("Como é o atendimento", "Avaliação global do idoso", "Família junto na consulta", "#atendimento"),
              ("Conteúdos de saúde", "Dúvidas e pesquisas", "Novos textos toda semana", "conteudos/"),
              ("Onde fica", "Av. Jorge Teixeira, 29", "Candeias, sala 607", "#onde")]
-FRASES = ["Planos e Particular", "Família Bem-vinda", "Agendamento pelo WhatsApp", "Bairro Candeias",
+FRASES = ["Atendimento Particular", "Família Bem-vinda", "Agendamento pelo WhatsApp", "Bairro Candeias",
           "Revisão de Medicamentos", "Avaliação Global"]
 
 

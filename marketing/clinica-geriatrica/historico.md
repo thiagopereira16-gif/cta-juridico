@@ -7,3 +7,5 @@ Registro cronológico de campanhas, decisões de marca e resultados.
 - 2026-12-11: site criado (marketing/clinica-geriatrica/site), com temas de saúde do idoso e menção à pós-graduação em Geriatria na forma "MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA". Kit de WhatsApp em acoes-whatsapp.md.
 - 2026-12-11: site publicado no repositório thiagopereira16-gif/site-dra-lays-reis (versão oficial; a pasta site/ daqui é só histórico). Robô de atendimento para o WhatsApp (77) 98104-3392, quatro conteúdos iniciais com referências verificadas, publicação automática de novo conteúdo seg/qua/sex às 05h23 (tarefa agendada trig_011wxFC7WQTTGGZ1nt1NbJHi), publicação direta sem revisão prévia, por decisão de Thiago.
 - 2026-12-11: por decisão de Thiago, retirada a expressão "NÃO ESPECIALISTA"; como a CFM 2.336/2023 só permite divulgar pós lato sensu com ela, a pós-graduação deixou de ser mencionada no site e nos anúncios.
+
+- 11/12/2026: atendimento passa a ser somente particular (site, robô e textos do Google Ads ajustados).

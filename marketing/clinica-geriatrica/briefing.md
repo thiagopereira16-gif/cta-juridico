@@ -7,7 +7,7 @@ Fonte única de dados do agente `marketing-clinica-geriatrica`. Campos não pree
 - Nome fantasia: [PREENCHER]
 - Razão social e CNPJ: [PREENCHER]
 - Endereço de atendimento: Av. Jorge Teixeira, 29, Candeias, 6º andar, sala 607, Vitória da Conquista/BA
-- WhatsApp profissional da médica: (77) 98104-3392 (WhatsApp Business)
+- WhatsApp profissional da médica: (77) 99145-0430 (alterado em 11/12/2026; anterior: (77) 98104-3392)
 - Site e redes sociais existentes: [PREENCHER]
 - Situação: [PREENCHER: em implantação / em funcionamento desde ...]
 

@@ -40,7 +40,7 @@ NEGATIVAS = ["vaga", "vagas", "emprego", "salario", "concurso", "curso", "cursos
              "sus", "asilo", "casa de repouso", "lar de idosos", "cuidador vaga", "veterinario", "dentista"]
 
 TITULOS = [
-    "Dra. Lays Reis – Médica", "Saúde do Idoso", "Vitória da Conquista – BA", "Agende pelo WhatsApp",
+    "Dra. Lays Reis – Médica", "Atendimento ao Idoso", "Vitória da Conquista – BA", "Agende pelo WhatsApp",
     "Consulta para Idosos", "Atendimento Humanizado", "Revisão de Medicamentos", "Avaliação Global do Idoso",
     "Planos de Saúde e Particular", "Família Junto na Consulta", "Tempo para Ouvir o Paciente",
     "Fale Direto com a Médica", "Cuidado Integral ao Idoso", "Quedas, Memória e Remédios", "Bairro Candeias",

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressos | Dra. Lays Reis</title>
+<meta name="description" content="Impressos para impressão.">
+<meta property="og:title" content="Impressos | Dra. Lays Reis">
+<meta property="og:description" content="Impressos para impressão.">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#1f5f5b">
+
+<link rel="stylesheet" href="../static/style.css">
+
+</head>
+<body>
+
+<style>
+  body { background:#ddd; }
+  .folha { background:#fff; margin:20px auto; box-shadow:0 2px 10px rgba(0,0,0,.2); }
+  .cartao { width:85mm; height:55mm; padding:6mm; display:flex; gap:4mm; align-items:center; font-size:7.6pt; line-height:1.3; }
+  .cartao h1 { font-size:13pt; margin:0 0 1mm; }
+  .cartao .qr svg, .cartao .qr div { width:30mm; height:30mm; }
+  .flyer { width:148mm; min-height:210mm; padding:12mm; font-size:11pt; }
+  .flyer h1 { font-size:22pt; margin:0 0 4mm; }
+  .flyer .qr svg { width:45mm; height:45mm; }
+  .flyer ul { padding-left:5mm; }
+  .rotulo { text-align:center; font:600 10pt sans-serif; color:#555; margin-top:24px; }
+  @media print { body { background:#fff; } .folha { box-shadow:none; margin:0; page-break-after:always; } .rotulo { display:none; } }
+</style>
+<p class="rotulo">Cartão de visita (85 x 55 mm)</p>
+<div class="folha cartao">
+  <div style="flex:1"><h1>Dra. Lays Reis</h1><div class="registro">MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA · CRM-BA <span class="pendente">[PREENCHER: número do CRM-BA]</span></div>
+  <div style="margin-top:2mm"><span class="pendente">[PREENCHER: nome da clínica ou consultório]</span><br><span class="pendente">[PREENCHER: rua, número, bairro]</span><br>Vitória da Conquista/BA</div>
+  <div style="margin-top:2mm"><strong>Agende pelo WhatsApp:</strong> aponte a câmera para o código</div></div>
+  <div class="qr"><div class="pendente" style="padding:20px">QR code: preencha o WhatsApp no config.json</div></div>
+</div>
+<p class="rotulo">Panfleto A5 (148 x 210 mm)</p>
+<div class="folha flyer">
+  <h1>Cuidado médico atento para quem você ama</h1>
+  <p>Consultas com tempo para ouvir o paciente e a família, revisar os medicamentos e organizar o acompanhamento.</p>
+  <p><strong>Vale a pena marcar uma consulta quando há:</strong></p>
+  <ul><li>quedas ou medo de cair;</li><li>esquecimentos ou mudança de comportamento;</li>
+  <li>uso de muitos medicamentos;</li><li>internação ou cirurgia recente;</li>
+  <li>pressão alta, diabetes e outras condições de longa duração.</li></ul>
+  <div style="display:flex;gap:8mm;align-items:center;margin-top:8mm">
+    <div class="qr"><div class="pendente" style="padding:20px">QR code: preencha o WhatsApp no config.json</div></div>
+    <div><strong style="font-size:14pt">Agende pelo WhatsApp</strong><br>Aponte a câmera do celular para o código.
+    A mensagem já vai pronta.</div>
+  </div>
+  <p style="margin-top:10mm"><strong>Dra. Lays Reis</strong> · MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA · CRM-BA <span class="pendente">[PREENCHER: número do CRM-BA]</span><br>
+  <span class="pendente">[PREENCHER: nome da clínica ou consultório]</span> · <span class="pendente">[PREENCHER: rua, número, bairro]</span> · Vitória da Conquista/BA<br><span class="pendente">[PREENCHER: ex.: segunda a sexta, 8h às 18h]</span></p>
+  <p style="font-size:8.5pt;color:#555">Material informativo. Não substitui a consulta médica. Emergência: 192 (SAMU).</p>
+</div>
+</body>
+</html>

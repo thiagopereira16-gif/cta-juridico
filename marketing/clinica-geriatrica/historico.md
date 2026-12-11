@@ -10,3 +10,4 @@ Registro cronológico de campanhas, decisões de marca e resultados.
 
 - 11/12/2026: atendimento passa a ser somente particular (site, robô e textos do Google Ads ajustados).
 - 11/12/2026: pós-graduação (FICSAE Albert Einstein) incluída só na seção Sobre do site, com NÃO ESPECIALISTA.
+- 11/12/2026: PMax "Performance Max-1" (ID 24622159898, R$ 18,56/dia): Thiago informou ajuste do grupo de recursos (imagens sem médico, logotipos, descrição de atendimento particular). Aguardando print para conferência. Próximo: campanha de Pesquisa.

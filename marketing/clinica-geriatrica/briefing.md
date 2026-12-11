@@ -11,6 +11,21 @@ Fonte única de dados do agente `marketing-clinica-geriatrica`. Campos não pree
 - Site e redes sociais existentes: [PREENCHER]
 - Situação: [PREENCHER: em implantação / em funcionamento desde ...]
 
+## Médica de atendimento (rosto das campanhas)
+
+- Nome profissional: Dra. Lays Reis
+- CRM-BA: [PREENCHER]
+- Título de especialista em geriatria com RQE: [PREENCHER: sim, nº ... / não / em formação]
+- Outras especialidades ou pós-graduações registradas: [PREENCHER]
+- Perfil profissional no Instagram: [PREENCHER]
+- Autorização da médica para campanhas em seu nome: [PREENCHER]
+- Dias e horários de atendimento: [PREENCHER]
+- Valor da consulta particular (uso interno, não para anúncio): [PREENCHER]
+
+## Objetivo
+
+Captação de pacientes de geriatria, medida em consultas agendadas e realizadas com a Dra. Lays Reis.
+
 ## Responsabilidade técnica
 
 - Diretor técnico médico (nome, CRM-BA, RQE): [PREENCHER]

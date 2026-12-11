@@ -3,8 +3,10 @@
 import csv, sys
 
 CAMP = "Pesquisa | Dra. Lays Reis | Vitória da Conquista"
-URL = ("https://thiagopereira16-gif.github.io/site-dra-lays-reis/"
-       "?utm_source=google-ads&utm_medium=cpc&utm_campaign=busca-vca")
+# Endereço do site: passe o domínio próprio como argumento quando existir
+# (ex.: python3 gerar_campanha.py https://www.dralaysreis.com.br/)
+BASE = sys.argv[1] if len(sys.argv) > 1 else "https://thiagopereira16-gif.github.io/site-dra-lays-reis/"
+URL = BASE + "?utm_source=google-ads&utm_medium=cpc&utm_campaign=busca-vca"
 FORMULA = "MÉDICA com pós-graduação em Geriatria – NÃO ESPECIALISTA. CRM-BA 36245."
 
 GRUPOS = {

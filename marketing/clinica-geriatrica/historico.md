@@ -9,3 +9,4 @@ Registro cronológico de campanhas, decisões de marca e resultados.
 - 2026-12-11: por decisão de Thiago, retirada a expressão "NÃO ESPECIALISTA"; como a CFM 2.336/2023 só permite divulgar pós lato sensu com ela, a pós-graduação deixou de ser mencionada no site e nos anúncios.
 
 - 11/12/2026: atendimento passa a ser somente particular (site, robô e textos do Google Ads ajustados).
+- 11/12/2026: pós-graduação (FICSAE Albert Einstein) incluída só na seção Sobre do site, com NÃO ESPECIALISTA.

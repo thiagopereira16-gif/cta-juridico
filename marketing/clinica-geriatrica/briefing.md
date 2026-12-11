@@ -20,7 +20,7 @@ Fonte única de dados do agente `marketing-clinica-geriatrica`. Campos não pree
 - Título de especialista em geriatria com RQE: não
 - Pós-graduação lato sensu em Geriatria, 360 h, Faculdade Israelita de Ciências da Saúde Albert Einstein, 01/09/2025 a 31/08/2026 (declaração de conclusão de 12/11/2026; certificado em emissão). Disciplinas: avaliação global do idoso, gestão do idoso, manejo de comorbidades no idoso, síndromes geriátricas.
 - Pós-graduação cadastrada no CRM-BA: [PREENCHER: sim / não]. Condição para divulgação (Resolução CFM 2.336/2023).
-- Decisão de 11/12/2026: a pós-graduação NÃO é divulgada (site, anúncios, peças), para não usar a expressão "NÃO ESPECIALISTA" exigida pela Resolução CFM 2.336/2023. Identificação padrão: "Dra. Lays Reis, médica, CRM-BA 36245".
+- Decisão de 11/12/2026 (revista no mesmo dia a pedido do Thiago): a pós-graduação é divulgada SOMENTE na seção "Sobre" do site, com a fórmula "MÉDICA com pós-graduação lato sensu em Geriatria pela Faculdade Israelita de Ciências da Saúde Albert Einstein – NÃO ESPECIALISTA" (Resolução CFM 2.336/2023). Anúncios, destaque do site, posts e peças continuam com "Dra. Lays Reis, médica, CRM-BA 36245". Pendente: confirmar o registro da pós no CRM-BA.
 - Restrição: não aparece no Instagram (sem foto, vídeo ou voz).
 - Autoriza o uso do nome, CRM e RQE nos anúncios e nas peças: [PREENCHER: sim / não]
 - Autoriza foto no site: fotos fornecidas por Thiago em 11/12/2026 para o site (confirmar com a médica)

@@ -15,6 +15,7 @@ Fonte única de dados do agente `marketing-clinica-geriatrica`. Campos não pree
 
 - Nome profissional: Dra. Lays Reis
 - CRM-BA: 36245
+- Graduação em Medicina: sim (instituição e ano: [PREENCHER])
 - Nome civil: Lays Santana Reis Nunes (conferir o nome de registro no CRM)
 - Título de especialista em geriatria com RQE: não
 - Pós-graduação lato sensu em Geriatria, 360 h, Faculdade Israelita de Ciências da Saúde Albert Einstein, 01/09/2025 a 31/08/2026 (declaração de conclusão de 12/11/2026; certificado em emissão). Disciplinas: avaliação global do idoso, gestão do idoso, manejo de comorbidades no idoso, síndromes geriátricas.

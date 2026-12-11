@@ -1,5 +1,7 @@
 # Site e ferramentas de agendamento – Dra. Lays Reis
 
+> Versão oficial e atualizada: repositório `thiagopereira16-gif/site-dra-lays-reis`. Esta pasta é apenas histórico.
+
 Gera, a partir de `config.json`:
 
 | Saída (em `dist/`) | Uso |

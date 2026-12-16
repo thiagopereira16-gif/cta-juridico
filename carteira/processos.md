@@ -1,13 +1,14 @@
 # Carteira de processos – CTA Empreendimentos Ltda. e Consórcio CCC
 
-Atualizado em: 10/12/2026. Fontes: levantamento enviado ao Dr. Pedro em 04/12/2026 e consulta ao Projudi em 08/12/2026, às 05h12.
+Atualizado em: 16/12/2026. Fontes: levantamento enviado ao Dr. Pedro em 04/12/2026; Projudi em 08/12/2026; alertas Jusbrasil de 09 a 15/12/2026; DataJud (TRT5, atualização de 10/12/2026); consulta pública PJe-TRT17 em 16/12/2026; e-mails ao Dr. Pedro de 11, 15 e 16/12/2026.
 Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 
 ## Prioridade máxima
 
 | Processo | Tribunal / órgão | Partes e posição da CTA | Fase atual | Próxima providência |
 |---|---|---|---|---|
-| MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | Impetrante: CTA; impetrados: Conselheiro Relator e Presidente do TCE-PR; litisconsorte: Transresíduos. Objeto: inabilitação da CTA nos Lotes 01 e 02 da Concorrência 10/2026 de Guaratuba (Despacho 1622/26, homologado pelo Acórdão 3179/2026) | Despacho de 08/12/2026 (mov. 14.1): determinada emenda/complementação em 48 horas, sob pena de apreciação da liminar sem os dados; ofício ao Município no mesmo prazo | Em 07/12/2026 a Transresíduos foi declarada vencedora do Lote 01 (R$ 18.652.541,21); adjudicação e homologação após a decisão sobre a petição da CTA, prevista até 17/12/2026. Petição da CTA ao Município: prazo até 23h59 de 10/12/2026. Resposta ao despacho (v2) em pecas/. Itens pendentes: responder III-a a III-d (contrato da Dispensa 30/2026; tutela na ação 6000339-52.2026.8.16.0088; fase da concorrência; íntegra dos processos TCE 565579/26 e 577585/26 e Acórdão 3179/2026); recolher custas pendentes |
+| MS 0176307-74.2026.8.16.0000 | TJPR – Órgão Especial, Rel. Des. Marcus Vinicius de Lacerda Costa | Impetrante: CTA; impetrados: Conselheiro Relator e Presidente do TCE-PR; litisconsorte: Transresíduos. Objeto: inabilitação da CTA nos Lotes 01 e 02 da Concorrência 10/2026 de Guaratuba (Despacho 1622/26, homologado pelo Acórdão 3179/2026) | Petição de cumprimento do despacho de mov. 14.1 juntada em 11/12/2026 (alíneas a–d, pedido de exame imediato da liminar e extensão ao pedido "h"). Conclusos ao Relator em 15/12/2026, às 17h52 | Acompanhar diariamente a decisão da liminar. Decisão administrativa do Município sobre a petição da CTA prevista até 17/12/2026; adjudicação/homologação do Lote 01 em seguida. Recesso a partir de 20/12/2026 |
+| 0001708-73.2026.5.17.0132 | TRT17 – 2ª Vara do Trabalho de Cachoeiro de Itapemirim | Autor: Sindicato dos Trabalhadores em Empresas de Asseio, Conservação, Limpeza Pública e Serviços Similares do ES (advs. Odilio Gonçalves Dias Neto, OAB/ES 19.519; Gerlis Prata Surlo, OAB/ES 17.647; Poliana Firme de Oliveira, OAB/ES 16.886). Réus: CTA Empreendimentos Ltda. e Município de Cachoeiro de Itapemirim | Ação Civil Coletiva (classe ACC, PJe-TRT17). Publicação disponibilizada em 14/12/2026 e publicada em 15/12/2026; teor não identificado (alerta truncado). Ainda sem registro no DataJud | URGENTE: obter o inteiro teor pelo PJe (certificado digital); verificar citação, audiência, pedido liminar de bloqueio/retenção de créditos do contrato com o Município e pagamento direto aos empregados. Contratar advogado trabalhista no ES. Prazo estimado de 5 d.u. a partir de 16/12: 22/12/2026, mas os prazos ficam suspensos de 20/12/2026 a 20/01/2027 (art. 775-A da CLT) |
 
 | 8001493-87.2024.8.05.0269 | TJBA – Vara dos Feitos de Rel. de Cons., Cív. e Comerciais de Uruçuca (Juiz Daniel Álvaro Ramos) | Autora: CTA (ação de cobrança, subempreitada, valor da causa R$ 1.587.684,46); réus: Consórcio TCR 10, China Railway No. 10 Engineering Construtora do Brasil, TIISA, Bahia Ferrovias e Bahia Mineração (esta não mencionada no despacho); advs. Júlia Daffonsêca Barreiros e Hugo Valverde Melo | Despacho de 09/12/2026 (ID 593074282): indeferida a prova oral do Consórcio TCR 10; prazo comum de 10 dias aos réus sobre os documentos dos IDs 498230022, 500784653 e 500784654; depois, conclusos para sentença | Sem prazo para a CTA. Acompanhar as manifestações dos réus; confirmar a situação processual da Bahia Mineração |
 
@@ -16,7 +17,9 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 | Processo | Tribunal / órgão | Partes e posição da CTA | Situação | Providência |
 |---|---|---|---|---|
 | 5002708-66.2022.8.24.0019 | TJSC – 2ª Vara Cível de Concórdia | Ré (cadastrada como "CTA Empreendimentos EIRELI"); advs. Júlia D'Affonsêca Barreiros (OAB/BA 40.196) e Hugo Valverde Melo (OAB/BA 22.737) | Publicação em 13/11/2026, teor não identificado | Verificar o teor; eventual prazo de 15 dias úteis venceria em 07/12/2026 |
-| 0000301-83.2026.5.05.0029 | TRT5 – 29ª Vara do Trabalho de Salvador | Reclamante: Antonio Marinho Nunes Neto | Duas publicações em 05/11/2026, teor não identificado | Verificar o teor e a situação |
+| 0000301-83.2026.5.05.0029 | TRT5 – 29ª Vara do Trabalho de Salvador | Cumprimento provisório de sentença (acidente de trabalho); exequente: Antonio Marinho Nunes Neto | DataJud: impugnação ao cumprimento de sentença acolhida em parte em 03/11/2026; publicações em 05/11/2026 | Verificar o valor remanescente e eventual prazo de recurso (agravo de petição) com a Dra. Camila Trabuco |
+| 0000684-47.2026.5.05.0551 | TRT5 – Vara do Trabalho de Jequié | Ação Civil Pública; autor: MPT; ré: CTA (adv. Camila Cerqueira Trabuco, OAB/BA 59.105) | Publicação disponibilizada em 09/12 e publicada em 10/12/2026; teor não identificado | Confirmar com a Dra. Camila o teor e o prazo (estimado em 17/12/2026, se de 5 d.u.) |
+| 0000439-12.2017.5.05.0661 | TRT5 – Vara do Trabalho de Barreiras | Reclamante: Aderso Pereira da Silva; ré: CTA (advs. Júlia D'Affonsêca Barreiros, Camila Trabuco e outros) | Publicação disponibilizada em 15/12 e publicada em 16/12/2026; teor não identificado (processo de 2017, provável fase de execução) | Confirmar o teor com a Dra. Camila; prazo estimado em 23/12/2026 se de 5 d.u., sujeito à suspensão de 20/12 a 20/01 |
 | 6000355-06.2026.8.16.0088 | TJPR – Vara da Fazenda Pública de Guaratuba | Impetrante Transresíduos Ambiental S/A; CTA litisconsorte passiva | Sentença de 13/11/2026: extinção sem mérito por desistência; cessou a suspensão da Concorrência Presencial nº 10/2026 | Verificar o trânsito em julgado. DataJud (base atualizada até 08/11/2026): petição e intimação confirmada em 08/11/2026 |
 
 ## A verificar
@@ -30,8 +33,17 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 | AI 6000150-47.2026.8.16.0000 | TJPR | Confirmar se a CTA integra a relação processual |
 | 0020082-48.2025.8.05.0103 | TJBA – 3ª Vara dos Juizados de Ilhéus | DataJud: transação homologada em 24/07/2026 e publicada no DJE; aparentemente encerrado |
 
+## Novas ações (dezembro de 2026)
+
+| Processo | Tribunal / órgão | Partes | Situação | Providência |
+|---|---|---|---|---|
+| 5024386-38.2026.8.24.0039 | TJSC – 3ª Vara Cível de Lages | Autor: Antonio Donizete Martins Guinchos; ré: CTA | Distribuída em 07/12/2026 | Conferir citação no Domicílio Judicial Eletrônico; possível vínculo com o Contrato 86/2023 (SEMASA) |
+| 5024206-22.2026.8.24.0039 | TJSC – 4ª Vara Cível de Lages | Autor: Nelson Rodrigues Junior; ré: CTA | Distribuída em 03/12/2026 | Idem |
+
 ## Pendências gerais
 
 - O monitoramento de publicações usa apenas "CTA EMPREENDIMENTOS EIRELI"; incluir "CTA EMPREENDIMENTOS LTDA" e o CNPJ.
 - Certidões de distribuição cível de 1º e 2º graus: TJBA, TJES, TJPR, TJSC e TJSP.
 - Consultar o Domicílio Judicial Eletrônico da CTA.
+- Emitir a certidão de ações trabalhistas do TRT17 (CNPJ 08.366.615/0001-48) e a CNDT do TST: identificar outras reclamações de empregados de Cachoeiro (denúncia pública de atraso de salários, ticket e 13º).
+- Guaratuba / Contrato 502/2026: em 16/12/2026 foi pedido ao Dr. Pedro um mandado de segurança de 1º grau para autorizar a frota com mais de 5 anos (negativa do Município no Ofício 526/2026-SMMA). Atenção à coerência com o pedido de extinção consensual e com o que foi dito no MS 0176307 (contrato "sem razão econômica"); PA de extinção unilateral nº 44143/2026 em curso.

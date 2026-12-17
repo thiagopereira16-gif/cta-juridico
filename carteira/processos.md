@@ -63,3 +63,9 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 - Decisão de 13/04/2026: perda de objeto da cautelar; matéria recebida como representação (arts. 214 e 219-A, § 4º, do RITCESP), porque o motivo da inabilitação foi trocado no julgamento do recurso. Instrução ordinária e fiscalização em autos próprios, com tramitação conjunta.
 - Na decisão não consta advogado da CTA cadastrado ("Advogados(as): -").
 - Risco: o prazo de 120 dias do MS, contado da decisão do recurso (anterior a 25/03/2026), provavelmente já se esgotou. Resta a via ordinária, sujeita a prescrição de 5 anos (Decreto 20.910/1932).
+- Verificação de 17/12/2026:
+  - Representação protocolada em 29/01/2026 pelo Dr. Jonathas de Jesus Mota (OAB/BA 59.581). Fundamento: inabilitação sem base no edital, porque o edital não exigia 36 meses de experiência. A cautelar foi referendada pelo Pleno em 01/04/2026.
+  - Agravo da CTA, TC-009151.989.26-6: o Pleno negou provimento em 20/05/2026 e manteve a perda do objeto da cautelar. A matéria segue como representação, em sede ordinária.
+  - Até 17/12/2026 não foi localizado julgamento de mérito publicado. A consulta ao e-TCESP exige captcha e deve ser feita pelo advogado.
+  - Contrato da Forty nº 65/2026 (PNCP 46422408000152-2-000051/2026): R$ 138.598.000,00, vigência de 26/03/2026 a 25/03/2031. Nenhum aditivo publicado no PNCP. Homologação assinada pelo Prefeito Rafael Piovezan em 25/03/2026, às 15h06.
+  - Contrato emergencial da CTA nº 46/2026 (Dispensa 31/2026): R$ 8.328.647,30, vigência prevista de 27/02 a 26/07/2026. Extinto por cláusula resolutiva (cláusula 15ª), com serviços até 26/04/2026 (Ofício 4.896/2026, de 27/03/2026). Verificar se há saldos a receber.

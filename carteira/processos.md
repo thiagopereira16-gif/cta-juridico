@@ -47,3 +47,11 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 - Consultar o Domicílio Judicial Eletrônico da CTA.
 - Emitir a certidão de ações trabalhistas do TRT17 (CNPJ 08.366.615/0001-48) e a CNDT do TST: identificar outras reclamações de empregados de Cachoeiro (denúncia pública de atraso de salários, ticket e 13º).
 - Guaratuba / Contrato 502/2026: em 16/12/2026 foi pedido ao Dr. Pedro um mandado de segurança de 1º grau para autorizar a frota com mais de 5 anos (negativa do Município no Ofício 526/2026-SMMA). Atenção à coerência com o pedido de extinção consensual e com o que foi dito no MS 0176307 (contrato "sem razão econômica"); PA de extinção unilateral nº 44143/2026 em curso.
+
+## Guaratuba – Concorrência 10/2026 e Contrato 502/2026 (verificação de 17/12/2026)
+
+- 16/12/2026, 12h59: o Agente de Contratação conheceu da petição de 10/12 apenas como direito de petição, sem efeito suspensivo; não conheceu dos pedidos "e" e "f" como recurso; deferiu "i", "j" e "m"; indeferiu "g", "h" e "l".
+- 16/12/2026, 13h05: o Prefeito Maurício Lense indeferiu a anulação, a revogação e o saneamento, ADJUDICOU e HOMOLOGOU o Lote 01 em favor da Transresíduos (R$ 18.652.541,21) e mandou convocá-la para assinar em 5 dias úteis. A decisão afirma que o MS "não tem liminar", premissa superada pela liminar de 16/12 (mov. 29.1).
+- Publicado no PNCP em 16/12 (docs 116, 117 e 123 da compra 2026/140). Intimação por e-mail em 16/12, 16h02.
+- Relatório final enviado ao Controle Interno em 16/12, 15h07. Lote 02 (Detrisul, R$ 2.106.000,00): sem recurso; adjudicação pendente.
+- Contrato 502/2026 (PNCP 76017474000108-2-000330/2026): nenhum termo de extinção publicado no PNCP até 17/12. A única referência é a menção, na decisão de 16/12, ao reconhecimento pela SMMA, em 10/12, de causa de extinção unilateral. Diário Oficial Municipal não verificado (domínio bloqueado nesta sessão).

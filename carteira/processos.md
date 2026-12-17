@@ -55,3 +55,11 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
 - Publicado no PNCP em 16/12 (docs 116, 117 e 123 da compra 2026/140). Intimação por e-mail em 16/12, 16h02.
 - Relatório final enviado ao Controle Interno em 16/12, 15h07. Lote 02 (Detrisul, R$ 2.106.000,00): sem recurso; adjudicação pendente.
 - Contrato 502/2026 (PNCP 76017474000108-2-000330/2026): nenhum termo de extinção publicado no PNCP até 17/12. A única referência é a menção, na decisão de 16/12, ao reconhecimento pela SMMA, em 10/12, de causa de extinção unilateral. Diário Oficial Municipal não verificado (domínio bloqueado nesta sessão).
+
+## Santa Bárbara d'Oeste/SP – Concorrência Presencial 01/2025 (PA 6791/2025) – TCE-SP TC-007866.989.26-2
+
+- Representante: CTA. Representada: Prefeitura de Santa Bárbara d'Oeste. Relator: Conselheiro Marco Aurélio Bertaiolli. Valor estimado: R$ 147.082.232,22. Vencedora contratada: Forty Construções e Engenharia Ltda.
+- Cautelar de suspensão em 31/03/2026 (evento 13). Homologação em 25/03/2026, publicada no PNCP em 02/04/2026.
+- Decisão de 13/04/2026: perda de objeto da cautelar; matéria recebida como representação (arts. 214 e 219-A, § 4º, do RITCESP), porque o motivo da inabilitação foi trocado no julgamento do recurso. Instrução ordinária e fiscalização em autos próprios, com tramitação conjunta.
+- Na decisão não consta advogado da CTA cadastrado ("Advogados(as): -").
+- Risco: o prazo de 120 dias do MS, contado da decisão do recurso (anterior a 25/03/2026), provavelmente já se esgotou. Resta a via ordinária, sujeita a prescrição de 5 anos (Decreto 20.910/1932).

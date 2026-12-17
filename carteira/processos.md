@@ -74,3 +74,12 @@ Advogado de acompanhamento: Dr. Pedro (pedro-alvespereira25@hotmail.com).
     - A CTA recorreu por agravo de instrumento (não conhecido; trânsito em julgado juntado em 11/05 e 24/06) e por apelação contra decisão interlocutória (não conhecida por erro grosseiro, decisão monocrática de 30/06/2026).
     - 19/11/2026: "Aguarde-se por 15 (quinze) dias o integral cumprimento das determinações contidas a fls. 1.328/1.329". Publicado em 24/11/2026. Prazo estimado em 15/12/2026, já vencido. Nenhuma petição de cumprimento aparece no e-SAJ até 17/12/2026. Risco iminente de extinção sem mérito.
     - 2º grau do TJSP: nenhum processo ativo localizado pelo CNPJ, pelo nome ou pela OAB.
+
+### Varredura de 17/12/2026 (manhã)
+- TJSP MS 1000755-52.2026.8.26.0533: sem movimentação nova (última: 23/11/2026). O prazo de emenda (cerca de 15/12) venceu sem petição de cumprimento no e-SAJ.
+- PNCP Guaratuba, compra 2026/140: 123 documentos, nada novo depois de 16/12 16h05.
+- Contrato 502/2026: nenhum termo de extinção publicado.
+- Novo contrato de Guaratuba no PNCP: só FOX Distribuidora (R$ 320 mil), sem relação com o caso.
+- TCE-PR, Representação 565579/26: Dra. Nahima Razuk (17/12, 09h35) considera a liminar do TJPR bem fundamentada. Recomenda juntá-la ao processo do TCE antes do julgamento do Agravo, porque ela suspende o item III do Despacho 1622/26-GCFAMG e o Acórdão 3179/2026.
+- Sem resposta de Vinicius (Guaratuba), Pedro Ivo ou Dr. Pedro.
+- Alerta: e-mails com cara de phishing na caixa CTA ("Bradesco Net Empresa token" e "Departamento Financeiro nota 915862"), vindos de domínios estranhos. Não clicar.

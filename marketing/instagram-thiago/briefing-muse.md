@@ -54,3 +54,25 @@ Feed: segunda, quarta e sexta, às 7h ou 19h. Stories: diariamente, de 2 a 4.
 13. 11/01 – Autoridade – carrossel post13 – Diretor comercial ou vendedor sênior? O papel do diretor é construir o sistema que vende.
 
 Hashtags (5 por post, alternar): #estrategiacomercial #gestaodenegocios #contratacoespublicas #diretorcomercial #empreendedorismo #businessplan #lideranca #inovacao
+
+## Atualização 18/12/2026 – após o relatório do Muse (17/12)
+
+Diagnóstico: alcance cresceu (13.688 views em 30 dias, 61,6% de não seguidores), mas conversão em seguidor é quase nula (+6 líquidos), 0 salvamentos e 0 Reels. Prioridade: Reels com gancho de dor + número concreto + pergunta final.
+
+Ajustes obrigatórios aos roteiros do Muse:
+- Reel 3: não dizer "15 anos" nem citar "limpeza urbana" (decisão do Thiago). Usar: "Anos de operação me ensinaram o que nenhum curso ensina." e "Comecei no chão da operação: obra grande, equipe grande, prazo apertado."
+- Cenas de obra: sem logotipo de órgão, sem placa de obra, sem identificar contrato público, local ou servidor.
+- Reel 1: só usar o CTA "Comenta DECISÃO" se o roteiro de reunião de 15 minutos existir e for enviado no mesmo dia; caso contrário, CTA em pergunta.
+- Reel 5: citar a referência do versículo (Salmo 90:17).
+- Viagens: publicar depois do retorno, não em tempo real.
+
+Grade semanal (a partir de 22/12):
+- Segunda: Reel de dor (roteiros 1, 2, 4).
+- Quarta: carrossel "salvável" (lista, passo a passo, números) – artes já produzidas.
+- Sexta: Reel de trajetória ou fé e gestão (roteiros 3 e 5).
+- Domingo: post de fé/família (o conteúdo que mais engaja), sem repetir foto.
+
+Perfil (para converter visita em seguidor):
+- Fixar 3 posts: Reel 3 (trajetória), VÖGELE (melhor post profissional), primeiro carrossel salvável.
+- Destaques: "Quem sou", "Gestão", "Bastidores", "Fé".
+- Medição: tabela semanal do relatório do Muse, toda segunda-feira.

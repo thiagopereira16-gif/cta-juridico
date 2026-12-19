@@ -32,7 +32,6 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 /* hero com fotos em transição */
 .hero{position:relative;height:min(88vh,760px);min-height:560px;overflow:hidden;color:#fff;background:var(--pri2)}
 .hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);animation:fade 36s infinite}
-.hero .s1{background-image:url(img/cidade-por-do-sol.jpg);animation-delay:0s}
 .hero .s2{background-image:url(img/usina-energia-porto.jpg);animation-delay:6s}
 .hero .s3{background-image:url(img/obra-ponte-aerea.jpg);animation-delay:12s}
 .hero .s4{background-image:url(img/varredeira-noturna.jpg);background-position:62% 40%;animation-delay:18s}
@@ -40,6 +39,7 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 .hero .s6{background-image:url(img/obra-rodovia.jpg);animation-delay:30s}
 @keyframes fade{0%{opacity:0;transform:scale(1.1)}3%{opacity:1}16.7%{opacity:1}20.5%{opacity:0;transform:scale(1)}100%{opacity:0}}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ino video.bg{inset:0;width:100%;height:100%;object-fit:cover;animation:none;opacity:.9}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,58,70,.94) 0%,rgba(11,58,70,.78) 38%,rgba(11,58,70,.25) 70%,rgba(11,58,70,.1) 100%)}
 .hero .diag{position:absolute;right:-6%;top:0;height:100%;width:34%;background:linear-gradient(160deg,rgba(42,157,143,.55),rgba(42,157,143,0));clip-path:polygon(38% 0,100% 0,100% 100%,0 100%)}
 .hero .diag2{position:absolute;right:22%;bottom:0;width:6px;height:46%;background:var(--ac);transform:skewX(-18deg);opacity:.9}
@@ -191,7 +191,7 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 .hero .ctas .btn{width:100%;justify-content:center}.photo .tag{right:8px}}
 @media(max-width:1040px){.ino-cards{grid-template-columns:repeat(2,1fr)}.ref{grid-template-columns:1fr}.ref .ph{min-height:240px}}
 @media(max-width:600px){.ino{padding:84px 0}.ino-cards{grid-template-columns:1fr}.ino-cards a{height:300px}.ref .tx{padding:28px 24px}.cons,.pub{background-attachment:scroll}}
-@media(prefers-reduced-motion:reduce){.ino .bg,.hero .slide{animation:none}.hero .s1{opacity:1}}
+@media(prefers-reduced-motion:reduce){.ino .bg,.hero .slide{animation:none}.ino video.bg{display:none}}
 </style></head>
 <body>
 <div class="util"><div class="wrap"><span class="l">Engenharia e soluções urbanas para o setor público e a iniciativa privada</span>
@@ -201,8 +201,8 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <a class="btn" href="#contato">Solicitar proposta</a></div></header>
 
 <section class="hero" style="padding:0">
-<div class="slide s1"></div><div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div><div class="slide s6"></div>
-<!-- Vídeo de fundo opcional: inserir aqui <video autoplay muted loop playsinline poster="img/cidade-por-do-sol.jpg"><source src="video/hero.mp4" type="video/mp4"></video> quando houver arquivo licenciado. -->
+<video class="hv" autoplay muted loop playsinline preload="auto" poster="img/poster-coleta.jpg" aria-hidden="true"><source src="video/coleta-aerea.webm" type="video/webm"><source src="video/coleta-aerea.mp4" type="video/mp4"></video>
+<div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div><div class="slide s6"></div>
 <div class="shade"></div><div class="diag"></div><div class="diag2"></div>
 <div class="wrap"><div class="kick">Engenharia e soluções urbanas</div>
 <h1>Cidades inteligentes. <b>Soluções reais.</b></h1>
@@ -262,7 +262,7 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <p class="aviso">Imagens ilustrativas de banco de imagens licenciado (Pexels). Não retratam frota própria nem obras executadas pela Urbanex.</p>
 </div></section>
 
-<section id="inovacao" class="ino"><div class="bg"></div><div class="wrap">
+<section id="inovacao" class="ino"><div class="bg"></div><video class="bg" autoplay muted loop playsinline preload="metadata" poster="img/usina-energia-fosso.jpg" aria-hidden="true"><source src="video/triagem-esteira.webm" type="video/webm"><source src="video/triagem-esteira.mp4" type="video/mp4"></video><div class="wrap">
 <div class="kick">Inovação e economia circular</div>
 <h2>Do resíduo ao recurso: <b>triagem, reciclagem e energia.</b></h2>
 <p class="lead">As cidades de referência na Europa tratam o resíduo como insumo: triagem mecanizada, reciclagem em escala e recuperação energética do rejeito. É esse padrão que a Urbanex leva ao planejamento, à estruturação de projetos e à operação no Brasil.</p>

@@ -66,4 +66,12 @@ Observações:
 - Amager Bakke e Ferrybridge são instalações reais de terceiros. O site e a apresentação as tratam como referência internacional, com aviso expresso de que não são instalações da Urbanex. Não usar essas fotos em material que sugira autoria, operação ou participação da Urbanex nesses empreendimentos.
 - Marcas visíveis: Caterpillar (triagem-alemanha) e Bucher (varredeira-noturna).
 - Descartadas por texto estrangeiro, logotipo de empresa operadora identificável ou baixa qualidade: fotos 39839876, 10181099, 29693630 e 23436744 (Pexels); kIY2punnbZM, LZEHepm5yp8, I4703i3jUZ4, VfDAFJEkeUs, LReG2WMrTc0, LYaghnhKt5s e RiQk4l1rCK8 (Unsplash).
-- Vídeo de fundo: o site já tem o ponto de inserção comentado no hero (video/hero.mp4). Os servidores de vídeo dos bancos de imagens estão bloqueados neste ambiente. Até que sejam liberados, o efeito de movimento é obtido com zoom lento (Ken Burns) sobre as fotos.
+- Vídeos de fundo (Pexels, licença Pexels), recortados em 14 s, sem áudio, em MP4 (H.264) e WebM (VP9):
+
+| Arquivo | Vídeo | Autor | Uso |
+|---|---|---|---|
+| video/coleta-aerea.mp4 / .webm | pexels.com/video/30937832 (vista aérea de caminhão de coleta) | K | primeiro quadro do hero (pôster: img/poster-coleta.jpg) |
+| video/triagem-esteira.mp4 / .webm | pexels.com/video/29702573 (esteira de processamento de resíduos, vista aérea) | K | fundo da seção Inovação (pôster: usina-energia-fosso.jpg) |
+
+- O vídeo 10170423 foi descartado porque mostra marca de operadora estrangeira e texto em croata.
+- Quem ativa a redução de movimento no sistema vê apenas as fotos, sem vídeo nem zoom.

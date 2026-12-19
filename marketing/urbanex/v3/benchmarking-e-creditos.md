@@ -29,5 +29,15 @@ Nenhuma marca, foto, texto ou layout foi copiado; apenas padrões gerais de comp
 | engenheiros.jpg | pexels.com/photo/8961146 | Mikael Blomkvist |
 | consultoria.jpg | pexels.com/photo/7433844 | Vlada Karpovich |
 | reciclagem.jpg (reserva) | pexels.com/photo/39839890 | Sinan KRIYA |
+| caminhao-coleta.jpg | pexels.com/photo/33834437 | Tahir Xəlfəquliyev |
+| caminhao-cacamba.jpg | pexels.com/photo/29506754 | Deyler Rivera Segura |
+| caminhao-fora-de-estrada.jpg | pexels.com/photo/14475776 | David McElwee |
+| maquina-carregadeira.jpg | pexels.com/photo/33321431 | TimePRO TV |
+| terraplenagem.jpg | pexels.com/photo/5328418 | Ilya |
+| obra-rodovia.jpg | pexels.com/photo/11701517 | Daniel Ellis |
+| obra-ponte.jpg | pexels.com/photo/11239430 | Om |
+| obra-ponte-aerea.jpg | pexels.com/photo/33016636 | Cầu Đường Việt Nam |
+
+Observação: as fotos de frota e de obras são ilustrativas. Não podem ser apresentadas como frota própria ou obra executada pela Urbanex (site e apresentação trazem o aviso correspondente). Algumas mostram marcas de fabricantes (Shacman, Volvo, Caterpillar, Hyundai); se houver incômodo, substituir ou desfocar antes da publicação.
 
 As imagens foram obtidas por captura da página da foto (resolução de cerca de 1.535 px de largura). Para a publicação definitiva, baixar os originais em alta resolução pelo botão "Free download" da Pexels e substituir os arquivos de mesmo nome em site/img/.

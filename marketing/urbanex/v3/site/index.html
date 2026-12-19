@@ -31,11 +31,13 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 
 /* hero com fotos em transição */
 .hero{position:relative;height:min(88vh,760px);min-height:560px;overflow:hidden;color:#fff;background:var(--pri2)}
-.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);animation:fade 18s infinite}
+.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);animation:fade 30s infinite}
 .hero .s1{background-image:url(img/cidade-por-do-sol.jpg);animation-delay:0s}
-.hero .s2{background-image:url(img/pavimentacao-londrina.jpg);animation-delay:6s}
-.hero .s3{background-image:url(img/varricao.jpg);animation-delay:12s}
-@keyframes fade{0%{opacity:0;transform:scale(1.08)}6%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.hero .s2{background-image:url(img/obra-ponte-aerea.jpg);animation-delay:6s}
+.hero .s3{background-image:url(img/caminhao-cacamba.jpg);animation-delay:12s}
+.hero .s4{background-image:url(img/varricao.jpg);animation-delay:18s}
+.hero .s5{background-image:url(img/obra-rodovia.jpg);animation-delay:24s}
+@keyframes fade{0%{opacity:0;transform:scale(1.08)}4%{opacity:1}20%{opacity:1}25%{opacity:0;transform:scale(1)}100%{opacity:0}}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,58,70,.94) 0%,rgba(11,58,70,.78) 38%,rgba(11,58,70,.25) 70%,rgba(11,58,70,.1) 100%)}
 .hero .diag{position:absolute;right:-6%;top:0;height:100%;width:34%;background:linear-gradient(160deg,rgba(42,157,143,.55),rgba(42,157,143,0));clip-path:polygon(38% 0,100% 0,100% 100%,0 100%)}
 .hero .diag2{position:absolute;right:22%;bottom:0;width:6px;height:46%;background:var(--ac);transform:skewX(-18deg);opacity:.9}
@@ -44,9 +46,9 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 .hero h1 b{font-weight:800;display:block}.hero p{font-size:19px;max-width:560px;color:#dbe9ec;margin-bottom:36px}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .dots{position:absolute;bottom:34px;left:28px;display:flex;gap:10px}.dots i{width:42px;height:3px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
-.dots i:after{content:"";position:absolute;inset:0;background:var(--ac);transform:translateX(-100%);animation:bar 18s infinite linear}
-.dots i:nth-child(2):after{animation-delay:6s}.dots i:nth-child(3):after{animation-delay:12s}
-@keyframes bar{0%{transform:translateX(-100%)}33%{transform:translateX(0)}33.01%,100%{transform:translateX(100%)}}
+.dots i:after{content:"";position:absolute;inset:0;background:var(--ac);transform:translateX(-100%);animation:bar 30s infinite linear}
+.dots i:nth-child(2):after{animation-delay:6s}.dots i:nth-child(3):after{animation-delay:12s}.dots i:nth-child(4):after{animation-delay:18s}.dots i:nth-child(5):after{animation-delay:24s}
+@keyframes bar{0%{transform:translateX(-100%)}20%{transform:translateX(0)}20.01%,100%{transform:translateX(100%)}}
 .scroll{position:absolute;right:28px;bottom:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#cfe0e3;writing-mode:vertical-rl}
 
 /* números */
@@ -63,6 +65,18 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 .area .in{position:relative;z-index:2;padding:28px}.area .n{font-size:13px;color:var(--ac);font-weight:700;letter-spacing:.14em}
 .area h3{font-size:23px;line-height:1.2;margin:6px 0 10px}.area p{font-size:14.5px;color:#d7e6e9;max-height:0;overflow:hidden;transition:max-height .5s}
 .area:hover p{max-height:140px}.area .ln{display:block;width:36px;height:3px;background:var(--ac);margin-top:14px;transition:width .4s}.area:hover .ln{width:80px}
+
+/* frota e grandes obras */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+.gal figure{position:relative;margin:0;overflow:hidden;border-radius:6px;background:var(--pri2)}
+.gal figure.big{grid-column:span 2;grid-row:span 2}.gal figure.wide{grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;color:#fff;font-size:14px;font-weight:600;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.9))}
+.gal figcaption small{display:block;color:var(--ac);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.frota-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:34px}.frota-top .lead{margin-bottom:0}
+.frota-k{display:flex;gap:30px}.frota-k div{border-left:3px solid var(--ac);padding-left:14px}.frota-k b{display:block;color:var(--pri);font-size:15px}.frota-k span{color:var(--sub);font-size:13.5px}
+@media(max-width:1040px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.frota-top{flex-direction:column;align-items:flex-start}}
+@media(max-width:600px){.gal{grid-template-columns:1fr;grid-auto-rows:220px}.gal figure.big,.gal figure.wide{grid-column:auto;grid-row:auto}.frota-k{flex-direction:column;gap:14px}}
 
 /* empresa */
 .two{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
@@ -130,7 +144,7 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 .integ h3{color:var(--pri);font-size:18px;margin-bottom:8px}.integ p{color:var(--sub);font-size:15px}
 
 /* CTA */
-.cta{position:relative;color:#fff;text-align:center;padding:130px 0;background:url(img/pavimentacao-equipe.jpg) center/cover}
+.cta{position:relative;color:#fff;text-align:center;padding:130px 0;background:url(img/obra-ponte.jpg) center/cover}
 .cta:before{content:"";position:absolute;inset:0;background:rgba(11,58,70,.84)}
 .cta .wrap{position:relative}.cta h2{color:#fff;font-size:clamp(34px,4.4vw,56px);font-weight:300}.cta h2 b{font-weight:800}
 .cta p{color:#d2e3e6;font-size:19px;margin-bottom:30px}
@@ -165,13 +179,13 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <a class="btn" href="#contato">Solicitar proposta</a></div></header>
 
 <section class="hero" style="padding:0">
-<div class="slide s1"></div><div class="slide s2"></div><div class="slide s3"></div>
+<div class="slide s1"></div><div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div>
 <div class="shade"></div><div class="diag"></div><div class="diag2"></div>
 <div class="wrap"><div class="kick">Engenharia e soluções urbanas</div>
 <h1>Cidades inteligentes. <b>Soluções reais.</b></h1>
 <p>Limpeza urbana, gestão de resíduos, infraestrutura, engenharia e consultoria empresarial em uma só empresa, para prefeituras, governos e empresas.</p>
 <div class="ctas"><a class="btn ac" href="#areas">Conheça as áreas de atuação <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#contato">Fale conosco</a></div>
-<div class="dots"><i></i><i></i><i></i></div></div><div class="scroll">Role para conhecer</div></section>
+<div class="dots"><i></i><i></i><i></i><i></i><i></i></div></div><div class="scroll">Role para conhecer</div></section>
 
 <div class="nums"><div class="wrap"><div class="box">
 <div><b>4</b><span>áreas de atuação integradas</span></div><div><b>3</b><span>esferas de governo atendidas</span></div>
@@ -181,9 +195,9 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <div class="kick">Áreas de atuação</div><h2>Quatro frentes, uma só entrega: a cidade funcionando.</h2>
 <p class="lead">Operação de campo, obras, engenharia e inteligência de gestão, combinadas conforme a necessidade de cada contratante.</p>
 <div class="areas">
-<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/varricao.jpg)"></div><div class="in"><div class="n">01</div><h3>Limpeza urbana e resíduos</h3><p>Varrição, capina, roçagem, coleta domiciliar e seletiva, transbordo e destinação ambientalmente adequada.</p><span class="ln"></span></div></a>
-<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/pavimentacao-equipe.jpg)"></div><div class="in"><div class="n">02</div><h3>Infraestrutura e pavimentação</h3><p>Pavimentação, recapeamento, manutenção viária, terraplenagem e drenagem urbana.</p><span class="ln"></span></div></a>
-<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/engenheiros.jpg)"></div><div class="in"><div class="n">03</div><h3>Engenharia e obras</h3><p>Gestão de obras, fiscalização técnica, saneamento, áreas verdes e manutenção de espaços públicos.</p><span class="ln"></span></div></a>
+<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/caminhao-coleta.jpg)"></div><div class="in"><div class="n">01</div><h3>Limpeza urbana e resíduos</h3><p>Varrição, capina, roçagem, coleta domiciliar e seletiva, transbordo e destinação ambientalmente adequada.</p><span class="ln"></span></div></a>
+<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/obra-rodovia.jpg)"></div><div class="in"><div class="n">02</div><h3>Infraestrutura e pavimentação</h3><p>Pavimentação, recapeamento, manutenção viária, terraplenagem e drenagem urbana.</p><span class="ln"></span></div></a>
+<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/obra-ponte-aerea.jpg)"></div><div class="in"><div class="n">03</div><h3>Engenharia e obras</h3><p>Gestão de obras, fiscalização técnica, saneamento, áreas verdes e manutenção de espaços públicos.</p><span class="ln"></span></div></a>
 <a class="area rv" href="#consultoria"><div class="ph" style="background-image:url(img/consultoria.jpg)"></div><div class="in"><div class="n">04</div><h3>Consultoria empresarial</h3><p>Planejamento, custos, contratos, licitações e indicadores para empresas do setor e para a gestão pública.</p><span class="ln"></span></div></a>
 </div></div></section>
 
@@ -208,6 +222,22 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <div class="card rv"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg><h3>Engenharia e obras</h3><p>Gestão, execução e fiscalização técnica de obras e serviços de engenharia.</p></div>
 <div class="card rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/></svg><h3>Cidade inteligente</h3><p>Monitoramento de frota por GPS, painéis de indicadores e fiscalização digital.</p></div>
 </div></div></section>
+
+<section id="frota" class="alt"><div class="wrap">
+<div class="frota-top"><div><div class="kick">Frota e grandes obras</div><h2>Equipamento pesado, operação em escala.</h2>
+<p class="lead">Coleta compactadora, caminhões basculantes, carregadeiras e escavadeiras mobilizados conforme o porte de cada contrato, da coleta diária às obras de infraestrutura.</p></div>
+<div class="frota-k"><div><b>Coleta e transporte</b><span>Compactadores, basculantes, poliguindastes</span></div><div><b>Linha amarela</b><span>Escavadeiras, carregadeiras, motoniveladoras</span></div><div><b>Monitoramento</b><span>Rastreamento por GPS e telemetria</span></div></div></div>
+<div class="gal">
+<figure class="big rv"><img src="img/obra-ponte-aerea.jpg" alt="Vista aérea de ponte estaiada em construção"><figcaption><small>Infraestrutura</small>Obras de arte especiais e grandes estruturas</figcaption></figure>
+<figure class="rv"><img src="img/caminhao-coleta.jpg" alt="Caminhão compactador de coleta de resíduos"><figcaption><small>Coleta</small>Caminhão compactador</figcaption></figure>
+<figure class="rv"><img src="img/caminhao-cacamba.jpg" alt="Escavadeira carregando caminhão basculante"><figcaption><small>Terraplenagem</small>Carga e transporte de material</figcaption></figure>
+<figure class="rv"><img src="img/maquina-carregadeira.jpg" alt="Pá carregadeira em pátio de agregados"><figcaption><small>Equipamentos</small>Pá carregadeira</figcaption></figure>
+<figure class="rv"><img src="img/caminhao-fora-de-estrada.jpg" alt="Caminhão fora de estrada em pedreira"><figcaption><small>Mineração e agregados</small>Caminhão fora de estrada</figcaption></figure>
+<figure class="wide rv"><img src="img/obra-rodovia.jpg" alt="Vista aérea de obra rodoviária com viaduto"><figcaption><small>Rodovias</small>Viadutos e obras rodoviárias</figcaption></figure>
+<figure class="wide rv"><img src="img/terraplenagem.jpg" alt="Escavadeira e caminhão em obra de drenagem às margens de rio"><figcaption><small>Drenagem e saneamento</small>Movimentação de terra e canais</figcaption></figure>
+</div>
+<p class="aviso">Imagens ilustrativas de banco de imagens licenciado (Pexels). Não retratam frota própria nem obras executadas pela Urbanex.</p>
+</div></section>
 
 <section id="consultoria" class="cons"><div class="wrap">
 <div class="kick">Consultoria empresarial</div><h2>Inteligência de gestão para quem opera e para quem contrata.</h2>

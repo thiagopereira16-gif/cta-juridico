@@ -68,9 +68,9 @@ sl.append(im)
 
 # 3 áreas de atuação: quatro cartões com foto
 im = fundo(); d = ImageDraw.Draw(im); kick(d, 120, 100, "Áreas de atuação"); titulo(d, 120, 150, "Quatro frentes, uma só entrega: a cidade funcionando.", 1680, tam=56)
-areas = [("varricao", "01", "Limpeza urbana e resíduos", "Varrição, capina, coleta, transbordo e destinação."),
-         ("pavimentacao-equipe", "02", "Infraestrutura e pavimentação", "Pavimentação, recapeamento, terraplenagem e drenagem."),
-         ("engenheiros", "03", "Engenharia e obras", "Gestão, execução e fiscalização técnica de obras."),
+areas = [("caminhao-coleta", "01", "Limpeza urbana e resíduos", "Varrição, capina, coleta, transbordo e destinação."),
+         ("obra-rodovia", "02", "Infraestrutura e pavimentação", "Pavimentação, recapeamento, terraplenagem e drenagem."),
+         ("obra-ponte-aerea", "03", "Engenharia e obras", "Gestão, execução e fiscalização técnica de obras."),
          ("consultoria", "04", "Consultoria empresarial", "Operações, custos, contratos, licitações e indicadores.")]
 cw = (W - 240 - 3 * 30) // 4
 for i, (n, num, t, s) in enumerate(areas):
@@ -99,7 +99,34 @@ for i, (t, s) in enumerate(sv):
     texto(d, x + 32, yy + 8, s, cw - 64, SUB, 24, esp=1.35)
 sl.append(im)
 
-# 5 consultoria empresarial: foto ao fundo
+# 5 frota e equipamentos: mosaico de fotos
+AVISO = "Imagens ilustrativas (Pexels). Não retratam frota própria nem obras executadas pela Urbanex."
+def cartao(im, n, x, y, w, h, tag, cap, fx=.5, fy=.5):
+    sombra(im, (x, y, x + w, y + h), 12, 26)
+    ph = foto(n, w, h, fx, fy); ph.alpha_composite(grad(w, h, PRI2, 0, 235, True).crop((0, 0, w, h)))
+    m = Image.new("L", ph.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], 12, fill=255); im.paste(ph, (x, y), m)
+    d = ImageDraw.Draw(im); d.text((x + 26, y + h - 84), tag.upper(), font=font("Inter-Bold.otf", 19), fill=AC)
+    d.text((x + 26, y + h - 54), cap, font=font("Inter-SemiBold.otf", 27), fill=BR)
+im = fundo(); d = ImageDraw.Draw(im); kick(d, 120, 100, "Frota e equipamentos"); titulo(d, 120, 150, "Equipamento pesado, operação em escala.", 1680, tam=56)
+cartao(im, "caminhao-coleta", 120, 290, 840, 650, "Coleta", "Caminhão compactador", .5, .5)
+bw = (W - 240 - 840 - 30 - 30) // 2; bh = (650 - 30) // 2
+for i, (n, tg, cp) in enumerate([("caminhao-cacamba", "Terraplenagem", "Caminhão basculante"), ("maquina-carregadeira", "Equipamentos", "Pá carregadeira"),
+                                 ("caminhao-fora-de-estrada", "Agregados", "Caminhão fora de estrada"), ("terraplenagem", "Drenagem", "Escavação e carga")]):
+    cartao(im, n, 990 + (i % 2) * (bw + 30), 290 + (i // 2) * (bh + 30), bw, bh, tg, cp)
+d = ImageDraw.Draw(im); d.text((W - 120, 958), AVISO, font=font("Inter-Regular.otf", 19), fill=SUB, anchor="ra")
+sl.append(im)
+
+# 6 grandes obras: foto em tela cheia
+im = foto("obra-ponte-aerea", W, H, .5, .5); im.alpha_composite(grad(W, H, PRI2, 250, 30)); d = ImageDraw.Draw(im)
+d.polygon([(1180, 640), (1195, 640), (1136, 985), (1121, 985)], fill=AC)
+kick(d, 120, 110, "Grandes obras", AC); y = titulo(d, 120, 165, "Infraestrutura que conecta cidades.", 820, BR, 64)
+texto(d, 120, y + 14, "Pontes, viadutos, rodovias, drenagem e saneamento: engenharia para obras de grande porte, do planejamento à medição.", 800, (214, 230, 233), 29)
+for i, (n, tg, cp) in enumerate([("obra-rodovia", "Rodovias", "Viadutos e acessos"), ("obra-ponte", "Obras de arte", "Pontes estaiadas")]):
+    cartao(im, n, 120 + i * 420, 620, 390, 300, tg, cp)
+d = ImageDraw.Draw(im); d.text((120, 944), AVISO, font=font("Inter-Regular.otf", 19), fill=(200, 218, 222))
+sl.append(im)
+
+# 7 consultoria empresarial: foto ao fundo
 im = foto("consultoria", W, H, .5, .5); im.alpha_composite(grad(W, H, PRI2, 250, 175)); d = ImageDraw.Draw(im)
 kick(d, 120, 100, "Consultoria empresarial", AC); titulo(d, 120, 150, "Inteligência de gestão para quem opera e para quem contrata.", 1680, BR, 54)
 cs = [("Estruturação de operações", "Equipes, frota, rotas e turnos dimensionados."), ("Custos e formação de preços", "Planilhas, BDI e viabilidade econômico-financeira."),
@@ -179,7 +206,7 @@ d.text((W - 120, 1030), "Imagens: Pexels", font=font("Inter-Regular.otf", 18), f
 sl.append(im)
 
 for n, s in enumerate(sl, 1):
-    if 1 < n < len(sl): rodape(s, n, escuro=(n == 5), x0=940 if n == 2 else 120, x1=1000 if n == 7 else W - 120)
+    if 1 < n < len(sl): rodape(s, n, escuro=(n in (6, 7)), x0=940 if n == 2 else 120, x1=1000 if n == 9 else W - 120)
 A = os.path.join(B, "apresentacao"); os.makedirs(A, exist_ok=True); rgb = [s.convert("RGB") for s in sl]
 rgb[0].save(f"{A}/urbanex-apresentacao-v3.pdf", save_all=True, append_images=rgb[1:], resolution=150)
 from pptx import Presentation
@@ -188,7 +215,7 @@ p = Presentation(); p.slide_width, p.slide_height = Emu(12192000), Emu(6858000)
 for i, s in enumerate(rgb, 1):
     fn = f"{A}/_s{i}.jpg"; s.save(fn, quality=90); x = p.slides.add_slide(p.slide_layouts[6]); x.shapes.add_picture(fn, 0, 0, p.slide_width, p.slide_height); os.remove(fn)
 p.save(f"{A}/urbanex-apresentacao-v3.pptx")
-t = Image.new("RGB", (480 * 2, 270 * 5), "white")
+t = Image.new("RGB", (480 * 2, 270 * ((len(rgb) + 1) // 2)), "white")
 for i, s in enumerate(rgb): t.paste(s.resize((480, 270)), ((i % 2) * 480, (i // 2) * 270))
 t.save(f"{A}/previa.png")
 print("ok", len(sl))

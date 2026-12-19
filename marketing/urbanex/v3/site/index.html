@@ -3,421 +3,552 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Urbanex | Engenharia e Soluções Urbanas</title>
-<meta name="description" content="Cidades inteligentes. Soluções reais. Limpeza urbana, gestão de resíduos, pavimentação, engenharia e consultoria empresarial para o setor público e a iniciativa privada.">
+<meta name="claude:search" content="Site institucional de uma empresa de engenharia urbana, com menu lateral de abas: limpeza urbana, coleta de resíduos, usinas de triagem, pavimentação, obras, frota, inovação, consultoria empresarial e contato. Página inicial com fotos em transição e atalhos para cada área, paleta areia e petróleo.">
+<meta name="description" content="Cidades inteligentes. Soluções reais. Limpeza urbana, coleta e usinas de triagem, pavimentação, engenharia e obras e consultoria empresarial para o setor público e a iniciativa privada.">
 <link rel="icon" href="simbolo.png">
 <style>
-:root{--pri:#0f4c5c;--pri2:#0b3a46;--sec:#2a9d8f;--ac:#e9c46a;--bg:#f7f4ee;--txt:#1f2933;--sub:#5b6773;--line:#e6e0d4}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:#fff;line-height:1.65}
+:root{--pri:#0f4c5c;--pri2:#0b3a46;--dk:#071f26;--sec:#2a9d8f;--ac:#e9c46a;--bg:#f7f4ee;--txt:#1f2933;--sub:#5b6773;--line:#e6e0d4;--side:276px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:#fff;line-height:1.6;overflow-x:clip}
 a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
-.kick{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sec);margin-bottom:12px;display:flex;align-items:center;gap:10px}
-.kick:before{content:"";width:28px;height:3px;background:var(--ac);border-radius:2px}
-h2{font-size:clamp(30px,3.4vw,44px);line-height:1.12;color:var(--pri);font-weight:800;letter-spacing:-.02em;margin-bottom:16px}
-.lead{font-size:18px;color:var(--sub);max-width:720px;margin-bottom:44px}
-section{padding:104px 0}.alt{background:var(--bg)}
-.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:4px;font-weight:700;font-size:15px;background:var(--pri);color:#fff;transition:.25s;border:2px solid var(--pri)}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sec);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.kick:before{content:"";width:26px;height:3px;background:var(--ac);border-radius:2px}
+h2{font-size:clamp(26px,2.6vw,36px);line-height:1.15;color:var(--pri);font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+.lead{font-size:16.5px;color:var(--sub);max-width:720px;margin-bottom:30px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:4px;font-weight:700;font-size:14.5px;background:var(--pri);color:#fff;transition:.25s;border:2px solid var(--pri);cursor:pointer}
 .btn:hover{background:var(--pri2);border-color:var(--pri2)}.btn.ac{background:var(--ac);border-color:var(--ac);color:var(--pri2)}.btn.ac:hover{background:#f1d68e}
 .btn.ghost{background:transparent;border-color:#fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--pri)}
-.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2}
+.btn svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.2}
+.aviso{font-size:12px;color:var(--sub);margin-top:18px}
 
-/* barra utilitária e cabeçalho */
-.util{background:var(--pri2);color:#cfe0e3;font-size:13px}.util .wrap{display:flex;justify-content:space-between;align-items:center;height:38px}
-.util .l{opacity:.85}.util .r{display:flex;gap:24px}.util a:hover{color:var(--ac)}
-header{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 2px 18px rgba(11,58,70,.08)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:86px}
-header img{height:48px}nav a{margin-left:20px;white-space:nowrap;font-weight:600;font-size:13.5px;color:var(--pri);text-transform:uppercase;letter-spacing:.05em;position:relative;padding:6px 0}
-nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--ac);transition:.25s}nav a:hover:after{width:100%}
+/* menu lateral */
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--dk);color:#cfe0e3;display:flex;flex-direction:column;z-index:40;border-right:1px solid rgba(255,255,255,.06)}
+.side .logo{padding:26px 26px 20px;display:block}.side .logo img{height:44px}
+.side nav{flex:1;overflow-y:auto;padding:6px 14px}
+.side nav a{display:flex;align-items:center;gap:13px;padding:11px 14px;border-radius:6px;font-size:14.5px;font-weight:600;color:#cfe0e3;position:relative;transition:.2s;margin-bottom:2px}
+.side nav a svg{width:19px;height:19px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;opacity:.85}
+.side nav a:hover{background:rgba(255,255,255,.06);color:#fff}
+.side nav a[aria-current]{background:rgba(233,196,106,.12);color:#fff}
+.side nav a[aria-current]:before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:2px;background:var(--ac)}
+.side nav a[aria-current] svg{stroke:var(--ac);opacity:1}
+.side nav .grp{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6f9198;font-weight:700;padding:16px 14px 6px}
+.side .foot{padding:18px 26px 24px;border-top:1px solid rgba(255,255,255,.08)}
+.side .foot .btn{width:100%;justify-content:center}
+.side .foot p{font-size:12.5px;color:#8fb0b6;margin-top:12px;line-height:1.45}
+main{margin-left:var(--side);min-height:100vh;background:#fff}
 
-/* hero com fotos em transição */
-.hero{position:relative;height:min(88vh,760px);min-height:560px;overflow:hidden;color:#fff;background:var(--pri2)}
-.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);animation:fade 36s infinite}
-.hero .s2{background-image:url(img/triagem-esteira-elevatoria.jpg);animation-delay:6s}
-.hero .s3{background-image:url(img/triagem-cabine.jpg);animation-delay:12s}
-.hero .s4{background-image:url(img/triagem-expedicao.jpg);animation-delay:18s}
-.hero .s5{background-image:url(img/usina-energia-porto.jpg);animation-delay:24s}
-.hero .s6{background-image:url(img/varredeira-noturna.jpg);background-position:62% 40%;animation-delay:30s}
-@keyframes fade{0%{opacity:0;transform:scale(1.1)}3%{opacity:1}16.7%{opacity:1}20.5%{opacity:0;transform:scale(1)}100%{opacity:0}}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ino video.bg{inset:0;width:100%;height:100%;object-fit:cover;animation:none;opacity:.9}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,58,70,.94) 0%,rgba(11,58,70,.78) 38%,rgba(11,58,70,.25) 70%,rgba(11,58,70,.1) 100%)}
-.hero .diag{position:absolute;right:-6%;top:0;height:100%;width:34%;background:linear-gradient(160deg,rgba(42,157,143,.55),rgba(42,157,143,0));clip-path:polygon(38% 0,100% 0,100% 100%,0 100%)}
-.hero .diag2{position:absolute;right:22%;bottom:0;width:6px;height:46%;background:var(--ac);transform:skewX(-18deg);opacity:.9}
-.hero .wrap{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center}
-.hero .kick{color:var(--ac)}.hero h1{font-size:clamp(40px,5.6vw,74px);line-height:1.03;font-weight:300;letter-spacing:-.03em;max-width:760px;margin-bottom:22px}
-.hero h1 b{font-weight:800;display:block}.hero p{font-size:19px;max-width:560px;color:#dbe9ec;margin-bottom:36px}
-.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
-.dots{position:absolute;bottom:34px;left:28px;display:flex;gap:10px}.dots i{width:42px;height:3px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
-.dots i:after{content:"";position:absolute;inset:0;background:var(--ac);transform:translateX(-100%);animation:bar 36s infinite linear}
-.dots i:nth-child(2):after{animation-delay:6s}.dots i:nth-child(3):after{animation-delay:12s}.dots i:nth-child(4):after{animation-delay:18s}.dots i:nth-child(5):after{animation-delay:24s}.dots i:nth-child(6):after{animation-delay:30s}
-@keyframes bar{0%{transform:translateX(-100%)}16.66%{transform:translateX(0)}16.67%,100%{transform:translateX(100%)}}
-.scroll{position:absolute;right:28px;bottom:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#cfe0e3;writing-mode:vertical-rl}
+/* abas */
+.tab{display:none}.tab.on{display:block;animation:entra .45s ease}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pad{padding:52px clamp(20px,4vw,56px) 64px;max-width:1240px}
+.alt{background:var(--bg)}
 
-/* números */
-.nums{position:relative;z-index:5;margin-top:-64px}.nums .box{background:#fff;box-shadow:0 18px 50px rgba(11,58,70,.16);display:grid;grid-template-columns:repeat(4,1fr);border-top:4px solid var(--ac)}
-.nums .box div{padding:30px 28px;border-right:1px solid var(--line)}.nums .box div:last-child{border:0}
-.nums b{display:block;font-size:42px;color:var(--pri);font-weight:800;line-height:1}.nums span{font-size:14px;color:var(--sub)}
+/* faixa de abertura de cada aba */
+.ban{position:relative;min-height:clamp(300px,44vh,420px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--pri2)}
+.ban .ph,.ban video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background-size:cover;background-position:center}
+.ban:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,31,38,.94) 0%,rgba(11,58,70,.8) 45%,rgba(11,58,70,.3) 80%,rgba(11,58,70,.15) 100%)}
+.ban .in{position:relative;z-index:2;padding:44px clamp(20px,4vw,56px);max-width:860px}
+.ban .kick{color:var(--ac)}
+.ban h1{font-size:clamp(30px,3.6vw,48px);line-height:1.08;font-weight:300;letter-spacing:-.02em;margin-bottom:14px}.ban h1 b{font-weight:800}
+.ban p{font-size:16.5px;color:#d6e6e9;max-width:640px;margin-bottom:22px}
+.ban .ctas{display:flex;gap:12px;flex-wrap:wrap}
 
-/* áreas de negócio */
-.areas{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.area{position:relative;height:440px;overflow:hidden;border-radius:6px;color:#fff;display:flex;align-items:flex-end}
-.area .ph{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .7s}
-.area:hover .ph{transform:scale(1.07)}
-.area:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,58,70,0) 30%,rgba(11,58,70,.92) 88%)}
-.area .in{position:relative;z-index:2;padding:28px}.area .n{font-size:13px;color:var(--ac);font-weight:700;letter-spacing:.14em}
-.area h3{font-size:23px;line-height:1.2;margin:6px 0 10px}.area p{font-size:14.5px;color:#d7e6e9;max-height:0;overflow:hidden;transition:max-height .5s}
-.area:hover p{max-height:140px}.area .ln{display:block;width:36px;height:3px;background:var(--ac);margin-top:14px;transition:width .4s}.area:hover .ln{width:80px}
+/* início */
+.hero{position:relative;height:clamp(440px,66vh,600px);overflow:hidden;color:#fff;background:var(--pri2) url(img/varricao.jpg) center/cover}
+.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:fade 36s infinite}
+.hero .s1{background-image:url(img/varricao.jpg)}
+.hero .s2{background-image:url(img/pavimentacao-londrina.jpg);animation-delay:6s}
+.hero .s3{background-image:url(img/triagem-galpao.jpg);animation-delay:12s}
+.hero .s4{background-image:url(img/obra-ponte-aerea.jpg);animation-delay:18s}
+.hero .s5{background-image:url(img/caminhao-coleta.jpg);animation-delay:24s}
+.hero .s6{background-image:url(img/consultoria.jpg);animation-delay:30s}
+@keyframes fade{0%{opacity:0;transform:scale(1.08)}3%{opacity:1}16.7%{opacity:1}20.5%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,31,38,.94) 0%,rgba(11,58,70,.78) 42%,rgba(11,58,70,.25) 78%,rgba(11,58,70,.1) 100%)}
+.hero .in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(20px,4vw,56px);max-width:860px}
+.hero .kick{color:var(--ac)}
+.hero h1{font-size:clamp(36px,4.8vw,64px);line-height:1.04;font-weight:300;letter-spacing:-.03em;margin-bottom:18px}.hero h1 b{font-weight:800;display:block}
+.hero p{font-size:17.5px;max-width:560px;color:#dbe9ec;margin-bottom:28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.legenda{position:absolute;right:clamp(20px,4vw,56px);top:26px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:60%}
+.legenda a{font-size:12px;font-weight:600;color:#fff;background:rgba(7,31,38,.55);border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:6px 13px;backdrop-filter:blur(4px)}
+.legenda a:hover{border-color:var(--ac);color:var(--ac)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;box-shadow:0 14px 40px rgba(11,58,70,.12);border-top:4px solid var(--ac);margin:-46px clamp(20px,4vw,56px) 0;position:relative;z-index:5;max-width:1128px}
+.nums div{padding:22px 24px;border-right:1px solid var(--line)}.nums div:last-child{border:0}
+.nums b{display:block;font-size:32px;color:var(--pri);font-weight:800;line-height:1.05}.nums span{font-size:13.5px;color:var(--sub)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.tile:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(11,58,70,.13);border-color:transparent}
+.tile .im{height:170px;background-size:cover;background-position:center;position:relative}
+.tile .im span{position:absolute;left:14px;top:14px;background:var(--dk);color:var(--ac);font-size:11px;font-weight:700;letter-spacing:.12em;padding:4px 9px;border-radius:3px}
+.tile .tx{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.tile h3{font-size:17.5px;color:var(--pri);line-height:1.25;margin-bottom:6px}.tile p{font-size:14px;color:var(--sub);flex:1}
+.tile .go{margin-top:14px;font-size:13.5px;font-weight:700;color:var(--sec);display:flex;align-items:center;gap:6px}
+.tile:hover .go{color:var(--pri)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.box{border-radius:8px;padding:30px}.box.dk{background:var(--pri2);color:#fff}.box.dk h2{color:#fff}.box.dk .lead{color:#cfe0e3}
+.box.lt{background:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chips span{border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:7px 14px;font-size:13.5px;font-weight:600}
+.box.lt .chips span,.pad .chips span{border-color:var(--line);background:#fff;color:var(--pri)}
+.ban .chips span{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff}
+.box ul{list-style:none;display:grid;gap:10px}.box li{padding-left:20px;position:relative;font-size:15px;color:var(--sub)}
+.box li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--ac);transform:rotate(45deg)}
+.box li b{color:var(--pri)}
 
-/* frota e grandes obras */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
-.gal figure{position:relative;margin:0;overflow:hidden;border-radius:6px;background:var(--pri2)}
+/* serviços de cada área */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 22px 20px;position:relative;transition:.25s}
+.svc div:hover{box-shadow:0 14px 34px rgba(11,58,70,.1);transform:translateY(-3px)}
+.svc b{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--pri);color:var(--ac);font-size:13px;margin-bottom:12px}
+.svc h3{font-size:16.5px;color:var(--pri);margin-bottom:5px;line-height:1.3}.svc p{font-size:14px;color:var(--sub)}
+.sub{margin-top:46px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:210px;gap:12px}
+.gal figure{position:relative;margin:0;overflow:hidden;border-radius:8px;background:var(--pri2)}
 .gal figure.big{grid-column:span 2;grid-row:span 2}.gal figure.wide{grid-column:span 2}
-.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.gal figure:hover img{transform:scale(1.06)}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;color:#fff;font-size:14px;font-weight:600;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.9))}
-.gal figcaption small{display:block;color:var(--ac);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
-.frota-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:34px}.frota-top .lead{margin-bottom:0}
-.frota-k{display:flex;gap:30px}.frota-k div{border-left:3px solid var(--ac);padding-left:14px}.frota-k b{display:block;color:var(--pri);font-size:15px}.frota-k span{color:var(--sub);font-size:13.5px}
-@media(max-width:1040px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.frota-top{flex-direction:column;align-items:flex-start}}
-@media(max-width:600px){.gal{grid-template-columns:1fr;grid-auto-rows:220px}.gal figure.big,.gal figure.wide{grid-column:auto;grid-row:auto}.frota-k{flex-direction:column;gap:14px}}
+.gal img,.gal video{width:100%;height:100%;object-fit:cover;transition:transform .8s}.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:36px 16px 12px;color:#fff;font-size:13.5px;font-weight:600;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.92))}
+.gal figcaption small{display:block;color:var(--ac);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.live{position:absolute;top:12px;left:12px;z-index:2;background:rgba(7,31,38,.72);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.12em;padding:5px 9px;border-radius:3px;display:flex;align-items:center;gap:7px}
+.live:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ac);animation:pisca 1.6s infinite}
+@keyframes pisca{50%{opacity:.25}}
+.fim{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:40px;padding:24px 28px;background:var(--pri2);border-radius:8px;color:#fff}
+.fim p{font-size:16px;color:#d6e6e9;max-width:640px}.fim p b{color:#fff}
 
-/* empresa */
-.two{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
-.photo{position:relative}.photo img{border-radius:6px;box-shadow:0 22px 50px rgba(11,58,70,.2)}
-.photo:after{content:"";position:absolute;left:-18px;bottom:-18px;width:46%;height:46%;border:4px solid var(--ac);border-radius:6px;z-index:-1}
-.photo .tag{position:absolute;right:-14px;top:28px;background:var(--pri);color:#fff;padding:16px 20px;border-radius:4px;font-size:14px;max-width:220px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
-.photo .tag b{color:var(--ac);display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.mvv{display:grid;gap:14px;margin-top:28px}.mvv div{border-left:3px solid var(--sec);padding:4px 0 4px 18px}
-.mvv b{color:var(--pri);font-size:15px}.mvv p{color:var(--sub);font-size:15px}
+/* usinas de triagem */
+.fluxo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;position:relative}
+.fluxo:before{content:"";position:absolute;left:3%;right:3%;top:150px;height:3px;background:linear-gradient(90deg,var(--ac),var(--sec))}
+.etapa{position:relative;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 10px 26px rgba(11,58,70,.07)}
+.etapa img{width:100%;height:140px;object-fit:cover}
+.etapa .nn{position:absolute;top:120px;left:14px;width:38px;height:38px;border-radius:50%;background:var(--ac);color:var(--pri2);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px;box-shadow:0 0 0 5px #fff}
+.etapa .tx{padding:26px 14px 16px}.etapa h3{font-size:15px;color:var(--pri);line-height:1.25;margin-bottom:5px}.etapa p{font-size:13px;color:var(--sub);line-height:1.5}
+.equip{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.equip .ph{border-radius:8px;min-height:380px;background:url(img/triagem-linha-galpao.jpg) center/cover;box-shadow:0 20px 50px rgba(11,58,70,.16)}
+.equip ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:16px 0 24px}
+.equip li{border-left:3px solid var(--ac);padding:3px 0 3px 13px}.equip li b{display:block;color:var(--pri);font-size:14.5px}.equip li span{color:var(--sub);font-size:13px}
+.mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mods div{background:var(--pri);color:#fff;border-radius:8px;padding:24px 22px}
+.mods div:nth-child(2){background:var(--pri2)}.mods div:nth-child(3){background:#13606f}.mods div:nth-child(4){background:var(--sec)}
+.mods b{display:block;font-size:12px;letter-spacing:.16em;color:var(--ac);margin-bottom:8px}.mods h3{font-size:17px;line-height:1.25;margin-bottom:6px}.mods p{font-size:13.5px;color:#d6e6e9}
 
-/* serviços */
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:30px 26px;transition:.3s;position:relative;overflow:hidden}
-.card:after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--sec);transition:.35s}
-.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,58,70,.12)}.card:hover:after{width:100%}
-.card svg{width:44px;height:44px;stroke:var(--sec);fill:none;stroke-width:1.6;margin-bottom:18px}
-.card h3{font-size:18px;color:var(--pri);margin-bottom:8px}.card p{font-size:14.5px;color:var(--sub)}
-
-/* consultoria */
-.cons{position:relative;color:#fff;background:url(img/consultoria.jpg) center/cover fixed}
-.cons:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(11,58,70,.96) 0%,rgba(11,58,70,.88) 52%,rgba(15,76,92,.55) 100%)}
-.cons .wrap{position:relative}.cons h2{color:#fff}.cons .lead{color:#d2e3e6}.cons .kick{color:var(--ac)}
-.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.citem{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:26px;backdrop-filter:blur(4px);transition:.3s}
-.citem:hover{background:rgba(255,255,255,.13);border-color:var(--ac)}
-.citem .ic{width:44px;height:44px;border-radius:50%;background:var(--ac);color:var(--pri2);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:16px}
-.citem h3{font-size:18px;margin-bottom:8px}.citem p{font-size:14.5px;color:#cfe0e3}
-.publicos{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.publicos span{border:1px solid rgba(255,255,255,.35);border-radius:40px;padding:8px 18px;font-size:14px}
-.nota{font-size:12.5px;color:#a9c3c8;margin-top:22px}
-
-/* painel de indicadores */
-.dash{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;box-shadow:0 10px 30px rgba(11,58,70,.06)}
-.panel h4{font-size:14px;color:var(--sub);font-weight:600;margin-bottom:4px}.panel .big{font-size:30px;font-weight:800;color:var(--pri)}
-.panel .up{font-size:13px;color:var(--sec);font-weight:700}
-.bars{display:flex;align-items:flex-end;gap:10px;height:170px;margin-top:18px;border-bottom:1px solid var(--line)}
+/* inovação */
+.ino-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ino-cards a{position:relative;display:block;height:320px;border-radius:8px;overflow:hidden;background:var(--pri2)}
+.ino-cards img{width:100%;height:100%;object-fit:cover;transition:transform 1s}.ino-cards a:hover img{transform:scale(1.06)}
+.ino-cards .in{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 18px;color:#fff;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.96) 55%)}
+.ino-cards small{display:block;color:var(--ac);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:5px}
+.ino-cards h3{font-size:17px;line-height:1.2;margin-bottom:5px}.ino-cards p{font-size:13px;color:#cfe0e3;line-height:1.5}
+.ref{display:grid;grid-template-columns:1.2fr 1fr;border-radius:8px;overflow:hidden;background:var(--pri2);color:#fff}
+.ref .ph{min-height:300px;background:url(img/usina-energia-cidade.jpg) center/cover}
+.ref .tx{padding:34px 36px}.ref h3{font-size:22px;line-height:1.22;margin-bottom:10px}.ref p{color:#cfe0e3;font-size:15px;margin-bottom:16px}
+.ref ul{list-style:none;display:grid;gap:9px}.ref li{padding-left:18px;position:relative;font-size:14px}.ref li:before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;background:var(--ac);transform:rotate(45deg)}
+.dash{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px}
+.panel h4{font-size:13.5px;color:var(--sub);font-weight:600;margin-bottom:4px}.panel .big{font-size:26px;font-weight:800;color:var(--pri)}
+.panel .up{font-size:12.5px;color:var(--sec);font-weight:700}
+.bars{display:flex;align-items:flex-end;gap:9px;height:150px;margin-top:16px;border-bottom:1px solid var(--line)}
 .bars i{flex:1;background:linear-gradient(180deg,var(--sec),var(--pri));border-radius:4px 4px 0 0;height:0;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
-.bars i.g{background:linear-gradient(180deg,var(--ac),#d4a63a)}
-.vis .bars i{height:var(--h)}
-.lbl{display:flex;gap:10px;font-size:11px;color:var(--sub);margin-top:6px}.lbl span{flex:1;text-align:center}
-.donut{display:flex;align-items:center;gap:18px;margin-top:16px}.donut svg{width:140px;height:140px;transform:rotate(-90deg)}
+.bars i.g{background:linear-gradient(180deg,var(--ac),#d4a63a)}.vis .bars i{height:var(--h)}
+.lbl{display:flex;gap:9px;font-size:11px;color:var(--sub);margin-top:6px}.lbl span{flex:1;text-align:center}
+.donut{display:flex;align-items:center;gap:16px;margin-top:14px}.donut svg{width:126px;height:126px;transform:rotate(-90deg)}
 .donut circle{fill:none;stroke-width:16}.donut .bg{stroke:#eef2f2}.donut .v{stroke:var(--sec);stroke-dasharray:0 400;transition:stroke-dasharray 1.6s}
 .vis .donut .v{stroke-dasharray:var(--d) 400}.leg div{font-size:13px;color:var(--sub);display:flex;align-items:center;gap:8px;margin-bottom:6px}.leg i{width:10px;height:10px;border-radius:2px;display:inline-block}
-.line svg{width:100%;height:150px;margin-top:14px}.line path.l{fill:none;stroke:var(--pri);stroke-width:3;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2s}
+.line svg{width:100%;height:140px;margin-top:12px}.line path.l{fill:none;stroke:var(--pri);stroke-width:3;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2s}
 .vis .line path.l{stroke-dashoffset:0}.line path.a{fill:url(#ga);opacity:0;transition:opacity 1.6s .6s}.vis .line path.a{opacity:1}
-.aviso{font-size:12.5px;color:var(--sub);margin-top:16px}
-/* inovação e economia circular: fundo fotográfico com zoom lento (efeito de vídeo) */
-.ino{position:relative;color:#fff;overflow:hidden;background:var(--pri2);padding:120px 0 110px}
-.ino .bg{position:absolute;inset:-4%;background:url(img/usina-energia-fosso.jpg) center/cover;animation:kb 26s ease-in-out infinite alternate}
-.ino:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(11,58,70,.95) 0%,rgba(11,58,70,.86) 46%,rgba(11,58,70,.55) 100%)}
-@keyframes kb{0%{transform:scale(1) translate(0,0)}100%{transform:scale(1.14) translate(-2%,-1.5%)}}
-.ino .wrap{position:relative;z-index:2}.ino h2{color:#fff;font-weight:300}.ino h2 b{font-weight:800}.ino .kick{color:var(--ac)}.ino .lead{color:#d2e3e6}
-.ino-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.ino-cards a{position:relative;display:block;height:360px;border-radius:6px;overflow:hidden;background:#0b3a46;box-shadow:0 20px 50px rgba(0,0,0,.25)}
-.ino-cards img{width:100%;height:100%;object-fit:cover;transition:transform 1s}.ino-cards a:hover img{transform:scale(1.07)}
-.ino-cards .in{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 22px;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.96) 55%)}
-.ino-cards small{display:block;color:var(--ac);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
-.ino-cards h3{font-size:19px;line-height:1.2;margin-bottom:6px}.ino-cards p{font-size:13.5px;color:#cfe0e3;line-height:1.5}
-.ref{display:grid;grid-template-columns:1.25fr 1fr;gap:0;margin-top:46px;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
-.ref .ph{min-height:330px;background:url(img/usina-energia-cidade.jpg) center/cover}
-.ref .tx{padding:40px 44px}.ref h3{font-size:24px;line-height:1.2;margin-bottom:12px}.ref p{color:#cfe0e3;font-size:15.5px;margin-bottom:18px}
-.ref ul{list-style:none;display:grid;gap:10px}.ref li{padding-left:18px;position:relative;font-size:14.5px}.ref li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--ac);transform:rotate(45deg)}
-.ino .aviso{color:#9fbcc2}
 
-/* setor público */
-.pub{background:linear-gradient(120deg,rgba(11,58,70,.95),rgba(15,76,92,.86) 60%,rgba(19,96,111,.7)),url(img/usina-energia-porto.jpg) center/cover fixed;color:#fff;position:relative;overflow:hidden}
-.pub:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border:60px solid rgba(233,196,106,.12);border-radius:50%}
-.pub h2{color:#fff}.pub .lead{color:#cfe0e3;margin-bottom:0}
-.pub ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.pub li{background:rgba(255,255,255,.08);border-left:3px solid var(--ac);padding:15px 18px;font-weight:600}
-
-/* método */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s;position:relative}
-.steps:before{content:"";position:absolute;top:27px;left:10%;right:10%;height:2px;background:var(--line)}
-.steps div{text-align:center;padding:0 12px;position:relative}
-.steps div:before{counter-increment:s;content:counter(s,decimal-leading-zero);display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:#fff;border:2px solid var(--sec);color:var(--pri);font-weight:800;position:relative}
-.steps h3{color:var(--pri);font-size:17px}.steps p{font-size:14px;color:var(--sub)}
-
-/* integridade */
-.integ{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.integ div{background:#fff;border-radius:6px;padding:30px;border-top:4px solid var(--sec)}
-.integ h3{color:var(--pri);font-size:18px;margin-bottom:8px}.integ p{color:var(--sub);font-size:15px}
-
-/* CTA */
-.cta{position:relative;color:#fff;text-align:center;padding:130px 0;background:url(img/obra-ponte.jpg) center/cover}
-.cta:before{content:"";position:absolute;inset:0;background:rgba(11,58,70,.84)}
-.cta .wrap{position:relative}.cta h2{color:#fff;font-size:clamp(34px,4.4vw,56px);font-weight:300}.cta h2 b{font-weight:800}
-.cta p{color:#d2e3e6;font-size:19px;margin-bottom:30px}
+/* empresa */
+.two{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
+.two img{border-radius:8px;box-shadow:0 20px 46px rgba(11,58,70,.18)}
+.mvv{display:grid;gap:12px;margin-top:20px}.mvv div{border-left:3px solid var(--sec);padding:3px 0 3px 16px}
+.mvv b{color:var(--pri);font-size:14.5px}.mvv p{color:var(--sub);font-size:14.5px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:s;position:relative}
+.steps:before{content:"";position:absolute;top:25px;left:10%;right:10%;height:2px;background:var(--line)}
+.steps div{text-align:center;padding:0 10px;position:relative}
+.steps div:before{counter-increment:s;content:counter(s,decimal-leading-zero);display:flex;align-items:center;justify-content:center;width:52px;height:52px;margin:0 auto 14px;border-radius:50%;background:#fff;border:2px solid var(--sec);color:var(--pri);font-weight:800;position:relative}
+.steps h3{color:var(--pri);font-size:16px}.steps p{font-size:13.5px;color:var(--sub)}
+.publ{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.publ li{background:var(--bg);border-left:3px solid var(--ac);padding:13px 16px;font-weight:600;color:var(--pri);font-size:14.5px}
 
 /* contato */
-.ct{display:grid;grid-template-columns:1fr 1.15fr;gap:56px}.ct p{margin-bottom:10px;color:var(--sub)}.ct p b{color:var(--pri)}
-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--bg);padding:32px;border-radius:6px}
-input,select,textarea{font:inherit;padding:14px;border:1px solid var(--line);border-radius:4px;background:#fff;width:100%}
-textarea{grid-column:1/-1;min-height:120px}form .btn{grid-column:1/-1;justify-content:center;cursor:pointer}
+.ct{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}.ct p{margin-bottom:10px;color:var(--sub)}.ct p b{color:var(--pri)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--bg);padding:28px;border-radius:8px}
+input,select,textarea{font:inherit;font-size:16px;padding:13px;border:1px solid var(--line);border-radius:4px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus,a:focus-visible{outline:2px solid var(--sec);outline-offset:2px}
+textarea{grid-column:1/-1;min-height:110px}form .btn{grid-column:1/-1;justify-content:center}
+.ok{grid-column:1/-1;font-size:14px;color:var(--pri);display:none}.ok.on{display:block}
 
-footer{background:var(--pri2);color:#b7cfd4;padding:64px 0 28px;font-size:14px}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;margin-bottom:38px}
-footer h4{color:#fff;margin-bottom:12px;font-size:15px}footer a{display:block;margin-bottom:8px}footer a:hover{color:var(--ac)}
-footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px}
+footer{background:var(--dk);color:#a9c3c8;padding:26px clamp(20px,4vw,56px);font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.vis{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.rv.vis{opacity:1;transform:none}
 
-@media(max-width:1180px){nav a{margin-left:16px;font-size:12.5px}}
-@media(max-width:1040px){nav{display:none}header .btn{display:none}.util .l{display:none}.util .r a:not(:last-child){display:none}
-.areas{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr}.two,.ct{grid-template-columns:1fr}.cgrid{grid-template-columns:1fr 1fr}
-.dash{grid-template-columns:1fr}.nums .box{grid-template-columns:1fr 1fr}.nums .box div:nth-child(2){border-right:0}
-.steps{grid-template-columns:1fr 1fr;gap:28px}.steps:before{display:none}.integ{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr 1fr}
-.hero .diag,.hero .diag2,.scroll{display:none}.hero .shade{background:linear-gradient(180deg,rgba(11,58,70,.7),rgba(11,58,70,.92))}.cons{background-attachment:scroll}.area p{max-height:none}}
-@media(max-width:600px){section{padding:76px 0}.areas,.grid,.cgrid,.pub ul,form{grid-template-columns:1fr}.area{height:340px}
-.hero .ctas .btn{width:100%;justify-content:center}.photo .tag{right:8px}}
-@media(max-width:1040px){.ino-cards{grid-template-columns:repeat(2,1fr)}.ref{grid-template-columns:1fr}.ref .ph{min-height:240px}}
-@media(max-width:600px){.ino{padding:84px 0}.ino-cards{grid-template-columns:1fr}.ino-cards a{height:300px}.ref .tx{padding:28px 24px}.cons,.pub{background-attachment:scroll}}
-@media(prefers-reduced-motion:reduce){.ino .bg,.hero .slide{animation:none}.ino video.bg{display:none}}
-/* usinas de triagem */
-.tri{padding:0;background:#fff}
-.tri-top{position:relative;color:#fff;overflow:hidden;background:#071f26;min-height:640px;display:flex;align-items:center}
-.tri-top video,.tri-top .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tri-top .ph{background:url(img/triagem-esteira-elevatoria.jpg) center/cover}
-.tri-top:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,31,38,.96) 0%,rgba(11,58,70,.86) 42%,rgba(11,58,70,.35) 75%,rgba(11,58,70,.15) 100%)}
-.tri-top .wrap{position:relative;z-index:2;padding-top:110px;padding-bottom:110px;width:100%}
-.tri-top h2{color:#fff;font-weight:300;font-size:clamp(36px,4.4vw,60px);max-width:800px}.tri-top h2 b{font-weight:800}
-.tri-top .kick{color:var(--ac)}.tri-top .lead{color:#d6e6e9;max-width:640px}
-.tri-chips{display:flex;flex-wrap:wrap;gap:10px;max-width:720px}.tri-chips span{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);border-radius:40px;padding:8px 16px;font-size:13.5px;font-weight:600}
-.tri-body{padding:100px 0 110px}
-.fluxo{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;counter-reset:f;position:relative;margin-top:10px}
-.fluxo:before{content:"";position:absolute;left:3%;right:3%;top:186px;height:3px;background:linear-gradient(90deg,var(--ac),var(--sec))}
-.etapa{position:relative;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 12px 30px rgba(11,58,70,.08)}
-.etapa img{width:100%;height:170px;object-fit:cover}
-.etapa .nn{position:absolute;top:150px;left:16px;width:42px;height:42px;border-radius:50%;background:var(--ac);color:var(--pri2);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;box-shadow:0 0 0 5px #fff}
-.etapa .tx{padding:30px 16px 18px}.etapa h3{font-size:16px;color:var(--pri);line-height:1.25;margin-bottom:6px}.etapa p{font-size:13.5px;color:var(--sub);line-height:1.5}
-.op-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:90px 0 26px}.op-top .lead{margin-bottom:0}
-.vwall{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:250px 250px;gap:14px}
-.vwall figure{position:relative;margin:0;border-radius:8px;overflow:hidden;background:var(--pri2)}
-.vwall figure.big{grid-row:span 2}.vwall figure.wide{grid-column:span 2}
-.vwall video{width:100%;height:100%;object-fit:cover;display:block}
-.vwall figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 14px;color:#fff;font-weight:600;font-size:14.5px;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.92))}
-.vwall figcaption small{display:block;color:var(--ac);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
-.vwall .live{position:absolute;top:14px;left:14px;background:rgba(7,31,38,.7);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;padding:5px 10px;border-radius:3px;display:flex;align-items:center;gap:7px}
-.vwall .live:before{content:"";width:7px;height:7px;border-radius:50%;background:#e9c46a;animation:pisca 1.6s infinite}
-@keyframes pisca{50%{opacity:.25}}
-.equip{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:90px}
-.equip .ph{border-radius:8px;min-height:460px;background:url(img/triagem-linha-galpao.jpg) center/cover;position:relative;box-shadow:0 24px 60px rgba(11,58,70,.18)}
-.equip .ph:after{content:"";position:absolute;right:-14px;bottom:-14px;width:46%;height:46%;border:4px solid var(--ac);border-radius:8px;z-index:-1}
-.equip ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin:22px 0 30px}
-.equip li{border-left:3px solid var(--ac);padding:4px 0 4px 14px}.equip li b{display:block;color:var(--pri);font-size:15px}.equip li span{color:var(--sub);font-size:13.5px}
-.mods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
-.mods div{background:var(--pri);color:#fff;border-radius:8px;padding:28px 24px;position:relative;overflow:hidden}
-.mods div:nth-child(2){background:var(--pri2)}.mods div:nth-child(3){background:#13606f}.mods div:nth-child(4){background:var(--sec)}
-.mods b{display:block;font-size:12px;letter-spacing:.16em;color:var(--ac);margin-bottom:10px}.mods h3{font-size:19px;line-height:1.25;margin-bottom:8px}.mods p{font-size:14px;color:#d6e6e9}
-@media(max-width:1180px){.fluxo{grid-template-columns:repeat(3,1fr)}.fluxo:before{display:none}.mods{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:1040px){.vwall{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px}.vwall figure.big{grid-column:span 2;grid-row:auto}.equip{grid-template-columns:1fr}.op-top{flex-direction:column;align-items:flex-start}}
-@media(max-width:600px){.fluxo{grid-template-columns:1fr 1fr}.vwall{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:220px}.vwall figure.big,.vwall figure.wide{grid-column:auto}.equip ul{grid-template-columns:1fr}.mods{grid-template-columns:1fr}.tri-top{min-height:560px}.equip .ph{min-height:300px}}
+@media(max-width:1280px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.fluxo{grid-template-columns:repeat(3,minmax(0,1fr))}.fluxo:before{display:none}.mods,.ino-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1060px){.duo,.equip,.two,.ct,.ref,.dash{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px}.legenda{display:none}.publ{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.steps:before{display:none}}
+/* celular e tablet: menu lateral vira barra superior com abas deslizantes */
+@media(max-width:900px){
+.side{position:sticky;top:0;width:auto;height:auto;flex-direction:column;inset:auto}
+.side .logo{padding:12px 18px 6px}.side .logo img{height:34px}
+.side nav{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 10px 10px;gap:6px;scrollbar-width:none}
+.side nav::-webkit-scrollbar{display:none}
+.side nav a{flex:none;scroll-snap-align:start;padding:9px 13px;font-size:13.5px;margin:0;background:rgba(255,255,255,.05)}
+.side nav a[aria-current]:before{left:10px;right:10px;top:auto;bottom:3px;width:auto;height:2px}
+.side nav .grp,.side .foot{display:none}
+main{margin-left:0}.nums{grid-template-columns:1fr 1fr;margin-top:-36px}.nums div:nth-child(2){border-right:0}
+}
+@media(max-width:600px){.tiles{grid-template-columns:1fr 1fr;gap:10px}.tile .im{height:104px}.tile .tx{padding:12px 12px 14px}.tile h3{font-size:14.5px}.tile p{display:none}.tile .go{margin-top:8px;font-size:12.5px}.svc,.mods,.ino-cards,form,.publ,.equip ul{grid-template-columns:1fr}.fluxo{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:1fr;grid-auto-rows:220px}.gal figure.big,.gal figure.wide{grid-column:auto;grid-row:auto}
+.steps{grid-template-columns:1fr 1fr}.hero .ctas .btn,.ban .ctas .btn{width:100%;justify-content:center}.nums b{font-size:26px}.equip .ph{min-height:260px}}
+@media(prefers-reduced-motion:reduce){.hero .slide,.live:before{animation:none}.hero .s1{opacity:1}.tab.on{animation:none}video{display:none}.rv{opacity:1;transform:none}}
 </style></head>
 <body>
-<div class="util"><div class="wrap"><span class="l">Engenharia e soluções urbanas para o setor público e a iniciativa privada</span>
-<div class="r"><a href="#contato">Trabalhe conosco</a><a href="#integridade">Canal de integridade</a><a href="#contato">Ouvidoria</a><a href="#">PT | EN</a></div></div></div>
-<header><div class="wrap"><a href="#"><img src="logo.png" alt="Urbanex Engenharia e Soluções Urbanas"></a>
-<nav><a href="#empresa">A Urbanex</a><a href="#areas">Áreas de atuação</a><a href="#triagem">Usinas de triagem</a><a href="#consultoria">Consultoria</a><a href="#setor-publico">Setor público</a><a href="#contato">Contato</a></nav>
-<a class="btn" href="#contato">Solicitar proposta</a></div></header>
 
-<section class="hero" style="padding:0">
-<video class="hv" autoplay muted loop playsinline preload="auto" poster="img/triagem-galpao.jpg" aria-hidden="true"><source src="video/usina-aerea.webm" type="video/webm"><source src="video/usina-aerea.mp4" type="video/mp4"></video>
-<div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div><div class="slide s6"></div>
-<div class="shade"></div><div class="diag"></div><div class="diag2"></div>
-<div class="wrap"><div class="kick">Engenharia e soluções urbanas</div>
+<aside class="side">
+<a class="logo" href="#inicio"><img src="logo-branco.png" alt="Urbanex Engenharia e Soluções Urbanas"></a>
+<nav id="menu">
+<a href="#inicio"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>Início</a>
+<div class="grp">O que fazemos</div>
+<a href="#limpeza"><svg viewBox="0 0 24 24"><path d="M4 20l7-7M14 4l6 6-8 8-6-6z"/></svg>Limpeza urbana</a>
+<a href="#coleta"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="9"/><path d="M15 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Coleta e resíduos</a>
+<a href="#triagem"><svg viewBox="0 0 24 24"><path d="M2 16h20M4 16l3-6h10l3 6M7 10V6h10v4"/><circle cx="6" cy="19" r="1.5"/><circle cx="12" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg>Usinas de triagem</a>
+<a href="#pavimentacao"><svg viewBox="0 0 24 24"><path d="M6 22L10 2M18 22L14 2M12 4v3M12 10v3M12 16v3"/></svg>Pavimentação e vias</a>
+<a href="#obras"><svg viewBox="0 0 24 24"><path d="M2 20h20M4 20V10l8-6 8 6v10M9 20v-6h6v6"/></svg>Engenharia e obras</a>
+<a href="#frota"><svg viewBox="0 0 24 24"><path d="M3 17h2l2-6h8l3 6h3M7 11V7h6l2 4"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Frota e equipamentos</a>
+<a href="#inovacao"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></svg>Inovação e energia</a>
+<a href="#consultoria"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Consultoria empresarial</a>
+<div class="grp">Institucional</div>
+<a href="#empresa"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>A Urbanex</a>
+<a href="#contato"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H8l-4 3z"/></svg>Contato</a>
+</nav>
+<div class="foot"><a class="btn ac" href="#contato">Solicitar proposta</a><p>Cidades inteligentes. Soluções reais.</p></div>
+</aside>
+
+<main>
+
+<!-- INÍCIO -->
+<section class="tab" id="inicio">
+<div class="hero">
+<div class="slide s1"></div><div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div><div class="slide s6"></div>
+<div class="shade"></div>
+<div class="in"><div class="kick">Engenharia e soluções urbanas</div>
 <h1>Cidades inteligentes. <b>Soluções reais.</b></h1>
-<p>Usinas de triagem, limpeza urbana, gestão de resíduos, infraestrutura e consultoria empresarial em uma só empresa, para prefeituras, governos e empresas.</p>
-<div class="ctas"><a class="btn ac" href="#triagem">Conheça nossas usinas de triagem <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#contato">Fale conosco</a></div>
-<div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="scroll">Role para conhecer</div></section>
+<p>Limpeza urbana, coleta e usinas de triagem, pavimentação, engenharia e obras e consultoria empresarial em uma só empresa, para prefeituras, governos e empresas.</p>
+<div class="ctas"><a class="btn ac" href="#limpeza">Conheça nossas áreas <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#contato">Fale conosco</a></div></div>
+<div class="legenda"><a href="#limpeza">Limpeza urbana</a><a href="#pavimentacao">Pavimentação</a><a href="#triagem">Usinas de triagem</a><a href="#obras">Obras</a><a href="#coleta">Coleta</a><a href="#consultoria">Consultoria</a></div>
+</div>
+<div class="nums"><div><b>8</b><span>frentes de atuação integradas</span></div><div><b>3</b><span>esferas de governo atendidas</span></div><div><b>100%</b><span>operação com indicadores</span></div><div><b>1</b><span>compromisso: a cidade funcionando</span></div></div>
+<div class="pad">
+<div class="kick">O que fazemos</div><h2>Tudo o que a cidade precisa para funcionar, em uma só empresa.</h2>
+<p class="lead">Escolha uma área para conhecer os serviços, os equipamentos e a forma de operação.</p>
+<div class="tiles">
+<a class="tile rv" href="#limpeza"><div class="im" style="background-image:url(img/varredeira-noturna.jpg);background-position:62% 40%"><span>01</span></div><div class="tx"><h3>Limpeza urbana</h3><p>Varrição manual e mecanizada, capina, roçagem, lavagem de vias e mutirões.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#coleta"><div class="im" style="background-image:url(img/caminhao-coleta.jpg)"><span>02</span></div><div class="tx"><h3>Coleta e gestão de resíduos</h3><p>Coleta domiciliar e seletiva, entulho, transbordo, compostagem e destinação.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#triagem"><div class="im" style="background-image:url(img/triagem-cabine.jpg)"><span>03</span></div><div class="tx"><h3>Usinas de triagem</h3><p>Projeto, implantação, operação e modernização de centrais de triagem.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#pavimentacao"><div class="im" style="background-image:url(img/pavimentacao-londrina.jpg)"><span>04</span></div><div class="tx"><h3>Pavimentação e vias</h3><p>Pavimentação, recapeamento, terraplenagem, drenagem e sinalização.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#obras"><div class="im" style="background-image:url(img/obra-ponte-aerea.jpg)"><span>05</span></div><div class="tx"><h3>Engenharia e obras</h3><p>Gestão, execução e fiscalização de obras, saneamento e espaços públicos.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#frota"><div class="im" style="background-image:url(img/maquina-carregadeira.jpg)"><span>06</span></div><div class="tx"><h3>Frota e equipamentos</h3><p>Compactadores, basculantes, linha amarela e rastreamento por GPS.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#inovacao"><div class="im" style="background-image:url(img/usina-energia-porto.jpg)"><span>07</span></div><div class="tx"><h3>Inovação e energia</h3><p>Economia circular, recuperação energética e painéis de indicadores.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#consultoria"><div class="im" style="background-image:url(img/consultoria.jpg)"><span>08</span></div><div class="tx"><h3>Consultoria empresarial</h3><p>Operações, custos, licitações, contratos e eficiência para empresas e governos.</p><span class="go">Ver área →</span></div></a>
+<a class="tile rv" href="#empresa"><div class="im" style="background-image:url(img/engenheiros.jpg)"><span>+</span></div><div class="tx"><h3>A Urbanex</h3><p>Quem somos, setor público, método de trabalho e integridade.</p><span class="go">Conhecer →</span></div></a>
+</div>
+<div class="duo">
+<div class="box dk rv"><div class="kick" style="color:var(--ac)">Setor público</div><h2>Preparada para o contrato público.</h2>
+<p class="lead" style="margin-bottom:18px">Planejamento, execução e prestação de contas de acordo com a Lei 14.133/2021 e a Política Nacional de Resíduos Sólidos.</p>
+<div class="chips"><span>Prefeituras</span><span>Governos estaduais</span><span>Órgãos federais</span><span>Consórcios públicos</span><span>Empresas privadas</span></div></div>
+<div class="box lt rv"><div class="kick">Por que a Urbanex</div><h2>Uma só empresa, do diagnóstico à medição.</h2>
+<ul><li><b>Integração:</b> operação de campo, obras e gestão sob o mesmo comando.</li><li><b>Transparência:</b> cada contrato com painel de indicadores.</li><li><b>Tecnologia:</b> frota rastreada e fiscalização digital.</li><li><b>Integridade:</b> código de conduta e canal de denúncias.</li></ul></div>
+</div>
+<div class="fim rv"><p><b>Urbanex. O futuro urbano, hoje.</b> Leve à sua cidade ou à sua empresa uma operação moderna, eficiente e transparente.</p><a class="btn ac" href="#contato">Solicitar proposta</a></div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash). Não retratam instalações, frota, equipes ou obras da Urbanex.</p>
+</div>
+</section>
 
-<div class="nums"><div class="wrap"><div class="box">
-<div><b>4</b><span>áreas de atuação integradas</span></div><div><b>3</b><span>esferas de governo atendidas</span></div>
-<div><b>100%</b><span>operação com indicadores</span></div><div><b>1</b><span>compromisso: a cidade funcionando</span></div></div></div></div>
-
-<section id="areas"><div class="wrap">
-<div class="kick">Áreas de atuação</div><h2>Quatro frentes, uma só entrega: a cidade funcionando.</h2>
-<p class="lead">Operação de campo, obras, engenharia e inteligência de gestão, combinadas conforme a necessidade de cada contratante.</p>
-<div class="areas">
-<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/caminhao-coleta.jpg)"></div><div class="in"><div class="n">01</div><h3>Limpeza urbana e resíduos</h3><p>Varrição, capina, roçagem, coleta domiciliar e seletiva, usinas de triagem, transbordo e destinação ambientalmente adequada.</p><span class="ln"></span></div></a>
-<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/obra-rodovia.jpg)"></div><div class="in"><div class="n">02</div><h3>Infraestrutura e pavimentação</h3><p>Pavimentação, recapeamento, manutenção viária, terraplenagem e drenagem urbana.</p><span class="ln"></span></div></a>
-<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/obra-ponte-aerea.jpg)"></div><div class="in"><div class="n">03</div><h3>Engenharia e obras</h3><p>Gestão de obras, fiscalização técnica, saneamento, áreas verdes e manutenção de espaços públicos.</p><span class="ln"></span></div></a>
-<a class="area rv" href="#consultoria"><div class="ph" style="background-image:url(img/consultoria.jpg)"></div><div class="in"><div class="n">04</div><h3>Consultoria empresarial</h3><p>Planejamento, custos, contratos, licitações e indicadores para empresas do setor e para a gestão pública.</p><span class="ln"></span></div></a>
-</div></div></section>
-
-<section id="triagem" class="tri">
-<div class="tri-top"><div class="ph"></div><video autoplay muted loop playsinline preload="metadata" poster="img/poster-esteira.jpg" aria-hidden="true"><source src="video/esteira-elevatoria.webm" type="video/webm"><source src="video/esteira-elevatoria.mp4" type="video/mp4"></video><div class="wrap">
-<div class="kick">Usinas de triagem</div>
-<h2>Esteiras, cabines e prensas: <b>a usina de triagem no centro da gestão de resíduos.</b></h2>
-<p class="lead">Projetamos, implantamos, operamos e modernizamos centrais de triagem de recicláveis e de resíduos sólidos urbanos, com linhas mecanizadas, controle de produtividade por turno e rastreabilidade dos materiais até a venda.</p>
-<div class="tri-chips"><span>Esteiras de alimentação e de catação</span><span>Peneira rotativa</span><span>Separação magnética e óptica</span><span>Cabines de triagem</span><span>Prensas enfardadeiras</span><span>Balança e controle de massa</span></div>
+<!-- LIMPEZA URBANA -->
+<section class="tab" id="limpeza">
+<div class="ban"><div class="ph" style="background-image:url(img/varricao.jpg)"></div>
+<div class="in"><div class="kick">Limpeza urbana</div><h1>Ruas limpas todos os dias, <b>com método e indicador.</b></h1>
+<p>Planos de varrição por setor e frequência, equipes treinadas e equipamentos mecanizados para vias, praças, feiras e eventos.</p>
+<div class="ctas"><a class="btn ac" href="#contato">Solicitar proposta</a></div></div></div>
+<div class="pad">
+<div class="kick">Serviços</div><h2>O que a Urbanex executa.</h2><p class="lead">Serviços dimensionados por plano de trabalho, com metas de produtividade e fiscalização georreferenciada.</p>
+<div class="svc">
+<div class="rv"><b>01</b><h3>Varrição manual</h3><p>Vias, logradouros e áreas centrais, por setor e frequência definidos em plano.</p></div>
+<div class="rv"><b>02</b><h3>Varrição mecanizada</h3><p>Varredeiras para avenidas, corredores de alto fluxo e operação noturna.</p></div>
+<div class="rv"><b>03</b><h3>Capina e roçagem</h3><p>Manual e mecanizada, em vias, canteiros, terrenos e margens de córregos.</p></div>
+<div class="rv"><b>04</b><h3>Lavagem de vias e monumentos</h3><p>Lavadoras de alta pressão para calçadões, feiras, praças e equipamentos públicos.</p></div>
+<div class="rv"><b>05</b><h3>Pintura de meio-fio</h3><p>Caiação e pintura com produtividade medida por quilômetro.</p></div>
+<div class="rv"><b>06</b><h3>Feiras, eventos e mutirões</h3><p>Limpeza pós-evento, mutirões de bairro e ações de emergência.</p></div>
+</div>
+<div class="sub"><div class="kick">Em campo</div><h2>Equipamentos e operação.</h2>
+<div class="gal">
+<figure class="big rv"><img src="img/varredeira-noturna.jpg" alt="Varredeira mecanizada em operação noturna" loading="lazy" style="object-position:62% 40%"><figcaption><small>Varrição mecanizada</small>Varredeira em operação noturna</figcaption></figure>
+<figure class="wide rv"><img src="img/varredeira-lavagem.jpg" alt="Varredeira e agente de limpeza com lavadora de alta pressão" loading="lazy"><figcaption><small>Lavagem</small>Varredeira e lavadora de alta pressão</figcaption></figure>
+<figure class="wide rv"><img src="img/varricao.jpg" alt="Agente de limpeza em varrição de via pública" loading="lazy"><figcaption><small>Varrição manual</small>Setorização e frequência por via</figcaption></figure>
 </div></div>
-<div class="tri-body"><div class="wrap">
+<div class="sub"><div class="chips"><span>Plano de varrição por setor</span><span>Rotas com GPS</span><span>Fiscalização com foto e horário</span><span>Indicadores por equipe</span><span>Segurança do trabalho</span></div></div>
+<div class="fim rv"><p><b>Precisa de um plano de limpeza urbana?</b> Fazemos o diagnóstico e o dimensionamento de equipes e equipamentos.</p><a class="btn ac" href="#contato">Falar com a Urbanex</a></div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash). Não retratam frota, equipes ou obras da Urbanex.</p>
+</div></section>
+
+<!-- COLETA E RESÍDUOS -->
+<section class="tab" id="coleta">
+<div class="ban"><div class="ph" style="background-image:url(img/caminhao-coleta.jpg)"></div>
+<div class="in"><div class="kick">Coleta e gestão de resíduos</div><h1>Da porta de casa <b>à destinação correta.</b></h1>
+<p>Coleta domiciliar e seletiva, resíduos volumosos e da construção, transbordo, compostagem e destinação ambientalmente adequada.</p>
+<div class="ctas"><a class="btn ac" href="#contato">Solicitar proposta</a><a class="btn ghost" href="#triagem">Ver usinas de triagem</a></div></div></div>
+<div class="pad">
+<div class="kick">Serviços</div><h2>Todo o ciclo do resíduo.</h2><p class="lead">Rotas otimizadas, frota monitorada e controle de massa em cada etapa, em linha com a Política Nacional de Resíduos Sólidos.</p>
+<div class="svc">
+<div class="rv"><b>01</b><h3>Coleta domiciliar</h3><p>Coleta convencional porta a porta, com roteirização e controle por setor.</p></div>
+<div class="rv"><b>02</b><h3>Coleta seletiva</h3><p>Porta a porta e por pontos de entrega voluntária, integrada à triagem.</p></div>
+<div class="rv"><b>03</b><h3>Volumosos e entulho</h3><p>Resíduos da construção civil, podas e volumosos, com destinação licenciada.</p></div>
+<div class="rv"><b>04</b><h3>Transbordo e transporte</h3><p>Estações de transbordo e transporte em carretas até a destinação final.</p></div>
+<div class="rv"><b>05</b><h3>Compostagem</h3><p>Tratamento da fração orgânica de feiras, podas e grandes geradores.</p></div>
+<div class="rv"><b>06</b><h3>Planos de gestão</h3><p>Apoio técnico a planos municipais e a planos de gerenciamento de grandes geradores.</p></div>
+</div>
+<div class="sub"><div class="kick">Em campo</div><h2>Coleta, reciclagem e destinação.</h2>
+<div class="gal">
+<figure class="big rv"><img src="img/caminhao-coleta.jpg" alt="Caminhão compactador de coleta de resíduos" loading="lazy"><figcaption><small>Coleta</small>Caminhão compactador</figcaption></figure>
+<figure class="rv"><img src="img/reciclagem.jpg" alt="Materiais recicláveis separados" loading="lazy"><figcaption><small>Seletiva</small>Recicláveis separados</figcaption></figure>
+<figure class="rv"><img src="img/fardos-reciclaveis.jpg" alt="Fardos de plástico prensados" loading="lazy"><figcaption><small>Reciclagem</small>Fardos para o mercado</figcaption></figure>
+<figure class="wide rv"><img src="img/sucata-garra.jpg" alt="Garra hidráulica manuseando material em pátio" loading="lazy"><figcaption><small>Transbordo</small>Manuseio mecanizado em pátio</figcaption></figure>
+</div></div>
+<div class="fim rv"><p><b>Coleta e triagem andam juntas.</b> Conheça a linha de triagem que recebe o material coletado.</p><a class="btn ac" href="#triagem">Ver usinas de triagem</a></div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash). Não retratam frota, equipes ou instalações da Urbanex.</p>
+</div></section>
+
+<!-- USINAS DE TRIAGEM -->
+<section class="tab" id="triagem">
+<div class="ban"><div class="ph" style="background-image:url(img/triagem-esteira-elevatoria.jpg)"></div><video autoplay muted loop playsinline preload="none" poster="img/poster-esteira.jpg" aria-hidden="true"><source src="video/esteira-elevatoria.webm" type="video/webm"><source src="video/esteira-elevatoria.mp4" type="video/mp4"></video>
+<div class="in"><div class="kick">Usinas de triagem</div><h1>Esteiras, cabines e prensas: <b>a usina no centro da gestão de resíduos.</b></h1>
+<p>Projetamos, implantamos, operamos e modernizamos centrais de triagem, com linhas mecanizadas, produtividade por turno e rastreabilidade até a venda.</p>
+<div class="chips"><span>Esteiras</span><span>Peneira rotativa</span><span>Separação magnética e óptica</span><span>Cabines</span><span>Prensas</span><span>Balança</span></div></div></div>
+<div class="pad">
 <div class="kick">Linha de triagem, etapa por etapa</div><h2>Do caminhão de coleta ao fardo comercializado.</h2>
 <p class="lead">Cada etapa é dimensionada pela composição gravimétrica do resíduo do município e pela meta de recuperação de materiais do contrato.</p>
-<div class="fluxo"><div class="etapa rv"><img src="img/triagem-alemanha.jpg" alt="Recepção e pesagem" loading="lazy"><span class="nn">01</span><div class="tx"><h3>Recepção e pesagem</h3><p>Balança rodoviária, pátio ou fosso de recepção e alimentação por garra ou pá carregadeira.</p></div></div><div class="etapa rv"><img src="img/triagem-esteira-elevatoria.jpg" alt="Alimentação da linha" loading="lazy"><span class="nn">02</span><div class="tx"><h3>Alimentação da linha</h3><p>Esteiras elevatórias e dosadores regulam o fluxo e a carga de cada linha.</p></div></div><div class="etapa rv"><img src="img/triagem-linha-galpao.jpg" alt="Triagem mecanizada" loading="lazy"><span class="nn">03</span><div class="tx"><h3>Triagem mecanizada</h3><p>Peneira rotativa, separação magnética, por correntes parasitas e óptica, conforme o projeto.</p></div></div><div class="etapa rv"><img src="img/triagem-cabine.jpg" alt="Cabines de triagem" loading="lazy"><span class="nn">04</span><div class="tx"><h3>Cabines de triagem</h3><p>Triagem fina por tipo de material, com cabines ventiladas, ergonomia e EPIs.</p></div></div><div class="etapa rv"><img src="img/triagem-prensa.jpg" alt="Prensagem e enfardamento" loading="lazy"><span class="nn">05</span><div class="tx"><h3>Prensagem e enfardamento</h3><p>Prensas enfardadeiras reduzem volume e preparam os fardos para a venda.</p></div></div><div class="etapa rv"><img src="img/triagem-expedicao.jpg" alt="Expedição e rejeito" loading="lazy"><span class="nn">06</span><div class="tx"><h3>Expedição e rejeito</h3><p>Estoque e expedição ao mercado; rejeito com destinação ambientalmente adequada.</p></div></div></div>
-<div class="op-top"><div><div class="kick">Usinas em operação</div><h2>Linhas de triagem em movimento.</h2>
-<p class="lead">Esteiras de catação, cabines de triagem fina, separação de PET e transporte mecanizado: o padrão de operação que a Urbanex adota.</p></div></div>
-<div class="vwall">
-<figure class="big rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-cabine.jpg" aria-hidden="true"><source src="video/linha-cabine.webm" type="video/webm"><source src="video/linha-cabine.mp4" type="video/mp4"></video><figcaption><small>Cabine de triagem</small>Triagem fina com equipe protegida e ventilação</figcaption></figure>
-<figure class="rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-esteira-verde.jpg" aria-hidden="true"><source src="video/linha-esteira.webm" type="video/webm"><source src="video/linha-esteira.mp4" type="video/mp4"></video><figcaption><small>Esteira de catação</small>Separação por material</figcaption></figure>
-<figure class="rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-pet.jpg" aria-hidden="true"><source src="video/linha-pet.webm" type="video/webm"><source src="video/linha-pet.mp4" type="video/mp4"></video><figcaption><small>Plásticos</small>Separação de PET por cor</figcaption></figure>
-<figure class="wide rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-esteira-aerea.jpg" aria-hidden="true"><source src="video/linha-aerea.webm" type="video/webm"><source src="video/linha-aerea.mp4" type="video/mp4"></video><figcaption><small>Transporte de material</small>Esteira transportadora em pátio de processamento, vista aérea</figcaption></figure>
+<div class="fluxo">
+<div class="etapa rv"><img src="img/triagem-alemanha.jpg" alt="Recepção e pesagem" loading="lazy"><span class="nn">01</span><div class="tx"><h3>Recepção e pesagem</h3><p>Balança rodoviária, pátio ou fosso e alimentação por garra ou pá carregadeira.</p></div></div>
+<div class="etapa rv"><img src="img/triagem-esteira-elevatoria.jpg" alt="Alimentação da linha" loading="lazy"><span class="nn">02</span><div class="tx"><h3>Alimentação da linha</h3><p>Esteiras elevatórias e dosadores regulam o fluxo de cada linha.</p></div></div>
+<div class="etapa rv"><img src="img/triagem-linha-galpao.jpg" alt="Triagem mecanizada" loading="lazy"><span class="nn">03</span><div class="tx"><h3>Triagem mecanizada</h3><p>Peneira rotativa e separação magnética, por correntes parasitas e óptica.</p></div></div>
+<div class="etapa rv"><img src="img/triagem-cabine.jpg" alt="Cabines de triagem" loading="lazy"><span class="nn">04</span><div class="tx"><h3>Cabines de triagem</h3><p>Triagem fina por material, com ventilação, ergonomia e EPIs.</p></div></div>
+<div class="etapa rv"><img src="img/triagem-prensa.jpg" alt="Prensagem e enfardamento" loading="lazy"><span class="nn">05</span><div class="tx"><h3>Prensagem</h3><p>Prensas enfardadeiras reduzem volume e preparam os fardos.</p></div></div>
+<div class="etapa rv"><img src="img/triagem-expedicao.jpg" alt="Expedição e rejeito" loading="lazy"><span class="nn">06</span><div class="tx"><h3>Expedição e rejeito</h3><p>Venda ao mercado; rejeito com destinação adequada.</p></div></div>
 </div>
-<div class="equip"><div class="ph rv" role="img" aria-label="Galpão de triagem com esteiras longas e operadores"></div>
+<div class="sub"><div class="kick">Usinas em operação</div><h2>Linhas de triagem em movimento.</h2>
+<div class="gal">
+<figure class="big rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="none" poster="img/triagem-cabine.jpg" aria-hidden="true"><source src="video/linha-cabine.webm" type="video/webm"><source src="video/linha-cabine.mp4" type="video/mp4"></video><figcaption><small>Cabine de triagem</small>Triagem fina com equipe protegida</figcaption></figure>
+<figure class="rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="none" poster="img/triagem-esteira-verde.jpg" aria-hidden="true"><source src="video/linha-esteira.webm" type="video/webm"><source src="video/linha-esteira.mp4" type="video/mp4"></video><figcaption><small>Esteira de catação</small>Separação por material</figcaption></figure>
+<figure class="rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="none" poster="img/triagem-pet.jpg" aria-hidden="true"><source src="video/linha-pet.webm" type="video/webm"><source src="video/linha-pet.mp4" type="video/mp4"></video><figcaption><small>Plásticos</small>Separação de PET por cor</figcaption></figure>
+<figure class="wide rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="none" poster="img/triagem-esteira-aerea.jpg" aria-hidden="true"><source src="video/linha-aerea.webm" type="video/webm"><source src="video/linha-aerea.mp4" type="video/mp4"></video><figcaption><small>Transporte</small>Esteira transportadora, vista aérea</figcaption></figure>
+</div></div>
+<div class="sub equip"><div class="ph rv" role="img" aria-label="Galpão de triagem com esteira longa e operadores"></div>
 <div><div class="kick">Engenharia da usina</div><h2>Equipamentos dimensionados para cada município.</h2>
 <ul><li><b>Esteiras</b><span>Alimentação, elevatórias, de catação e de rejeito</span></li><li><b>Peneira rotativa</b><span>Separação por granulometria</span></li>
 <li><b>Separadores</b><span>Magnético, por correntes parasitas e óptico</span></li><li><b>Cabines de triagem</b><span>Ventilação, iluminação e ergonomia</span></li>
-<li><b>Prensas e enfardadeiras</b><span>Verticais e horizontais</span></li><li><b>Controle</b><span>Balança, pesagem por material e indicadores</span></li></ul>
+<li><b>Prensas</b><span>Verticais e horizontais</span></li><li><b>Controle</b><span>Balança, pesagem por material e indicadores</span></li></ul>
 <a class="btn" href="#contato">Solicitar estudo de usina <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
-<div class="mods">
-<div class="rv"><b>01</b><h3>Projeto e implantação</h3><p>Estudo gravimétrico, layout da linha, especificação de equipamentos e licenciamento.</p></div>
-<div class="rv"><b>02</b><h3>Operação e manutenção</h3><p>Equipes, turnos, metas de produtividade, manutenção preventiva e segurança do trabalho.</p></div>
-<div class="rv"><b>03</b><h3>Modernização</h3><p>Mecanização de centrais existentes, aumento de capacidade e redução do rejeito.</p></div>
-<div class="rv"><b>04</b><h3>Inclusão produtiva</h3><p>Modelos de operação com cooperativas e associações de catadores, com capacitação e indicadores.</p></div>
+<div class="sub mods">
+<div class="rv"><b>01</b><h3>Projeto e implantação</h3><p>Estudo gravimétrico, layout da linha, equipamentos e licenciamento.</p></div>
+<div class="rv"><b>02</b><h3>Operação e manutenção</h3><p>Equipes, turnos, metas de produtividade e manutenção preventiva.</p></div>
+<div class="rv"><b>03</b><h3>Modernização</h3><p>Mecanização de centrais existentes e redução do rejeito.</p></div>
+<div class="rv"><b>04</b><h3>Inclusão produtiva</h3><p>Operação com cooperativas e associações de catadores, com capacitação.</p></div>
 </div>
-<p class="aviso">Imagens e vídeos ilustrativos de bancos de imagens licenciados (Pexels e Unsplash), que retratam usinas de terceiros. Não retratam instalações, equipes ou obras da Urbanex.</p>
-</div></div></section>
-<section id="empresa" class="alt"><div class="wrap two">
-<div class="photo rv"><img src="img/engenheiros.jpg" alt="Equipe técnica analisando projeto em campo"><div class="tag"><b>Engenharia</b>Rigor técnico do planejamento à medição.</div></div>
-<div class="rv"><div class="kick">A Urbanex</div><h2>Do Brasil para o mundo: engenharia que transforma cidades.</h2>
-<p class="lead" style="margin-bottom:0">A Urbanex une engenharia, operação de campo, consultoria e tecnologia de gestão para entregar cidades mais limpas, seguras e eficientes. Atendemos prefeituras, governos estaduais, órgãos federais, consórcios públicos e empresas privadas, com integridade e transparência em cada contrato.</p>
-<div class="mvv"><div><b>Missão</b><p>Transformar serviços urbanos em resultados mensuráveis para quem vive a cidade.</p></div>
-<div><b>Visão</b><p>Ser referência nacional e internacional em soluções urbanas inteligentes.</p></div>
-<div><b>Valores</b><p>Ética, segurança, sustentabilidade, inovação e palavra cumprida.</p></div></div></div></div></section>
-
-<section id="servicos"><div class="wrap">
-<div class="kick">Serviços</div><h2>Da operação de campo à cidade inteligente.</h2>
-<p class="lead">Soluções dimensionadas para cada contrato, com equipe técnica, frota e indicadores de desempenho.</p>
-<div class="grid">
-<div class="card rv"><svg viewBox="0 0 24 24"><path d="M4 20l7-7M14 4l6 6-8 8-6-6z"/></svg><h3>Limpeza urbana</h3><p>Varrição, capina, roçagem, lavagem de vias, pintura de meio-fio e mutirões.</p></div>
-<div class="card rv"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="9"/><path d="M15 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><h3>Coleta de resíduos</h3><p>Coleta domiciliar, seletiva, de volumosos e de entulho, com rotas otimizadas.</p></div>
-<div class="card rv"><svg viewBox="0 0 24 24"><path d="M7 19l-3-5 3-5M17 19l3-5-3-5M9 5h6l-3-3zM8 19h8"/></svg><h3>Gestão de resíduos sólidos</h3><p>Transbordo, triagem, compostagem, destinação final e apoio a planos de gestão.</p></div>
-<div class="card rv"><svg viewBox="0 0 24 24"><path d="M12 22V12M12 12c-4 0-7-3-7-7 4 0 7 3 7 7zm0 0c4 0 7-3 7-7-4 0-7 3-7 7z"/></svg><h3>Áreas verdes e manutenção</h3><p>Praças, parques, canteiros, podas e conservação de espaços públicos.</p></div>
-<div class="card rv"><svg viewBox="0 0 24 24"><path d="M6 22L10 2M18 22L14 2M12 4v3M12 10v3M12 16v3"/></svg><h3>Pavimentação e vias</h3><p>Pavimentação, recapeamento, manutenção viária e sinalização.</p></div>
-<div class="card rv"><svg viewBox="0 0 24 24"><path d="M2 18c3 0 3-2 6-2s3 2 6 2 3-2 6-2M2 13c3 0 3-2 6-2s3 2 6 2 3-2 6-2M12 2v6"/></svg><h3>Terraplenagem e drenagem</h3><p>Movimentação de terra, drenagem urbana, galerias e obras de saneamento.</p></div>
-<div class="card rv"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg><h3>Engenharia e obras</h3><p>Gestão, execução e fiscalização técnica de obras e serviços de engenharia.</p></div>
-<div class="card rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/></svg><h3>Cidade inteligente</h3><p>Monitoramento de frota por GPS, painéis de indicadores e fiscalização digital.</p></div>
-</div></div></section>
-
-<section id="frota" class="alt"><div class="wrap">
-<div class="frota-top"><div><div class="kick">Frota e grandes obras</div><h2>Equipamento pesado, operação em escala.</h2>
-<p class="lead">Coleta compactadora, caminhões basculantes, carregadeiras e escavadeiras mobilizados conforme o porte de cada contrato, da coleta diária às obras de infraestrutura.</p></div>
-<div class="frota-k"><div><b>Coleta e transporte</b><span>Compactadores, basculantes, poliguindastes</span></div><div><b>Linha amarela</b><span>Escavadeiras, carregadeiras, motoniveladoras</span></div><div><b>Monitoramento</b><span>Rastreamento por GPS e telemetria</span></div></div></div>
-<div class="gal">
-<figure class="big rv"><img src="img/obra-ponte-aerea.jpg" alt="Vista aérea de ponte estaiada em construção"><figcaption><small>Infraestrutura</small>Obras de arte especiais e grandes estruturas</figcaption></figure>
-<figure class="rv"><img src="img/caminhao-coleta.jpg" alt="Caminhão compactador de coleta de resíduos"><figcaption><small>Coleta</small>Caminhão compactador</figcaption></figure>
-<figure class="rv"><img src="img/caminhao-cacamba.jpg" alt="Escavadeira carregando caminhão basculante"><figcaption><small>Terraplenagem</small>Carga e transporte de material</figcaption></figure>
-<figure class="rv"><img src="img/maquina-carregadeira.jpg" alt="Pá carregadeira em pátio de agregados"><figcaption><small>Equipamentos</small>Pá carregadeira</figcaption></figure>
-<figure class="rv"><img src="img/caminhao-fora-de-estrada.jpg" alt="Caminhão fora de estrada em pedreira"><figcaption><small>Mineração e agregados</small>Caminhão fora de estrada</figcaption></figure>
-<figure class="wide rv"><img src="img/obra-rodovia.jpg" alt="Vista aérea de obra rodoviária com viaduto"><figcaption><small>Rodovias</small>Viadutos e obras rodoviárias</figcaption></figure>
-<figure class="wide rv"><img src="img/terraplenagem.jpg" alt="Escavadeira e caminhão em obra de drenagem às margens de rio"><figcaption><small>Drenagem e saneamento</small>Movimentação de terra e canais</figcaption></figure>
-</div>
-<p class="aviso">Imagens ilustrativas de banco de imagens licenciado (Pexels). Não retratam frota própria nem obras executadas pela Urbanex.</p>
+<p class="aviso">Imagens e vídeos ilustrativos de bancos de imagens licenciados (Pexels), que retratam usinas de terceiros. Não retratam instalações, equipes ou obras da Urbanex.</p>
 </div></section>
 
-<section id="inovacao" class="ino"><div class="bg"></div><video class="bg" autoplay muted loop playsinline preload="metadata" poster="img/usina-energia-fosso.jpg" aria-hidden="true"><source src="video/triagem-esteira.webm" type="video/webm"><source src="video/triagem-esteira.mp4" type="video/mp4"></video><div class="wrap">
-<div class="kick">Inovação e economia circular</div>
-<h2>Do resíduo ao recurso: <b>triagem, reciclagem e energia.</b></h2>
-<p class="lead">As cidades de referência na Europa tratam o resíduo como insumo: triagem mecanizada, reciclagem em escala e recuperação energética do rejeito. É esse padrão que a Urbanex leva ao planejamento, à estruturação de projetos e à operação no Brasil.</p>
-<div class="ino-cards">
-<a class="rv" href="#triagem"><img src="img/triagem-alemanha.jpg" alt="Equipamento manipulador em galpão de triagem de resíduos na Alemanha" loading="lazy"><div class="in"><small>Triagem mecanizada</small><h3>Centrais de triagem</h3><p>Recepção, separação e manejo mecanizado de recicláveis e rejeitos.</p></div></a>
-<a class="rv" href="#contato"><img src="img/fardos-reciclaveis.jpg" alt="Fardos de plástico PET prensados para reciclagem" loading="lazy"><div class="in"><small>Reciclagem</small><h3>Enfardamento e comercialização</h3><p>Prensagem, armazenamento e destinação dos recicláveis ao mercado.</p></div></a>
-<a class="rv" href="#contato"><img src="img/usina-energia-fosso.jpg" alt="Fosso de recepção de resíduos de usina de recuperação energética no Reino Unido" loading="lazy"><div class="in"><small>Recuperação energética</small><h3>Resíduo que vira energia</h3><p>Estudos e estruturação de projetos de aproveitamento energético do rejeito.</p></div></a>
-<a class="rv" href="#contato"><img src="img/varredeira-lavagem.jpg" alt="Varredeira mecanizada e agente de limpeza com lavadora de alta pressão" loading="lazy"><div class="in"><small>Limpeza urbana</small><h3>Varrição e lavagem mecanizadas</h3><p>Varredeiras, lavadoras e roteirização para vias de alto fluxo.</p></div></a>
+<!-- PAVIMENTAÇÃO -->
+<section class="tab" id="pavimentacao">
+<div class="ban"><div class="ph" style="background-image:url(img/pavimentacao-londrina.jpg)"></div>
+<div class="in"><div class="kick">Pavimentação e vias</div><h1>Vias seguras, <b>do subleito à sinalização.</b></h1>
+<p>Pavimentação, recapeamento e manutenção viária, com terraplenagem, drenagem e sinalização no mesmo contrato.</p>
+<div class="ctas"><a class="btn ac" href="#contato">Solicitar proposta</a></div></div></div>
+<div class="pad">
+<div class="kick">Serviços</div><h2>Infraestrutura viária completa.</h2><p class="lead">Execução com controle tecnológico de materiais, medição transparente e cronograma acompanhado pelo contratante.</p>
+<div class="svc">
+<div class="rv"><b>01</b><h3>Pavimentação asfáltica</h3><p>Abertura e pavimentação de vias urbanas e acessos.</p></div>
+<div class="rv"><b>02</b><h3>Recapeamento e fresagem</h3><p>Recuperação de pavimentos desgastados com fresagem e nova camada.</p></div>
+<div class="rv"><b>03</b><h3>Tapa-buracos e manutenção</h3><p>Programas contínuos de conservação da malha viária.</p></div>
+<div class="rv"><b>04</b><h3>Terraplenagem</h3><p>Cortes, aterros, compactação e preparo do subleito.</p></div>
+<div class="rv"><b>05</b><h3>Drenagem urbana</h3><p>Galerias, bocas de lobo, sarjetas e canais.</p></div>
+<div class="rv"><b>06</b><h3>Sinalização e calçadas</h3><p>Sinalização horizontal e vertical, calçadas e acessibilidade.</p></div>
 </div>
-<div class="ref rv"><div class="ph" role="img" aria-label="Usina de recuperação energética integrada à paisagem urbana de Copenhague"></div>
+<div class="sub"><div class="kick">Em campo</div><h2>Do canteiro à via pronta.</h2>
+<div class="gal">
+<figure class="big rv"><img src="img/pavimentacao-equipe.jpg" alt="Equipe em serviço de pavimentação" loading="lazy"><figcaption><small>Pavimentação</small>Equipe em aplicação de massa asfáltica</figcaption></figure>
+<figure class="wide rv"><img src="img/pavimentacao-londrina.jpg" alt="Via urbana pavimentada" loading="lazy"><figcaption><small>Vias urbanas</small>Pavimento novo e sinalização</figcaption></figure>
+<figure class="rv"><img src="img/terraplenagem.jpg" alt="Escavadeira em obra de drenagem" loading="lazy"><figcaption><small>Drenagem</small>Canais e galerias</figcaption></figure>
+<figure class="rv"><img src="img/caminhao-cacamba.jpg" alt="Escavadeira carregando caminhão basculante" loading="lazy"><figcaption><small>Terraplenagem</small>Carga e transporte</figcaption></figure>
+</div></div>
+<div class="fim rv"><p><b>Programa de pavimentação para o seu município?</b> Levantamos a malha, priorizamos as vias e estimamos o investimento.</p><a class="btn ac" href="#contato">Falar com a Urbanex</a></div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash). Não retratam frota, equipes ou obras da Urbanex.</p>
+</div></section>
+
+<!-- ENGENHARIA E OBRAS -->
+<section class="tab" id="obras">
+<div class="ban"><div class="ph" style="background-image:url(img/obra-ponte-aerea.jpg)"></div>
+<div class="in"><div class="kick">Engenharia e obras</div><h1>Infraestrutura que <b>conecta cidades.</b></h1>
+<p>Gestão, execução e fiscalização técnica de obras públicas e privadas, do planejamento à medição final.</p>
+<div class="ctas"><a class="btn ac" href="#contato">Solicitar proposta</a></div></div></div>
+<div class="pad">
+<div class="kick">Serviços</div><h2>Engenharia do planejamento à entrega.</h2><p class="lead">Equipe técnica própria para orçar, planejar, executar e fiscalizar, com relatórios periódicos ao contratante.</p>
+<div class="svc">
+<div class="rv"><b>01</b><h3>Execução de obras</h3><p>Obras civis e de infraestrutura urbana, com cronograma físico-financeiro.</p></div>
+<div class="rv"><b>02</b><h3>Gestão e fiscalização</h3><p>Apoio técnico à fiscalização de contratos, medições e controle de qualidade.</p></div>
+<div class="rv"><b>03</b><h3>Obras de arte e acessos</h3><p>Pontes, passarelas, viadutos de pequeno porte e acessos.</p></div>
+<div class="rv"><b>04</b><h3>Saneamento</h3><p>Redes de água, esgoto e drenagem, com recomposição de pavimento.</p></div>
+<div class="rv"><b>05</b><h3>Edificações públicas</h3><p>Construção, reforma e manutenção de prédios públicos.</p></div>
+<div class="rv"><b>06</b><h3>Áreas verdes</h3><p>Praças, parques, canteiros, podas e conservação de espaços públicos.</p></div>
+</div>
+<div class="sub"><div class="kick">Grandes obras</div><h2>Engenharia em escala.</h2>
+<div class="gal">
+<figure class="big rv"><img src="img/obra-ponte.jpg" alt="Ponte estaiada" loading="lazy"><figcaption><small>Obras de arte</small>Pontes e estruturas especiais</figcaption></figure>
+<figure class="wide rv"><img src="img/obra-rodovia.jpg" alt="Vista aérea de obra rodoviária com viaduto" loading="lazy"><figcaption><small>Rodovias</small>Viadutos e acessos</figcaption></figure>
+<figure class="wide rv"><img src="img/engenheiros.jpg" alt="Equipe técnica analisando projeto em campo" loading="lazy"><figcaption><small>Engenharia</small>Planejamento e fiscalização em campo</figcaption></figure>
+</div></div>
+<div class="fim rv"><p><b>Tem uma obra em planejamento?</b> Apoiamos do orçamento à execução e à fiscalização.</p><a class="btn ac" href="#contato">Falar com a Urbanex</a></div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash). Não retratam obras executadas pela Urbanex.</p>
+</div></section>
+
+<!-- FROTA -->
+<section class="tab" id="frota">
+<div class="ban"><div class="ph" style="background-image:url(img/caminhao-fora-de-estrada.jpg)"></div>
+<div class="in"><div class="kick">Frota e equipamentos</div><h1>Equipamento pesado, <b>operação em escala.</b></h1>
+<p>Frota mobilizada conforme o porte de cada contrato, da coleta diária às obras de infraestrutura, com rastreamento e manutenção preventiva.</p>
+<div class="ctas"><a class="btn ac" href="#contato">Solicitar proposta</a></div></div></div>
+<div class="pad">
+<div class="kick">Composição</div><h2>A frota certa para cada contrato.</h2><p class="lead">Dimensionada no planejamento e acompanhada por telemetria durante toda a execução.</p>
+<div class="svc">
+<div class="rv"><b>01</b><h3>Coleta e transporte</h3><p>Compactadores, basculantes, poliguindastes e carretas de transbordo.</p></div>
+<div class="rv"><b>02</b><h3>Linha amarela</h3><p>Escavadeiras, carregadeiras, retroescavadeiras e motoniveladoras.</p></div>
+<div class="rv"><b>03</b><h3>Limpeza mecanizada</h3><p>Varredeiras, lavadoras de alta pressão e caminhões-pipa.</p></div>
+<div class="rv"><b>04</b><h3>Pavimentação</h3><p>Vibroacabadoras, rolos compactadores, fresadoras e espargidores.</p></div>
+<div class="rv"><b>05</b><h3>Monitoramento</h3><p>Rastreamento por GPS, telemetria e relatórios por veículo.</p></div>
+<div class="rv"><b>06</b><h3>Manutenção</h3><p>Plano preventivo, controle de disponibilidade e reserva técnica.</p></div>
+</div>
+<div class="sub gal">
+<figure class="big rv"><img src="img/caminhao-coleta.jpg" alt="Caminhão compactador" loading="lazy"><figcaption><small>Coleta</small>Caminhão compactador</figcaption></figure>
+<figure class="rv"><img src="img/maquina-carregadeira.jpg" alt="Pá carregadeira" loading="lazy"><figcaption><small>Linha amarela</small>Pá carregadeira</figcaption></figure>
+<figure class="rv"><img src="img/caminhao-cacamba.jpg" alt="Caminhão basculante" loading="lazy"><figcaption><small>Terraplenagem</small>Basculante e escavadeira</figcaption></figure>
+<figure class="wide rv"><img src="img/caminhao-fora-de-estrada.jpg" alt="Caminhão fora de estrada" loading="lazy"><figcaption><small>Agregados</small>Caminhão fora de estrada</figcaption></figure>
+</div>
+<p class="aviso">Imagens ilustrativas de banco de imagens licenciado (Pexels). Não retratam frota própria da Urbanex.</p>
+</div></section>
+
+<!-- INOVAÇÃO -->
+<section class="tab" id="inovacao">
+<div class="ban"><div class="ph" style="background-image:url(img/usina-energia-porto.jpg)"></div>
+<div class="in"><div class="kick">Inovação e energia</div><h1>Do resíduo ao recurso: <b>triagem, reciclagem e energia.</b></h1>
+<p>O padrão das cidades de referência na Europa levado ao planejamento, à estruturação de projetos e à operação no Brasil.</p>
+<div class="ctas"><a class="btn ac" href="#contato">Solicitar estudo</a></div></div></div>
+<div class="pad">
+<div class="ino-cards">
+<a class="rv" href="#triagem"><img src="img/triagem-alemanha.jpg" alt="Galpão de triagem com equipamento manipulador" loading="lazy"><div class="in"><small>Triagem mecanizada</small><h3>Centrais de triagem</h3><p>Separação e manejo mecanizado de recicláveis e rejeitos.</p></div></a>
+<a class="rv" href="#coleta"><img src="img/fardos-reciclaveis.jpg" alt="Fardos de plástico prensados" loading="lazy"><div class="in"><small>Reciclagem</small><h3>Enfardamento e venda</h3><p>Prensagem, estoque e comercialização dos recicláveis.</p></div></a>
+<a class="rv" href="#contato"><img src="img/usina-energia-fosso.jpg" alt="Fosso de recepção de usina de recuperação energética" loading="lazy"><div class="in"><small>Recuperação energética</small><h3>Resíduo que vira energia</h3><p>Estudos e estruturação de projetos de aproveitamento energético.</p></div></a>
+<a class="rv" href="#limpeza"><img src="img/varredeira-lavagem.jpg" alt="Varredeira mecanizada e lavadora" loading="lazy"><div class="in"><small>Cidade inteligente</small><h3>Limpeza mecanizada</h3><p>Varredeiras, lavadoras e roteirização digital.</p></div></a>
+</div>
+<div class="sub ref rv"><div class="ph" role="img" aria-label="Usina de recuperação energética integrada à paisagem urbana"></div>
 <div class="tx"><small style="color:var(--ac);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700">Referência internacional</small>
 <h3>Usinas integradas à cidade, com energia e calor para a população.</h3>
-<p>Na Dinamarca, no Reino Unido e na Alemanha, plantas modernas de triagem e de recuperação energética operam dentro da malha urbana, com controle ambiental rigoroso e transparência de indicadores.</p>
-<ul><li>Coleta seletiva e triagem com alto índice de aproveitamento</li><li>Rejeito destinado à geração de energia, reduzindo o aterro</li><li>Monitoramento contínuo de emissões e de desempenho</li></ul></div></div>
-<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash), que retratam instalações de terceiros na Europa. Não retratam instalações, frota ou obras da Urbanex.</p>
-</div></section>
-<section id="consultoria" class="cons"><div class="wrap">
-<div class="kick">Consultoria empresarial</div><h2>Inteligência de gestão para quem opera e para quem contrata.</h2>
-<p class="lead">Experiência de campo convertida em método: estruturamos operações, custos e contratos para empresas do setor de serviços urbanos e apoiamos a gestão pública com estudos técnicos e indicadores.</p>
-<div class="cgrid">
-<div class="citem rv"><div class="ic">01</div><h3>Estruturação de operações</h3><p>Dimensionamento de equipes, frota, rotas e turnos para limpeza urbana, coleta e manutenção.</p></div>
-<div class="citem rv"><div class="ic">02</div><h3>Custos e formação de preços</h3><p>Composição de custos, planilhas, BDI e análise de viabilidade econômico-financeira.</p></div>
-<div class="citem rv"><div class="ic">03</div><h3>Inteligência em licitações</h3><p>Prospecção de oportunidades, análise técnica de editais e preparação de propostas.</p></div>
-<div class="citem rv"><div class="ic">04</div><h3>Gestão de contratos</h3><p>Medição, indicadores de desempenho, controle de prazos e memórias de cálculo para reajuste e reequilíbrio.</p></div>
-<div class="citem rv"><div class="ic">05</div><h3>Resíduos e sustentabilidade</h3><p>Diagnóstico de resíduos, planos de gerenciamento para empresas e programas de economia circular.</p></div>
-<div class="citem rv"><div class="ic">06</div><h3>Diagnóstico e eficiência</h3><p>Auditoria operacional, redução de custos, tecnologia de gestão e painéis de acompanhamento.</p></div>
-</div>
-<div class="publicos"><span>Empresas de limpeza urbana</span><span>Construtoras e empreiteiras</span><span>Indústrias e grandes geradores</span><span>Consórcios públicos</span><span>Prefeituras</span></div>
-<p class="nota">Consultoria de natureza técnica, econômica e de gestão.</p>
-</div></section>
-
-<section id="indicadores" class="alt"><div class="wrap">
-<div class="kick">Gestão orientada por dados</div><h2>Cada contrato com o seu painel de indicadores.</h2>
-<p class="lead">O contratante acompanha a operação em tempo real: produtividade, cumprimento de rotas, reclamações atendidas e destinação dos resíduos.</p>
+<p>Na Dinamarca, no Reino Unido e na Alemanha, plantas de triagem e de recuperação energética operam dentro da malha urbana, com controle ambiental rigoroso.</p>
+<ul><li>Coleta seletiva e triagem com alto aproveitamento</li><li>Rejeito destinado à geração de energia</li><li>Monitoramento contínuo de emissões</li></ul></div></div>
+<div class="sub"><div class="kick">Gestão orientada por dados</div><h2>Cada contrato com o seu painel de indicadores.</h2>
+<p class="lead">O contratante acompanha a operação: produtividade, rotas cumpridas, chamados atendidos e destinação dos resíduos.</p>
 <div class="dash" id="dash">
 <div class="panel"><h4>Toneladas coletadas por mês</h4><div class="big">Produtividade</div><span class="up">Meta mensal em dourado</span>
 <div class="bars"><i style="--h:52%"></i><i style="--h:61%"></i><i style="--h:58%"></i><i style="--h:70%"></i><i style="--h:66%"></i><i class="g" style="--h:78%"></i><i style="--h:74%"></i><i style="--h:83%"></i></div>
 <div class="lbl"><span>Jan</span><span>Fev</span><span>Mar</span><span>Abr</span><span>Mai</span><span>Meta</span><span>Jun</span><span>Jul</span></div></div>
-<div class="panel donut-p"><h4>Rotas cumpridas no prazo</h4><div class="donut"><svg viewBox="0 0 140 140"><circle class="bg" cx="70" cy="70" r="58"/><circle class="v" cx="70" cy="70" r="58" style="--d:349"/></svg>
+<div class="panel"><h4>Rotas cumpridas no prazo</h4><div class="donut"><svg viewBox="0 0 140 140"><circle class="bg" cx="70" cy="70" r="58"/><circle class="v" cx="70" cy="70" r="58" style="--d:349"/></svg>
 <div class="leg"><div class="big">96%</div><div><i style="background:var(--sec)"></i>No prazo</div><div><i style="background:#eef2f2"></i>Replanejadas</div></div></div></div>
 <div class="panel line"><h4>Chamados resolvidos em até 48 h</h4><div class="big">Atendimento</div><span class="up">Tendência de melhoria</span>
 <svg viewBox="0 0 300 150" preserveAspectRatio="none"><defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a9d8f" stop-opacity=".35"/><stop offset="1" stop-color="#2a9d8f" stop-opacity="0"/></linearGradient></defs>
 <path class="a" d="M0 120 L40 110 L80 112 L120 90 L160 84 L200 62 L240 55 L300 30 L300 150 L0 150Z"/><path class="l" d="M0 120 L40 110 L80 112 L120 90 L160 84 L200 62 L240 55 L300 30"/></svg></div>
 </div>
-<p class="aviso">Painel ilustrativo, com dados fictícios, para demonstrar o formato de acompanhamento oferecido ao contratante.</p>
+<p class="aviso">Painel ilustrativo, com dados fictícios, para demonstrar o formato de acompanhamento oferecido ao contratante.</p></div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash), que retratam instalações de terceiros na Europa. Não retratam instalações, frota ou obras da Urbanex.</p>
 </div></section>
 
-<section id="setor-publico" class="pub"><div class="wrap two">
-<div><div class="kick" style="color:var(--ac)">Setor público</div><h2>Preparada para o contrato público.</h2>
-<p class="lead">Atuação em licitações e contratos administrativos de municípios, estados, União e consórcios públicos, com planejamento, execução e prestação de contas de acordo com a Lei 14.133/2021 e a Política Nacional de Resíduos Sólidos.</p></div>
-<ul><li>Prefeituras</li><li>Governos estaduais</li><li>Órgãos federais</li><li>Consórcios públicos</li><li>Autarquias e empresas públicas</li><li>Iniciativa privada</li></ul></div></section>
+<!-- CONSULTORIA -->
+<section class="tab" id="consultoria">
+<div class="ban"><div class="ph" style="background-image:url(img/consultoria.jpg)"></div>
+<div class="in"><div class="kick">Consultoria empresarial</div><h1>Inteligência de gestão para <b>quem opera e para quem contrata.</b></h1>
+<p>Experiência de campo convertida em método: operações, custos e contratos para empresas do setor e estudos técnicos para a gestão pública.</p>
+<div class="ctas"><a class="btn ac" href="#contato">Agendar conversa</a></div></div></div>
+<div class="pad">
+<div class="kick">Frentes de consultoria</div><h2>Seis frentes, um objetivo: eficiência.</h2><p class="lead">Consultoria de natureza técnica, econômica e de gestão.</p>
+<div class="svc">
+<div class="rv"><b>01</b><h3>Estruturação de operações</h3><p>Dimensionamento de equipes, frota, rotas e turnos para limpeza urbana, coleta e manutenção.</p></div>
+<div class="rv"><b>02</b><h3>Custos e formação de preços</h3><p>Composição de custos, planilhas, BDI e viabilidade econômico-financeira.</p></div>
+<div class="rv"><b>03</b><h3>Inteligência em licitações</h3><p>Prospecção de oportunidades, análise técnica de editais e preparação de propostas.</p></div>
+<div class="rv"><b>04</b><h3>Gestão de contratos</h3><p>Medição, indicadores, prazos e memórias de cálculo para reajuste e reequilíbrio.</p></div>
+<div class="rv"><b>05</b><h3>Resíduos e sustentabilidade</h3><p>Diagnóstico de resíduos, planos de gerenciamento e economia circular.</p></div>
+<div class="rv"><b>06</b><h3>Diagnóstico e eficiência</h3><p>Auditoria operacional, redução de custos e painéis de acompanhamento.</p></div>
+</div>
+<div class="sub box lt"><div class="kick">Para quem</div><div class="chips"><span>Empresas de limpeza urbana</span><span>Construtoras e empreiteiras</span><span>Indústrias e grandes geradores</span><span>Consórcios públicos</span><span>Prefeituras</span></div></div>
+<div class="fim rv"><p><b>Quer reduzir custos ou crescer em contratos públicos?</b> Começamos por um diagnóstico da operação.</p><a class="btn ac" href="#contato">Falar com a Urbanex</a></div>
+</div></section>
 
-<section><div class="wrap">
-<div class="kick">Método</div><h2>Como trabalhamos.</h2><p class="lead">Cinco etapas, com metas e relatórios em cada uma.</p>
+<!-- A URBANEX -->
+<section class="tab" id="empresa">
+<div class="ban"><div class="ph" style="background-image:url(img/cidade-por-do-sol.jpg)"></div>
+<div class="in"><div class="kick">A Urbanex</div><h1>Do Brasil para o mundo: <b>engenharia que transforma cidades.</b></h1>
+<p>Engenharia, operação de campo, consultoria e tecnologia de gestão para cidades mais limpas, seguras e eficientes.</p></div></div>
+<div class="pad">
+<div class="two"><img class="rv" src="img/engenheiros.jpg" alt="Equipe técnica analisando projeto em campo" loading="lazy">
+<div class="rv"><div class="kick">Quem somos</div><h2>Uma só empresa para a cidade inteira.</h2>
+<p class="lead" style="margin-bottom:0">Atendemos prefeituras, governos estaduais, órgãos federais, consórcios públicos e empresas privadas, com integridade e transparência em cada contrato.</p>
+<div class="mvv"><div><b>Missão</b><p>Transformar serviços urbanos em resultados mensuráveis para quem vive a cidade.</p></div>
+<div><b>Visão</b><p>Ser referência nacional e internacional em soluções urbanas inteligentes.</p></div>
+<div><b>Valores</b><p>Ética, segurança, sustentabilidade, inovação e palavra cumprida.</p></div></div></div></div>
+<div class="sub"><div class="kick">Setor público</div><h2>Preparada para o contrato público.</h2>
+<p class="lead">Licitações e contratos administrativos com planejamento, execução e prestação de contas de acordo com a Lei 14.133/2021 e a Política Nacional de Resíduos Sólidos.</p>
+<ul class="publ"><li>Prefeituras</li><li>Governos estaduais</li><li>Órgãos federais</li><li>Consórcios públicos</li><li>Autarquias e empresas públicas</li><li>Iniciativa privada</li></ul></div>
+<div class="sub"><div class="kick">Método</div><h2>Como trabalhamos.</h2><p class="lead">Cinco etapas, com metas e relatórios em cada uma.</p>
 <div class="steps"><div><h3>Diagnóstico</h3><p>Levantamento em campo e dados.</p></div><div><h3>Planejamento</h3><p>Dimensionamento e cronograma.</p></div>
-<div><h3>Mobilização</h3><p>Equipe, frota e segurança.</p></div><div><h3>Execução</h3><p>Operação com metas diárias.</p></div><div><h3>Medição</h3><p>Indicadores e relatórios ao contratante.</p></div></div></div></section>
+<div><h3>Mobilização</h3><p>Equipe, frota e segurança.</p></div><div><h3>Execução</h3><p>Operação com metas diárias.</p></div><div><h3>Medição</h3><p>Indicadores e relatórios.</p></div></div></div>
+<div class="sub svc">
+<div class="rv"><b>I</b><h3>Programa de integridade</h3><p>Código de conduta, treinamento e canal de denúncias com sigilo.</p></div>
+<div class="rv"><b>S</b><h3>Segurança do trabalho</h3><p>Equipes treinadas, EPIs e procedimentos em todas as frentes.</p></div>
+<div class="rv"><b>E</b><h3>Economia circular</h3><p>Reciclagem, compostagem e destinação ambientalmente adequada.</p></div>
+</div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash).</p>
+</div></section>
 
-<section id="integridade" class="alt"><div class="wrap">
-<div class="kick">Integridade e sustentabilidade</div><h2>Fazer certo é a nossa forma de fazer.</h2><p class="lead">Ética, segurança e meio ambiente como parte da operação, não como discurso.</p>
-<div class="integ"><div class="rv"><h3>Programa de integridade</h3><p>Código de conduta, treinamento e canal de denúncias com sigilo.</p></div>
-<div class="rv"><h3>Segurança do trabalho</h3><p>Equipes treinadas, EPIs e procedimentos em todas as frentes.</p></div>
-<div class="rv"><h3>Economia circular</h3><p>Reciclagem, compostagem e destinação ambientalmente adequada.</p></div></div></div></section>
-
-<section class="cta"><div class="wrap"><h2>Urbanex. <b>O futuro urbano, hoje.</b></h2><p>Leve à sua cidade ou à sua empresa uma operação moderna, eficiente e transparente.</p><a class="btn ac" href="#contato">Solicitar proposta</a></div></section>
-
-<section id="contato"><div class="wrap ct">
+<!-- CONTATO -->
+<section class="tab" id="contato">
+<div class="pad">
+<div class="ct">
 <div><div class="kick">Contato</div><h2>Fale com a Urbanex.</h2>
+<p class="lead">Conte a necessidade da sua cidade ou da sua empresa. Respondemos com um diagnóstico inicial e os próximos passos.</p>
 <p><b>Comercial:</b> Thiago Nunes Pereira, Diretor Comercial</p><p><b>Telefone/WhatsApp:</b> +55 (77) [PREENCHER]</p>
 <p><b>E-mail:</b> [PREENCHER]@urbanex.com.br</p><p><b>Endereço:</b> Vitória da Conquista – BA, Brasil</p></div>
-<form onsubmit="event.preventDefault();var f=this,t='Olá, Urbanex! Sou '+f.nome.value+' ('+f.org.value+', '+f.cidade.value+'). Interesse: '+f.serv.value+'. '+f.msg.value;window.open('https://wa.me/55[PREENCHER]?text='+encodeURIComponent(t))">
-<input name="nome" placeholder="Nome" required><input name="org" placeholder="Prefeitura, órgão ou empresa" required>
-<select name="serv"><option>Limpeza urbana e resíduos</option><option>Infraestrutura e pavimentação</option><option>Engenharia e obras</option><option>Consultoria empresarial</option><option>Cidade inteligente</option></select>
-<input name="cidade" placeholder="Cidade / UF"><textarea name="msg" placeholder="Descreva a necessidade"></textarea>
-<button class="btn" type="submit">Enviar pelo WhatsApp</button></form></div></section>
+<form id="form">
+<input id="f-nome" name="nome" placeholder="Nome" required><input id="f-org" name="org" placeholder="Prefeitura, órgão ou empresa" required>
+<select id="f-serv" name="serv"><option>Limpeza urbana</option><option>Coleta e gestão de resíduos</option><option>Usinas de triagem</option><option>Pavimentação e vias</option><option>Engenharia e obras</option><option>Inovação e energia</option><option>Consultoria empresarial</option></select>
+<input id="f-cidade" name="cidade" placeholder="Cidade / UF"><textarea id="f-msg" name="msg" placeholder="Descreva a necessidade"></textarea>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button>
+<p class="ok" id="ok">Mensagem preparada. O número de WhatsApp da Urbanex será incluído na versão final do site.</p></form></div>
+</div></section>
 
-<footer><div class="wrap"><div class="cols">
-<div><img src="logo-branco.png" alt="Urbanex"><p>Cidades inteligentes. Soluções reais.</p></div>
-<div><h4>Empresa</h4><a href="#empresa">A Urbanex</a><a href="#integridade">Integridade</a><a href="#contato">Trabalhe conosco</a></div>
-<div><h4>Áreas de atuação</h4><a href="#areas">Limpeza urbana e resíduos</a><a href="#areas">Infraestrutura e pavimentação</a><a href="#areas">Engenharia e obras</a><a href="#consultoria">Consultoria empresarial</a></div>
-<div><h4>Atendimento</h4><a href="#contato">Solicitar proposta</a><a href="#integridade">Canal de integridade</a><a href="#contato">Ouvidoria</a></div></div>
-<div class="copy"><span>Urbanex Engenharia e Soluções Urbanas  |  CNPJ [PREENCHER]</span><span>Imagens: Pexels e Unsplash (licenças respectivas)</span><span>Urbanex. O futuro urbano, hoje.</span></div></div></footer>
+<footer><span>Urbanex Engenharia e Soluções Urbanas  |  CNPJ [PREENCHER]</span><span>Imagens: Pexels e Unsplash (licenças respectivas)</span><span>Urbanex. O futuro urbano, hoje.</span></footer>
+</main>
+
 <script>
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{threshold:.18});
-document.querySelectorAll('.rv,#dash').forEach(function(el){io.observe(el)});
+{
+const tabs=[...document.querySelectorAll('.tab')],links=[...document.querySelectorAll('#menu a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,#dash').forEach(el=>io.observe(el));
+const show=()=>{
+  const id=(location.hash||'#inicio').slice(1),alvo=tabs.find(t=>t.id===id)||tabs[0];
+  tabs.forEach(t=>{const on=t===alvo;t.classList.toggle('on',on);t.querySelectorAll('video').forEach(v=>{if(on){v.preload='auto';v.play().catch(()=>{})}else v.pause()})});
+  links.forEach(a=>a.getAttribute('href')==='#'+alvo.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const at=links.find(a=>a.hasAttribute('aria-current'));if(at&&innerWidth<=900)at.scrollIntoView({inline:'center',block:'nearest'});
+  scrollTo(0,0);
+};
+addEventListener('hashchange',show);show();
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target;
+  const t='Olá, Urbanex! Sou '+f.nome.value+' ('+f.org.value+', '+f.cidade.value+'). Interesse: '+f.serv.value+'. '+f.msg.value;
+  document.getElementById('ok').classList.add('on');
+  /* com o número definido: window.open('https://wa.me/55NUMERO?text='+encodeURIComponent(t)) */
+  void t;
+});
+}
 </script>
 </body></html>

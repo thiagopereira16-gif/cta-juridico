@@ -93,16 +93,20 @@ def site(o):
     d.rounded_rectangle([510, 720, 870, 800], 40, outline=o["pri"], width=3); d.text((690, 760), "Conhecer serviços", font=font("Inter-Bold.otf", 30), fill=o["pri"], anchor="mm")
     im.alpha_composite(simbolo(560, o["pri"], o["sec"], o["ac"]), (1220, 250))
     return im
-for k, o in OP.items():
-    W, H = 2000, 1500; pr = Image.new("RGBA", (W, H), (255, 255, 255, 255)); d = ImageDraw.Draw(pr)
-    d.text((60, 40), "Opção " + o["nome"], font=font("Inter-Bold.otf", 56), fill=o["pri"])
-    for i, c in enumerate([o["pri"], o["sec"], o["ac"], o["bg"], o["txt"]]):
-        d.rounded_rectangle([1300 + i * 130, 40, 1410 + i * 130, 110], 14, fill=c, outline=(210, 210, 210))
-    pr.alpha_composite(capa(o).resize((940, 529)), (60, 150)); pr.alpha_composite(site(o).resize((940, 529)), (1000, 150))
-    pr.alpha_composite(servicos(o).resize((940, 529)), (60, 710))
-    fr, vs = cartao(o); pr.alpha_composite(fr.resize((444, 255)), (1020, 730)); pr.alpha_composite(vs.resize((444, 255)), (1500, 730))
-    d.rectangle([1500, 730, 1944, 985], outline=(220, 220, 220))
-    lg = logo(o, 900); pr.alpha_composite(lg, (1020, 1060))
-    d.text((60, 1290), "Capa da apresentação  |  Topo do site  |  Lâmina de serviços  |  Cartão (frente e verso)  |  Logotipo", font=font("Inter-Regular.otf", 30), fill=(120, 120, 120))
-    pr.convert("RGB").save(f"{D}/opcao-{k}.jpg", quality=90)
-    print(k)
+def pranchas():
+  for k, o in OP.items():
+      W, H = 2000, 1500; pr = Image.new("RGBA", (W, H), (255, 255, 255, 255)); d = ImageDraw.Draw(pr)
+      d.text((60, 40), "Opção " + o["nome"], font=font("Inter-Bold.otf", 56), fill=o["pri"])
+      for i, c in enumerate([o["pri"], o["sec"], o["ac"], o["bg"], o["txt"]]):
+          d.rounded_rectangle([1300 + i * 130, 40, 1410 + i * 130, 110], 14, fill=c, outline=(210, 210, 210))
+      pr.alpha_composite(capa(o).resize((940, 529)), (60, 150)); pr.alpha_composite(site(o).resize((940, 529)), (1000, 150))
+      pr.alpha_composite(servicos(o).resize((940, 529)), (60, 710))
+      fr, vs = cartao(o); pr.alpha_composite(fr.resize((444, 255)), (1020, 730)); pr.alpha_composite(vs.resize((444, 255)), (1500, 730))
+      d.rectangle([1500, 730, 1944, 985], outline=(220, 220, 220))
+      lg = logo(o, 900); pr.alpha_composite(lg, (1020, 1060))
+      d.text((60, 1290), "Capa da apresentação  |  Topo do site  |  Lâmina de serviços  |  Cartão (frente e verso)  |  Logotipo", font=font("Inter-Regular.otf", 30), fill=(120, 120, 120))
+      pr.convert("RGB").save(f"{D}/opcao-{k}.jpg", quality=90)
+      print(k)
+
+if __name__ == '__main__':
+    pranchas()

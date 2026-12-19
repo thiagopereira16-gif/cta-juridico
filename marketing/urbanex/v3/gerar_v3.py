@@ -68,7 +68,7 @@ sl.append(im)
 
 # 3 áreas de atuação: quatro cartões com foto
 im = fundo(); d = ImageDraw.Draw(im); kick(d, 120, 100, "Áreas de atuação"); titulo(d, 120, 150, "Quatro frentes, uma só entrega: a cidade funcionando.", 1680, tam=56)
-areas = [("caminhao-coleta", "01", "Limpeza urbana e resíduos", "Varrição, capina, coleta, transbordo e destinação."),
+areas = [("caminhao-coleta", "01", "Limpeza urbana e resíduos", "Coleta, usinas de triagem, transbordo e destinação."),
          ("obra-rodovia", "02", "Infraestrutura e pavimentação", "Pavimentação, recapeamento, terraplenagem e drenagem."),
          ("obra-ponte-aerea", "03", "Engenharia e obras", "Gestão, execução e fiscalização técnica de obras."),
          ("consultoria", "04", "Consultoria empresarial", "Operações, custos, contratos, licitações e indicadores.")]
@@ -82,6 +82,35 @@ for i, (n, num, t, s) in enumerate(areas):
     yy = y1 - 255
     for ln in quebra(d, t, font("Inter-Bold.otf", 36), cw - 68): d.text((x + 34, yy), ln, font=font("Inter-Bold.otf", 36), fill=BR); yy += 44
     texto(d, x + 34, yy + 10, s, cw - 68, (210, 226, 229), 24, esp=1.35); d.rectangle([x + 34, y1 - 30, x + 110, y1 - 25], fill=AC)
+sl.append(im)
+
+# 3a usinas de triagem: esteira em tela cheia e a linha etapa por etapa
+AVT = "Imagens ilustrativas (Pexels) de usinas de terceiros. Não retratam instalações, equipes ou obras da Urbanex."
+def cartao_t(im, n, x, y, w, h, tag, cap, fx=.5, fy=.5):
+    sombra(im, (x, y, x + w, y + h), 12, 26)
+    ph = foto(n, w, h, fx, fy); ph.alpha_composite(grad(w, h, PRI2, 0, 235, True))
+    m = Image.new("L", ph.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], 12, fill=255); im.paste(ph, (x, y), m)
+    d = ImageDraw.Draw(im); d.text((x + 22, y + h - 80), tag.upper(), font=font("Inter-Bold.otf", 18), fill=AC)
+    d.text((x + 22, y + h - 52), cap, font=font("Inter-SemiBold.otf", 25), fill=BR)
+im = foto("triagem-esteira-elevatoria", W, H, .5, .5); im.alpha_composite(grad(W, H, PRI2, 250, 70)); im.alpha_composite(grad(W, H, PRI2, 0, 190, True)); d = ImageDraw.Draw(im)
+kick(d, 120, 100, "Usinas de triagem", AC); y = titulo(d, 120, 155, "Esteiras, cabines e prensas: a usina de triagem no centro da gestão de resíduos.", 1180, BR, 58)
+texto(d, 120, y + 12, "Projeto, implantação, operação e modernização de centrais de triagem, com linhas mecanizadas, produtividade por turno e rastreabilidade até a venda.", 1100, (214, 230, 233), 28)
+ew = (W - 240 - 5 * 24) // 6
+for i, (n, cp) in enumerate([("triagem-alemanha", "Recepção"), ("triagem-esteira-elevatoria", "Alimentação"), ("triagem-linha-galpao", "Triagem"),
+                             ("triagem-cabine", "Cabines"), ("triagem-prensa", "Prensagem"), ("triagem-expedicao", "Expedição")]):
+    x = 120 + i * (ew + 24); cartao_t(im, n, x, 600, ew, 310, f"Etapa {i + 1:02d}", cp)
+    if i < 5: ImageDraw.Draw(im).rectangle([x + ew + 2, 752, x + ew + 22, 757], fill=AC)
+d = ImageDraw.Draw(im); d.text((120, 944), AVT, font=font("Inter-Regular.otf", 19), fill=(200, 218, 222))
+sl.append(im)
+
+# 3b linhas de triagem em operação: mosaico
+im = fundo(); d = ImageDraw.Draw(im); kick(d, 120, 100, "Usinas em operação"); titulo(d, 120, 150, "Linhas de triagem em movimento.", 1680, tam=56)
+cartao_t(im, "triagem-cabine", 120, 290, 840, 650, "Cabine de triagem", "Triagem fina com equipe protegida", .5, .5)
+bw = (W - 240 - 840 - 30 - 30) // 2; bh = (650 - 30) // 2
+for i, (n, tg, cp) in enumerate([("triagem-esteira-verde", "Esteira de catação", "Separação por material"), ("triagem-pet", "Plásticos", "Separação de PET por cor"),
+                                 ("triagem-esteira-aerea", "Transporte", "Esteira transportadora"), ("triagem-galpao", "Enfardamento", "Galpão de fardos")]):
+    cartao_t(im, n, 990 + (i % 2) * (bw + 30), 290 + (i // 2) * (bh + 30), bw, bh, tg, cp)
+d = ImageDraw.Draw(im); d.text((W - 120, 958), AVT, font=font("Inter-Regular.otf", 19), fill=SUB, anchor="ra")
 sl.append(im)
 
 # 4 serviços: grade compacta
@@ -218,7 +247,7 @@ d.text((W - 120, 1030), "Imagens: Pexels e Unsplash", font=font("Inter-Regular.o
 sl.append(im)
 
 for n, s in enumerate(sl, 1):
-    if 1 < n < len(sl): rodape(s, n, escuro=(n in (6, 7, 8)), x0=940 if n == 2 else 120, x1=1000 if n == 10 else W - 120)
+    if 1 < n < len(sl): rodape(s, n, escuro=(n in (4, 8, 9, 10)), x0=940 if n == 2 else 120, x1=1000 if n == 12 else W - 120)
 A = os.path.join(B, "apresentacao"); os.makedirs(A, exist_ok=True); rgb = [s.convert("RGB") for s in sl]
 rgb[0].save(f"{A}/urbanex-apresentacao-v3.pdf", save_all=True, append_images=rgb[1:], resolution=150)
 from pptx import Presentation

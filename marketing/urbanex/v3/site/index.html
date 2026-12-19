@@ -26,17 +26,17 @@ section{padding:104px 0}.alt{background:var(--bg)}
 .util .l{opacity:.85}.util .r{display:flex;gap:24px}.util a:hover{color:var(--ac)}
 header{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 2px 18px rgba(11,58,70,.08)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:86px}
-header img{height:48px}nav a{margin-left:24px;white-space:nowrap;font-weight:600;font-size:13.5px;color:var(--pri);text-transform:uppercase;letter-spacing:.05em;position:relative;padding:6px 0}
+header img{height:48px}nav a{margin-left:20px;white-space:nowrap;font-weight:600;font-size:13.5px;color:var(--pri);text-transform:uppercase;letter-spacing:.05em;position:relative;padding:6px 0}
 nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--ac);transition:.25s}nav a:hover:after{width:100%}
 
 /* hero com fotos em transição */
 .hero{position:relative;height:min(88vh,760px);min-height:560px;overflow:hidden;color:#fff;background:var(--pri2)}
 .hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);animation:fade 36s infinite}
-.hero .s2{background-image:url(img/usina-energia-porto.jpg);animation-delay:6s}
-.hero .s3{background-image:url(img/obra-ponte-aerea.jpg);animation-delay:12s}
-.hero .s4{background-image:url(img/varredeira-noturna.jpg);background-position:62% 40%;animation-delay:18s}
-.hero .s5{background-image:url(img/triagem-alemanha.jpg);animation-delay:24s}
-.hero .s6{background-image:url(img/obra-rodovia.jpg);animation-delay:30s}
+.hero .s2{background-image:url(img/triagem-esteira-elevatoria.jpg);animation-delay:6s}
+.hero .s3{background-image:url(img/triagem-cabine.jpg);animation-delay:12s}
+.hero .s4{background-image:url(img/triagem-expedicao.jpg);animation-delay:18s}
+.hero .s5{background-image:url(img/usina-energia-porto.jpg);animation-delay:24s}
+.hero .s6{background-image:url(img/varredeira-noturna.jpg);background-position:62% 40%;animation-delay:30s}
 @keyframes fade{0%{opacity:0;transform:scale(1.1)}3%{opacity:1}16.7%{opacity:1}20.5%{opacity:0;transform:scale(1)}100%{opacity:0}}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ino video.bg{inset:0;width:100%;height:100%;object-fit:cover;animation:none;opacity:.9}
@@ -192,22 +192,61 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 @media(max-width:1040px){.ino-cards{grid-template-columns:repeat(2,1fr)}.ref{grid-template-columns:1fr}.ref .ph{min-height:240px}}
 @media(max-width:600px){.ino{padding:84px 0}.ino-cards{grid-template-columns:1fr}.ino-cards a{height:300px}.ref .tx{padding:28px 24px}.cons,.pub{background-attachment:scroll}}
 @media(prefers-reduced-motion:reduce){.ino .bg,.hero .slide{animation:none}.ino video.bg{display:none}}
+/* usinas de triagem */
+.tri{padding:0;background:#fff}
+.tri-top{position:relative;color:#fff;overflow:hidden;background:#071f26;min-height:640px;display:flex;align-items:center}
+.tri-top video,.tri-top .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tri-top .ph{background:url(img/triagem-esteira-elevatoria.jpg) center/cover}
+.tri-top:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,31,38,.96) 0%,rgba(11,58,70,.86) 42%,rgba(11,58,70,.35) 75%,rgba(11,58,70,.15) 100%)}
+.tri-top .wrap{position:relative;z-index:2;padding-top:110px;padding-bottom:110px;width:100%}
+.tri-top h2{color:#fff;font-weight:300;font-size:clamp(36px,4.4vw,60px);max-width:800px}.tri-top h2 b{font-weight:800}
+.tri-top .kick{color:var(--ac)}.tri-top .lead{color:#d6e6e9;max-width:640px}
+.tri-chips{display:flex;flex-wrap:wrap;gap:10px;max-width:720px}.tri-chips span{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);border-radius:40px;padding:8px 16px;font-size:13.5px;font-weight:600}
+.tri-body{padding:100px 0 110px}
+.fluxo{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;counter-reset:f;position:relative;margin-top:10px}
+.fluxo:before{content:"";position:absolute;left:3%;right:3%;top:186px;height:3px;background:linear-gradient(90deg,var(--ac),var(--sec))}
+.etapa{position:relative;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 12px 30px rgba(11,58,70,.08)}
+.etapa img{width:100%;height:170px;object-fit:cover}
+.etapa .nn{position:absolute;top:150px;left:16px;width:42px;height:42px;border-radius:50%;background:var(--ac);color:var(--pri2);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;box-shadow:0 0 0 5px #fff}
+.etapa .tx{padding:30px 16px 18px}.etapa h3{font-size:16px;color:var(--pri);line-height:1.25;margin-bottom:6px}.etapa p{font-size:13.5px;color:var(--sub);line-height:1.5}
+.op-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:90px 0 26px}.op-top .lead{margin-bottom:0}
+.vwall{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:250px 250px;gap:14px}
+.vwall figure{position:relative;margin:0;border-radius:8px;overflow:hidden;background:var(--pri2)}
+.vwall figure.big{grid-row:span 2}.vwall figure.wide{grid-column:span 2}
+.vwall video{width:100%;height:100%;object-fit:cover;display:block}
+.vwall figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 14px;color:#fff;font-weight:600;font-size:14.5px;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.92))}
+.vwall figcaption small{display:block;color:var(--ac);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.vwall .live{position:absolute;top:14px;left:14px;background:rgba(7,31,38,.7);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;padding:5px 10px;border-radius:3px;display:flex;align-items:center;gap:7px}
+.vwall .live:before{content:"";width:7px;height:7px;border-radius:50%;background:#e9c46a;animation:pisca 1.6s infinite}
+@keyframes pisca{50%{opacity:.25}}
+.equip{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:90px}
+.equip .ph{border-radius:8px;min-height:460px;background:url(img/triagem-linha-galpao.jpg) center/cover;position:relative;box-shadow:0 24px 60px rgba(11,58,70,.18)}
+.equip .ph:after{content:"";position:absolute;right:-14px;bottom:-14px;width:46%;height:46%;border:4px solid var(--ac);border-radius:8px;z-index:-1}
+.equip ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin:22px 0 30px}
+.equip li{border-left:3px solid var(--ac);padding:4px 0 4px 14px}.equip li b{display:block;color:var(--pri);font-size:15px}.equip li span{color:var(--sub);font-size:13.5px}
+.mods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.mods div{background:var(--pri);color:#fff;border-radius:8px;padding:28px 24px;position:relative;overflow:hidden}
+.mods div:nth-child(2){background:var(--pri2)}.mods div:nth-child(3){background:#13606f}.mods div:nth-child(4){background:var(--sec)}
+.mods b{display:block;font-size:12px;letter-spacing:.16em;color:var(--ac);margin-bottom:10px}.mods h3{font-size:19px;line-height:1.25;margin-bottom:8px}.mods p{font-size:14px;color:#d6e6e9}
+@media(max-width:1180px){.fluxo{grid-template-columns:repeat(3,1fr)}.fluxo:before{display:none}.mods{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1040px){.vwall{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px}.vwall figure.big{grid-column:span 2;grid-row:auto}.equip{grid-template-columns:1fr}.op-top{flex-direction:column;align-items:flex-start}}
+@media(max-width:600px){.fluxo{grid-template-columns:1fr 1fr}.vwall{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:220px}.vwall figure.big,.vwall figure.wide{grid-column:auto}.equip ul{grid-template-columns:1fr}.mods{grid-template-columns:1fr}.tri-top{min-height:560px}.equip .ph{min-height:300px}}
 </style></head>
 <body>
 <div class="util"><div class="wrap"><span class="l">Engenharia e soluções urbanas para o setor público e a iniciativa privada</span>
 <div class="r"><a href="#contato">Trabalhe conosco</a><a href="#integridade">Canal de integridade</a><a href="#contato">Ouvidoria</a><a href="#">PT | EN</a></div></div></div>
 <header><div class="wrap"><a href="#"><img src="logo.png" alt="Urbanex Engenharia e Soluções Urbanas"></a>
-<nav><a href="#empresa">A Urbanex</a><a href="#areas">Áreas de atuação</a><a href="#inovacao">Inovação</a><a href="#consultoria">Consultoria</a><a href="#setor-publico">Setor público</a><a href="#contato">Contato</a></nav>
+<nav><a href="#empresa">A Urbanex</a><a href="#areas">Áreas de atuação</a><a href="#triagem">Usinas de triagem</a><a href="#consultoria">Consultoria</a><a href="#setor-publico">Setor público</a><a href="#contato">Contato</a></nav>
 <a class="btn" href="#contato">Solicitar proposta</a></div></header>
 
 <section class="hero" style="padding:0">
-<video class="hv" autoplay muted loop playsinline preload="auto" poster="img/poster-coleta.jpg" aria-hidden="true"><source src="video/coleta-aerea.webm" type="video/webm"><source src="video/coleta-aerea.mp4" type="video/mp4"></video>
+<video class="hv" autoplay muted loop playsinline preload="auto" poster="img/triagem-galpao.jpg" aria-hidden="true"><source src="video/usina-aerea.webm" type="video/webm"><source src="video/usina-aerea.mp4" type="video/mp4"></video>
 <div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div><div class="slide s6"></div>
 <div class="shade"></div><div class="diag"></div><div class="diag2"></div>
 <div class="wrap"><div class="kick">Engenharia e soluções urbanas</div>
 <h1>Cidades inteligentes. <b>Soluções reais.</b></h1>
-<p>Limpeza urbana, gestão de resíduos, infraestrutura, engenharia e consultoria empresarial em uma só empresa, para prefeituras, governos e empresas.</p>
-<div class="ctas"><a class="btn ac" href="#areas">Conheça as áreas de atuação <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#contato">Fale conosco</a></div>
+<p>Usinas de triagem, limpeza urbana, gestão de resíduos, infraestrutura e consultoria empresarial em uma só empresa, para prefeituras, governos e empresas.</p>
+<div class="ctas"><a class="btn ac" href="#triagem">Conheça nossas usinas de triagem <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#contato">Fale conosco</a></div>
 <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="scroll">Role para conhecer</div></section>
 
 <div class="nums"><div class="wrap"><div class="box">
@@ -218,12 +257,45 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <div class="kick">Áreas de atuação</div><h2>Quatro frentes, uma só entrega: a cidade funcionando.</h2>
 <p class="lead">Operação de campo, obras, engenharia e inteligência de gestão, combinadas conforme a necessidade de cada contratante.</p>
 <div class="areas">
-<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/caminhao-coleta.jpg)"></div><div class="in"><div class="n">01</div><h3>Limpeza urbana e resíduos</h3><p>Varrição, capina, roçagem, coleta domiciliar e seletiva, transbordo e destinação ambientalmente adequada.</p><span class="ln"></span></div></a>
+<a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/caminhao-coleta.jpg)"></div><div class="in"><div class="n">01</div><h3>Limpeza urbana e resíduos</h3><p>Varrição, capina, roçagem, coleta domiciliar e seletiva, usinas de triagem, transbordo e destinação ambientalmente adequada.</p><span class="ln"></span></div></a>
 <a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/obra-rodovia.jpg)"></div><div class="in"><div class="n">02</div><h3>Infraestrutura e pavimentação</h3><p>Pavimentação, recapeamento, manutenção viária, terraplenagem e drenagem urbana.</p><span class="ln"></span></div></a>
 <a class="area rv" href="#servicos"><div class="ph" style="background-image:url(img/obra-ponte-aerea.jpg)"></div><div class="in"><div class="n">03</div><h3>Engenharia e obras</h3><p>Gestão de obras, fiscalização técnica, saneamento, áreas verdes e manutenção de espaços públicos.</p><span class="ln"></span></div></a>
 <a class="area rv" href="#consultoria"><div class="ph" style="background-image:url(img/consultoria.jpg)"></div><div class="in"><div class="n">04</div><h3>Consultoria empresarial</h3><p>Planejamento, custos, contratos, licitações e indicadores para empresas do setor e para a gestão pública.</p><span class="ln"></span></div></a>
 </div></div></section>
 
+<section id="triagem" class="tri">
+<div class="tri-top"><div class="ph"></div><video autoplay muted loop playsinline preload="metadata" poster="img/poster-esteira.jpg" aria-hidden="true"><source src="video/esteira-elevatoria.webm" type="video/webm"><source src="video/esteira-elevatoria.mp4" type="video/mp4"></video><div class="wrap">
+<div class="kick">Usinas de triagem</div>
+<h2>Esteiras, cabines e prensas: <b>a usina de triagem no centro da gestão de resíduos.</b></h2>
+<p class="lead">Projetamos, implantamos, operamos e modernizamos centrais de triagem de recicláveis e de resíduos sólidos urbanos, com linhas mecanizadas, controle de produtividade por turno e rastreabilidade dos materiais até a venda.</p>
+<div class="tri-chips"><span>Esteiras de alimentação e de catação</span><span>Peneira rotativa</span><span>Separação magnética e óptica</span><span>Cabines de triagem</span><span>Prensas enfardadeiras</span><span>Balança e controle de massa</span></div>
+</div></div>
+<div class="tri-body"><div class="wrap">
+<div class="kick">Linha de triagem, etapa por etapa</div><h2>Do caminhão de coleta ao fardo comercializado.</h2>
+<p class="lead">Cada etapa é dimensionada pela composição gravimétrica do resíduo do município e pela meta de recuperação de materiais do contrato.</p>
+<div class="fluxo"><div class="etapa rv"><img src="img/triagem-alemanha.jpg" alt="Recepção e pesagem" loading="lazy"><span class="nn">01</span><div class="tx"><h3>Recepção e pesagem</h3><p>Balança rodoviária, pátio ou fosso de recepção e alimentação por garra ou pá carregadeira.</p></div></div><div class="etapa rv"><img src="img/triagem-esteira-elevatoria.jpg" alt="Alimentação da linha" loading="lazy"><span class="nn">02</span><div class="tx"><h3>Alimentação da linha</h3><p>Esteiras elevatórias e dosadores regulam o fluxo e a carga de cada linha.</p></div></div><div class="etapa rv"><img src="img/triagem-linha-galpao.jpg" alt="Triagem mecanizada" loading="lazy"><span class="nn">03</span><div class="tx"><h3>Triagem mecanizada</h3><p>Peneira rotativa, separação magnética, por correntes parasitas e óptica, conforme o projeto.</p></div></div><div class="etapa rv"><img src="img/triagem-cabine.jpg" alt="Cabines de triagem" loading="lazy"><span class="nn">04</span><div class="tx"><h3>Cabines de triagem</h3><p>Triagem fina por tipo de material, com cabines ventiladas, ergonomia e EPIs.</p></div></div><div class="etapa rv"><img src="img/triagem-prensa.jpg" alt="Prensagem e enfardamento" loading="lazy"><span class="nn">05</span><div class="tx"><h3>Prensagem e enfardamento</h3><p>Prensas enfardadeiras reduzem volume e preparam os fardos para a venda.</p></div></div><div class="etapa rv"><img src="img/triagem-expedicao.jpg" alt="Expedição e rejeito" loading="lazy"><span class="nn">06</span><div class="tx"><h3>Expedição e rejeito</h3><p>Estoque e expedição ao mercado; rejeito com destinação ambientalmente adequada.</p></div></div></div>
+<div class="op-top"><div><div class="kick">Usinas em operação</div><h2>Linhas de triagem em movimento.</h2>
+<p class="lead">Esteiras de catação, cabines de triagem fina, separação de PET e transporte mecanizado: o padrão de operação que a Urbanex adota.</p></div></div>
+<div class="vwall">
+<figure class="big rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-cabine.jpg" aria-hidden="true"><source src="video/linha-cabine.webm" type="video/webm"><source src="video/linha-cabine.mp4" type="video/mp4"></video><figcaption><small>Cabine de triagem</small>Triagem fina com equipe protegida e ventilação</figcaption></figure>
+<figure class="rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-esteira-verde.jpg" aria-hidden="true"><source src="video/linha-esteira.webm" type="video/webm"><source src="video/linha-esteira.mp4" type="video/mp4"></video><figcaption><small>Esteira de catação</small>Separação por material</figcaption></figure>
+<figure class="rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-pet.jpg" aria-hidden="true"><source src="video/linha-pet.webm" type="video/webm"><source src="video/linha-pet.mp4" type="video/mp4"></video><figcaption><small>Plásticos</small>Separação de PET por cor</figcaption></figure>
+<figure class="wide rv"><span class="live">EM OPERAÇÃO</span><video autoplay muted loop playsinline preload="metadata" poster="img/triagem-esteira-aerea.jpg" aria-hidden="true"><source src="video/linha-aerea.webm" type="video/webm"><source src="video/linha-aerea.mp4" type="video/mp4"></video><figcaption><small>Transporte de material</small>Esteira transportadora em pátio de processamento, vista aérea</figcaption></figure>
+</div>
+<div class="equip"><div class="ph rv" role="img" aria-label="Galpão de triagem com esteiras longas e operadores"></div>
+<div><div class="kick">Engenharia da usina</div><h2>Equipamentos dimensionados para cada município.</h2>
+<ul><li><b>Esteiras</b><span>Alimentação, elevatórias, de catação e de rejeito</span></li><li><b>Peneira rotativa</b><span>Separação por granulometria</span></li>
+<li><b>Separadores</b><span>Magnético, por correntes parasitas e óptico</span></li><li><b>Cabines de triagem</b><span>Ventilação, iluminação e ergonomia</span></li>
+<li><b>Prensas e enfardadeiras</b><span>Verticais e horizontais</span></li><li><b>Controle</b><span>Balança, pesagem por material e indicadores</span></li></ul>
+<a class="btn" href="#contato">Solicitar estudo de usina <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+<div class="mods">
+<div class="rv"><b>01</b><h3>Projeto e implantação</h3><p>Estudo gravimétrico, layout da linha, especificação de equipamentos e licenciamento.</p></div>
+<div class="rv"><b>02</b><h3>Operação e manutenção</h3><p>Equipes, turnos, metas de produtividade, manutenção preventiva e segurança do trabalho.</p></div>
+<div class="rv"><b>03</b><h3>Modernização</h3><p>Mecanização de centrais existentes, aumento de capacidade e redução do rejeito.</p></div>
+<div class="rv"><b>04</b><h3>Inclusão produtiva</h3><p>Modelos de operação com cooperativas e associações de catadores, com capacitação e indicadores.</p></div>
+</div>
+<p class="aviso">Imagens e vídeos ilustrativos de bancos de imagens licenciados (Pexels e Unsplash), que retratam usinas de terceiros. Não retratam instalações, equipes ou obras da Urbanex.</p>
+</div></div></section>
 <section id="empresa" class="alt"><div class="wrap two">
 <div class="photo rv"><img src="img/engenheiros.jpg" alt="Equipe técnica analisando projeto em campo"><div class="tag"><b>Engenharia</b>Rigor técnico do planejamento à medição.</div></div>
 <div class="rv"><div class="kick">A Urbanex</div><h2>Do Brasil para o mundo: engenharia que transforma cidades.</h2>
@@ -267,7 +339,7 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <h2>Do resíduo ao recurso: <b>triagem, reciclagem e energia.</b></h2>
 <p class="lead">As cidades de referência na Europa tratam o resíduo como insumo: triagem mecanizada, reciclagem em escala e recuperação energética do rejeito. É esse padrão que a Urbanex leva ao planejamento, à estruturação de projetos e à operação no Brasil.</p>
 <div class="ino-cards">
-<a class="rv" href="#contato"><img src="img/triagem-alemanha.jpg" alt="Equipamento manipulador em galpão de triagem de resíduos na Alemanha" loading="lazy"><div class="in"><small>Triagem mecanizada</small><h3>Centrais de triagem</h3><p>Recepção, separação e manejo mecanizado de recicláveis e rejeitos.</p></div></a>
+<a class="rv" href="#triagem"><img src="img/triagem-alemanha.jpg" alt="Equipamento manipulador em galpão de triagem de resíduos na Alemanha" loading="lazy"><div class="in"><small>Triagem mecanizada</small><h3>Centrais de triagem</h3><p>Recepção, separação e manejo mecanizado de recicláveis e rejeitos.</p></div></a>
 <a class="rv" href="#contato"><img src="img/fardos-reciclaveis.jpg" alt="Fardos de plástico PET prensados para reciclagem" loading="lazy"><div class="in"><small>Reciclagem</small><h3>Enfardamento e comercialização</h3><p>Prensagem, armazenamento e destinação dos recicláveis ao mercado.</p></div></a>
 <a class="rv" href="#contato"><img src="img/usina-energia-fosso.jpg" alt="Fosso de recepção de resíduos de usina de recuperação energética no Reino Unido" loading="lazy"><div class="in"><small>Recuperação energética</small><h3>Resíduo que vira energia</h3><p>Estudos e estruturação de projetos de aproveitamento energético do rejeito.</p></div></a>
 <a class="rv" href="#contato"><img src="img/varredeira-lavagem.jpg" alt="Varredeira mecanizada e agente de limpeza com lavadora de alta pressão" loading="lazy"><div class="in"><small>Limpeza urbana</small><h3>Varrição e lavagem mecanizadas</h3><p>Varredeiras, lavadoras e roteirização para vias de alto fluxo.</p></div></a>

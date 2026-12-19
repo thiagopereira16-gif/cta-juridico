@@ -70,8 +70,26 @@ Observações:
 
 | Arquivo | Vídeo | Autor | Uso |
 |---|---|---|---|
-| video/coleta-aerea.mp4 / .webm | pexels.com/video/30937832 (vista aérea de caminhão de coleta) | K | primeiro quadro do hero (pôster: img/poster-coleta.jpg) |
 | video/triagem-esteira.mp4 / .webm | pexels.com/video/29702573 (esteira de processamento de resíduos, vista aérea) | K | fundo da seção Inovação (pôster: usina-energia-fosso.jpg) |
 
 - O vídeo 10170423 foi descartado porque mostra marca de operadora estrangeira e texto em croata.
 - Quem ativa a redução de movimento no sistema vê apenas as fotos, sem vídeo nem zoom.
+- O vídeo 30937832 (coleta aérea, autor K) foi retirado do hero na rodada de enfoque em usinas de triagem.
+
+Rodada de enfoque em usinas de triagem (seção #triagem, hero e slides 4 e 5 da apresentação). Todos os itens são do Pexels, sob a licença Pexels:
+
+| Arquivo | Origem | Autor | Uso |
+|---|---|---|---|
+| video/usina-aerea.* e img/triagem-galpao.jpg | pexels.com/video/32268488 | Usman AbdulrasheedGambo | vídeo de base do hero; slide 5 |
+| video/esteira-elevatoria.* e img/triagem-esteira-elevatoria.jpg | pexels.com/video/14210989 | Emre Vonal | topo da seção #triagem; slide 2 do hero; etapa 02; slide 4 |
+| video/linha-cabine.* e img/triagem-cabine.jpg | pexels.com/video/3192259 | Pressmaster | mural de vídeos; etapa 04; slide 5 |
+| video/linha-pet.* e img/triagem-pet.jpg | pexels.com/video/3196563 | Pressmaster | mural de vídeos; slide 5 |
+| video/linha-esteira.* e img/triagem-esteira-verde.jpg | pexels.com/video/18093657 | Fábio Reis de Abreu (Portuga) | mural de vídeos; slide 5 (topo recortado para eliminar logotipos de camisetas) |
+| video/linha-aerea.* e img/triagem-esteira-aerea.jpg | pexels.com/video/29702561 | [CONFERIR autor; mesma série de 29702573] | mural de vídeos; slide 5 |
+| img/triagem-prensa.jpg | pexels.com/video/32268487 | Usman AbdulrasheedGambo | etapa 05; slide 4 |
+| img/triagem-expedicao.jpg | pexels.com/video/32245112 | Usman AbdulrasheedGambo | slide 4 do hero; etapa 06; slide 4 |
+| img/triagem-maos.jpg | pexels.com/video/3195440 | Pressmaster | reserva, sem uso |
+| img/triagem-linha-galpao.jpg | pexels.com/photo/36751336 | cpkhanal (Butwal, Nepal) | etapa 03; bloco de equipamentos; slide 4 |
+| img/triagem-linha-operadores.jpg | pexels.com/photo/36751333 | cpkhanal (Butwal, Nepal) | reserva, sem uso |
+
+- O vídeo 18093468 foi descartado por exibir logotipo legível ("Reciclar").

@@ -41,3 +41,29 @@ Nenhuma marca, foto, texto ou layout foi copiado; apenas padrões gerais de comp
 Observação: as fotos de frota e de obras são ilustrativas. Não podem ser apresentadas como frota própria ou obra executada pela Urbanex (site e apresentação trazem o aviso correspondente). Algumas mostram marcas de fabricantes (Shacman, Volvo, Caterpillar, Hyundai); se houver incômodo, substituir ou desfocar antes da publicação.
 
 As imagens foram obtidas por captura da página da foto (resolução de cerca de 1.535 px de largura). Para a publicação definitiva, baixar os originais em alta resolução pelo botão "Free download" da Pexels e substituir os arquivos de mesmo nome em site/img/.
+
+## Inovação, triagem e recuperação energética (incluídas em 19/12/2026)
+
+Pexels (licença Pexels):
+
+| Arquivo | Foto | Autor | Local |
+|---|---|---|---|
+| usina-energia-porto.jpg | pexels.com/photo/38254345 | Tamara G.P | Amager Bakke (CopenHill), Copenhague, Dinamarca |
+| usina-energia-cidade.jpg | pexels.com/photo/18947202 | Eddson Lens | Amager Bakke (CopenHill), Copenhague, Dinamarca |
+| fardos-reciclaveis.jpg | pexels.com/photo/14370990 | Gaurav Ranjitkar | fardos de PET |
+| sucata-garra.jpg (reserva) | pexels.com/photo/36397852 | Willians Huerta | pátio de sucata |
+| varredeira-lavagem.jpg | pexels.com/photo/38682984 | Christian Palau | varrição e lavagem mecanizadas |
+
+Unsplash (Unsplash License: uso comercial gratuito, atribuição não obrigatória):
+
+| Arquivo | Foto | Autor | Local |
+|---|---|---|---|
+| usina-energia-fosso.jpg | unsplash.com/photos/30OuFAgqnFs | Rose Galloway Green | fosso de usina de recuperação energética, Ferrybridge, Reino Unido |
+| triagem-alemanha.jpg | unsplash.com/photos/HOdW9BrYdeo | Nathan Cima | galpão de resíduos, Alemanha |
+| varredeira-noturna.jpg | unsplash.com/photos/flpzsh65PZs | Josh Grimmett | varredeira em operação noturna, Austrália |
+
+Observações:
+- Amager Bakke e Ferrybridge são instalações reais de terceiros. O site e a apresentação as tratam como referência internacional, com aviso expresso de que não são instalações da Urbanex. Não usar essas fotos em material que sugira autoria, operação ou participação da Urbanex nesses empreendimentos.
+- Marcas visíveis: Caterpillar (triagem-alemanha) e Bucher (varredeira-noturna).
+- Descartadas por texto estrangeiro, logotipo de empresa operadora identificável ou baixa qualidade: fotos 39839876, 10181099, 29693630 e 23436744 (Pexels); kIY2punnbZM, LZEHepm5yp8, I4703i3jUZ4, VfDAFJEkeUs, LReG2WMrTc0, LYaghnhKt5s e RiQk4l1rCK8 (Unsplash).
+- Vídeo de fundo: o site já tem o ponto de inserção comentado no hero (video/hero.mp4). Os servidores de vídeo dos bancos de imagens estão bloqueados neste ambiente. Até que sejam liberados, o efeito de movimento é obtido com zoom lento (Ken Burns) sobre as fotos.

@@ -31,13 +31,15 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 
 /* hero com fotos em transição */
 .hero{position:relative;height:min(88vh,760px);min-height:560px;overflow:hidden;color:#fff;background:var(--pri2)}
-.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);animation:fade 30s infinite}
+.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);animation:fade 36s infinite}
 .hero .s1{background-image:url(img/cidade-por-do-sol.jpg);animation-delay:0s}
-.hero .s2{background-image:url(img/obra-ponte-aerea.jpg);animation-delay:6s}
-.hero .s3{background-image:url(img/caminhao-cacamba.jpg);animation-delay:12s}
-.hero .s4{background-image:url(img/varricao.jpg);animation-delay:18s}
-.hero .s5{background-image:url(img/obra-rodovia.jpg);animation-delay:24s}
-@keyframes fade{0%{opacity:0;transform:scale(1.08)}4%{opacity:1}20%{opacity:1}25%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.hero .s2{background-image:url(img/usina-energia-porto.jpg);animation-delay:6s}
+.hero .s3{background-image:url(img/obra-ponte-aerea.jpg);animation-delay:12s}
+.hero .s4{background-image:url(img/varredeira-noturna.jpg);background-position:62% 40%;animation-delay:18s}
+.hero .s5{background-image:url(img/triagem-alemanha.jpg);animation-delay:24s}
+.hero .s6{background-image:url(img/obra-rodovia.jpg);animation-delay:30s}
+@keyframes fade{0%{opacity:0;transform:scale(1.1)}3%{opacity:1}16.7%{opacity:1}20.5%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,58,70,.94) 0%,rgba(11,58,70,.78) 38%,rgba(11,58,70,.25) 70%,rgba(11,58,70,.1) 100%)}
 .hero .diag{position:absolute;right:-6%;top:0;height:100%;width:34%;background:linear-gradient(160deg,rgba(42,157,143,.55),rgba(42,157,143,0));clip-path:polygon(38% 0,100% 0,100% 100%,0 100%)}
 .hero .diag2{position:absolute;right:22%;bottom:0;width:6px;height:46%;background:var(--ac);transform:skewX(-18deg);opacity:.9}
@@ -46,9 +48,9 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 .hero h1 b{font-weight:800;display:block}.hero p{font-size:19px;max-width:560px;color:#dbe9ec;margin-bottom:36px}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .dots{position:absolute;bottom:34px;left:28px;display:flex;gap:10px}.dots i{width:42px;height:3px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
-.dots i:after{content:"";position:absolute;inset:0;background:var(--ac);transform:translateX(-100%);animation:bar 30s infinite linear}
-.dots i:nth-child(2):after{animation-delay:6s}.dots i:nth-child(3):after{animation-delay:12s}.dots i:nth-child(4):after{animation-delay:18s}.dots i:nth-child(5):after{animation-delay:24s}
-@keyframes bar{0%{transform:translateX(-100%)}20%{transform:translateX(0)}20.01%,100%{transform:translateX(100%)}}
+.dots i:after{content:"";position:absolute;inset:0;background:var(--ac);transform:translateX(-100%);animation:bar 36s infinite linear}
+.dots i:nth-child(2):after{animation-delay:6s}.dots i:nth-child(3):after{animation-delay:12s}.dots i:nth-child(4):after{animation-delay:18s}.dots i:nth-child(5):after{animation-delay:24s}.dots i:nth-child(6):after{animation-delay:30s}
+@keyframes bar{0%{transform:translateX(-100%)}16.66%{transform:translateX(0)}16.67%,100%{transform:translateX(100%)}}
 .scroll{position:absolute;right:28px;bottom:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#cfe0e3;writing-mode:vertical-rl}
 
 /* números */
@@ -123,9 +125,26 @@ nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;back
 .line svg{width:100%;height:150px;margin-top:14px}.line path.l{fill:none;stroke:var(--pri);stroke-width:3;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2s}
 .vis .line path.l{stroke-dashoffset:0}.line path.a{fill:url(#ga);opacity:0;transition:opacity 1.6s .6s}.vis .line path.a{opacity:1}
 .aviso{font-size:12.5px;color:var(--sub);margin-top:16px}
+/* inovação e economia circular: fundo fotográfico com zoom lento (efeito de vídeo) */
+.ino{position:relative;color:#fff;overflow:hidden;background:var(--pri2);padding:120px 0 110px}
+.ino .bg{position:absolute;inset:-4%;background:url(img/usina-energia-fosso.jpg) center/cover;animation:kb 26s ease-in-out infinite alternate}
+.ino:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(11,58,70,.95) 0%,rgba(11,58,70,.86) 46%,rgba(11,58,70,.55) 100%)}
+@keyframes kb{0%{transform:scale(1) translate(0,0)}100%{transform:scale(1.14) translate(-2%,-1.5%)}}
+.ino .wrap{position:relative;z-index:2}.ino h2{color:#fff;font-weight:300}.ino h2 b{font-weight:800}.ino .kick{color:var(--ac)}.ino .lead{color:#d2e3e6}
+.ino-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ino-cards a{position:relative;display:block;height:360px;border-radius:6px;overflow:hidden;background:#0b3a46;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.ino-cards img{width:100%;height:100%;object-fit:cover;transition:transform 1s}.ino-cards a:hover img{transform:scale(1.07)}
+.ino-cards .in{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 22px;background:linear-gradient(180deg,rgba(11,58,70,0),rgba(11,58,70,.96) 55%)}
+.ino-cards small{display:block;color:var(--ac);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.ino-cards h3{font-size:19px;line-height:1.2;margin-bottom:6px}.ino-cards p{font-size:13.5px;color:#cfe0e3;line-height:1.5}
+.ref{display:grid;grid-template-columns:1.25fr 1fr;gap:0;margin-top:46px;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.ref .ph{min-height:330px;background:url(img/usina-energia-cidade.jpg) center/cover}
+.ref .tx{padding:40px 44px}.ref h3{font-size:24px;line-height:1.2;margin-bottom:12px}.ref p{color:#cfe0e3;font-size:15.5px;margin-bottom:18px}
+.ref ul{list-style:none;display:grid;gap:10px}.ref li{padding-left:18px;position:relative;font-size:14.5px}.ref li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--ac);transform:rotate(45deg)}
+.ino .aviso{color:#9fbcc2}
 
 /* setor público */
-.pub{background:linear-gradient(120deg,var(--pri2),var(--pri) 60%,#13606f);color:#fff;position:relative;overflow:hidden}
+.pub{background:linear-gradient(120deg,rgba(11,58,70,.95),rgba(15,76,92,.86) 60%,rgba(19,96,111,.7)),url(img/usina-energia-porto.jpg) center/cover fixed;color:#fff;position:relative;overflow:hidden}
 .pub:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border:60px solid rgba(233,196,106,.12);border-radius:50%}
 .pub h2{color:#fff}.pub .lead{color:#cfe0e3;margin-bottom:0}
 .pub ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -170,22 +189,26 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 .hero .diag,.hero .diag2,.scroll{display:none}.hero .shade{background:linear-gradient(180deg,rgba(11,58,70,.7),rgba(11,58,70,.92))}.cons{background-attachment:scroll}.area p{max-height:none}}
 @media(max-width:600px){section{padding:76px 0}.areas,.grid,.cgrid,.pub ul,form{grid-template-columns:1fr}.area{height:340px}
 .hero .ctas .btn{width:100%;justify-content:center}.photo .tag{right:8px}}
+@media(max-width:1040px){.ino-cards{grid-template-columns:repeat(2,1fr)}.ref{grid-template-columns:1fr}.ref .ph{min-height:240px}}
+@media(max-width:600px){.ino{padding:84px 0}.ino-cards{grid-template-columns:1fr}.ino-cards a{height:300px}.ref .tx{padding:28px 24px}.cons,.pub{background-attachment:scroll}}
+@media(prefers-reduced-motion:reduce){.ino .bg,.hero .slide{animation:none}.hero .s1{opacity:1}}
 </style></head>
 <body>
 <div class="util"><div class="wrap"><span class="l">Engenharia e soluções urbanas para o setor público e a iniciativa privada</span>
 <div class="r"><a href="#contato">Trabalhe conosco</a><a href="#integridade">Canal de integridade</a><a href="#contato">Ouvidoria</a><a href="#">PT | EN</a></div></div></div>
 <header><div class="wrap"><a href="#"><img src="logo.png" alt="Urbanex Engenharia e Soluções Urbanas"></a>
-<nav><a href="#empresa">A Urbanex</a><a href="#areas">Áreas de atuação</a><a href="#consultoria">Consultoria</a><a href="#setor-publico">Setor público</a><a href="#contato">Contato</a></nav>
+<nav><a href="#empresa">A Urbanex</a><a href="#areas">Áreas de atuação</a><a href="#inovacao">Inovação</a><a href="#consultoria">Consultoria</a><a href="#setor-publico">Setor público</a><a href="#contato">Contato</a></nav>
 <a class="btn" href="#contato">Solicitar proposta</a></div></header>
 
 <section class="hero" style="padding:0">
-<div class="slide s1"></div><div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div>
+<div class="slide s1"></div><div class="slide s2"></div><div class="slide s3"></div><div class="slide s4"></div><div class="slide s5"></div><div class="slide s6"></div>
+<!-- Vídeo de fundo opcional: inserir aqui <video autoplay muted loop playsinline poster="img/cidade-por-do-sol.jpg"><source src="video/hero.mp4" type="video/mp4"></video> quando houver arquivo licenciado. -->
 <div class="shade"></div><div class="diag"></div><div class="diag2"></div>
 <div class="wrap"><div class="kick">Engenharia e soluções urbanas</div>
 <h1>Cidades inteligentes. <b>Soluções reais.</b></h1>
 <p>Limpeza urbana, gestão de resíduos, infraestrutura, engenharia e consultoria empresarial em uma só empresa, para prefeituras, governos e empresas.</p>
 <div class="ctas"><a class="btn ac" href="#areas">Conheça as áreas de atuação <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#contato">Fale conosco</a></div>
-<div class="dots"><i></i><i></i><i></i><i></i><i></i></div></div><div class="scroll">Role para conhecer</div></section>
+<div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="scroll">Role para conhecer</div></section>
 
 <div class="nums"><div class="wrap"><div class="box">
 <div><b>4</b><span>áreas de atuação integradas</span></div><div><b>3</b><span>esferas de governo atendidas</span></div>
@@ -239,6 +262,23 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <p class="aviso">Imagens ilustrativas de banco de imagens licenciado (Pexels). Não retratam frota própria nem obras executadas pela Urbanex.</p>
 </div></section>
 
+<section id="inovacao" class="ino"><div class="bg"></div><div class="wrap">
+<div class="kick">Inovação e economia circular</div>
+<h2>Do resíduo ao recurso: <b>triagem, reciclagem e energia.</b></h2>
+<p class="lead">As cidades de referência na Europa tratam o resíduo como insumo: triagem mecanizada, reciclagem em escala e recuperação energética do rejeito. É esse padrão que a Urbanex leva ao planejamento, à estruturação de projetos e à operação no Brasil.</p>
+<div class="ino-cards">
+<a class="rv" href="#contato"><img src="img/triagem-alemanha.jpg" alt="Equipamento manipulador em galpão de triagem de resíduos na Alemanha" loading="lazy"><div class="in"><small>Triagem mecanizada</small><h3>Centrais de triagem</h3><p>Recepção, separação e manejo mecanizado de recicláveis e rejeitos.</p></div></a>
+<a class="rv" href="#contato"><img src="img/fardos-reciclaveis.jpg" alt="Fardos de plástico PET prensados para reciclagem" loading="lazy"><div class="in"><small>Reciclagem</small><h3>Enfardamento e comercialização</h3><p>Prensagem, armazenamento e destinação dos recicláveis ao mercado.</p></div></a>
+<a class="rv" href="#contato"><img src="img/usina-energia-fosso.jpg" alt="Fosso de recepção de resíduos de usina de recuperação energética no Reino Unido" loading="lazy"><div class="in"><small>Recuperação energética</small><h3>Resíduo que vira energia</h3><p>Estudos e estruturação de projetos de aproveitamento energético do rejeito.</p></div></a>
+<a class="rv" href="#contato"><img src="img/varredeira-lavagem.jpg" alt="Varredeira mecanizada e agente de limpeza com lavadora de alta pressão" loading="lazy"><div class="in"><small>Limpeza urbana</small><h3>Varrição e lavagem mecanizadas</h3><p>Varredeiras, lavadoras e roteirização para vias de alto fluxo.</p></div></a>
+</div>
+<div class="ref rv"><div class="ph" role="img" aria-label="Usina de recuperação energética integrada à paisagem urbana de Copenhague"></div>
+<div class="tx"><small style="color:var(--ac);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700">Referência internacional</small>
+<h3>Usinas integradas à cidade, com energia e calor para a população.</h3>
+<p>Na Dinamarca, no Reino Unido e na Alemanha, plantas modernas de triagem e de recuperação energética operam dentro da malha urbana, com controle ambiental rigoroso e transparência de indicadores.</p>
+<ul><li>Coleta seletiva e triagem com alto índice de aproveitamento</li><li>Rejeito destinado à geração de energia, reduzindo o aterro</li><li>Monitoramento contínuo de emissões e de desempenho</li></ul></div></div>
+<p class="aviso">Imagens ilustrativas de bancos de imagens licenciados (Pexels e Unsplash), que retratam instalações de terceiros na Europa. Não retratam instalações, frota ou obras da Urbanex.</p>
+</div></section>
 <section id="consultoria" class="cons"><div class="wrap">
 <div class="kick">Consultoria empresarial</div><h2>Inteligência de gestão para quem opera e para quem contrata.</h2>
 <p class="lead">Experiência de campo convertida em método: estruturamos operações, custos e contratos para empresas do setor de serviços urbanos e apoiamos a gestão pública com estudos técnicos e indicadores.</p>
@@ -303,7 +343,7 @@ footer img{height:44px;margin-bottom:14px}.copy{border-top:1px solid rgba(255,25
 <div><h4>Empresa</h4><a href="#empresa">A Urbanex</a><a href="#integridade">Integridade</a><a href="#contato">Trabalhe conosco</a></div>
 <div><h4>Áreas de atuação</h4><a href="#areas">Limpeza urbana e resíduos</a><a href="#areas">Infraestrutura e pavimentação</a><a href="#areas">Engenharia e obras</a><a href="#consultoria">Consultoria empresarial</a></div>
 <div><h4>Atendimento</h4><a href="#contato">Solicitar proposta</a><a href="#integridade">Canal de integridade</a><a href="#contato">Ouvidoria</a></div></div>
-<div class="copy"><span>Urbanex Engenharia e Soluções Urbanas  |  CNPJ [PREENCHER]</span><span>Imagens: Pexels (licença Pexels)</span><span>Urbanex. O futuro urbano, hoje.</span></div></div></footer>
+<div class="copy"><span>Urbanex Engenharia e Soluções Urbanas  |  CNPJ [PREENCHER]</span><span>Imagens: Pexels e Unsplash (licenças respectivas)</span><span>Urbanex. O futuro urbano, hoje.</span></div></div></footer>
 <script>
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{threshold:.18});
 document.querySelectorAll('.rv,#dash').forEach(function(el){io.observe(el)});

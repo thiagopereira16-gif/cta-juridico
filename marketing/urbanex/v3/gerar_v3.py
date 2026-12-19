@@ -1,5 +1,5 @@
 """Urbanex v3: apresentação com fotos de fundo (padrão Novonor/Solví/SUMA), consultoria empresarial e painel de indicadores.
-Fotos: Pexels (licença Pexels, uso comercial gratuito), em site/img/."""
+Fotos: Pexels e Unsplash (licenças Pexels e Unsplash, uso comercial gratuito), em site/img/."""
 import os, sys, math
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(B, "..", "opcoes"))
@@ -126,7 +126,19 @@ for i, (n, tg, cp) in enumerate([("obra-rodovia", "Rodovias", "Viadutos e acesso
 d = ImageDraw.Draw(im); d.text((120, 944), AVISO, font=font("Inter-Regular.otf", 19), fill=(200, 218, 222))
 sl.append(im)
 
-# 7 consultoria empresarial: foto ao fundo
+# 7 inovação e economia circular: usina de recuperação energética ao fundo
+AVISO2 = "Imagens ilustrativas (Pexels e Unsplash) de instalações de terceiros na Europa. Não retratam instalações, frota ou obras da Urbanex."
+im = foto("usina-energia-porto", W, H, .5, .45); im.alpha_composite(grad(W, H, PRI2, 252, 60)); im.alpha_composite(grad(W, H, PRI2, 0, 200, True)); d = ImageDraw.Draw(im)
+kick(d, 120, 100, "Inovação e economia circular", AC); y = titulo(d, 120, 155, "Do resíduo ao recurso: triagem, reciclagem e energia.", 1050, BR, 60)
+texto(d, 120, y + 12, "O padrão das cidades de referência na Europa, levado ao planejamento, à estruturação de projetos e à operação no Brasil.", 980, (214, 230, 233), 28)
+cw = (W - 240 - 3 * 28) // 4
+for i, (n, tg, cp, fx) in enumerate([("triagem-alemanha", "Triagem mecanizada", "Centrais de triagem", .5), ("fardos-reciclaveis", "Reciclagem", "Enfardamento", .5),
+                                     ("usina-energia-fosso", "Recuperação energética", "Resíduo em energia", .5), ("varredeira-noturna", "Limpeza urbana", "Varrição mecanizada", .6)]):
+    cartao(im, n, 120 + i * (cw + 28), 560, cw, 350, tg, cp, fx, .5)
+d = ImageDraw.Draw(im); d.text((120, 944), AVISO2, font=font("Inter-Regular.otf", 19), fill=(200, 218, 222))
+sl.append(im)
+
+# 8 consultoria empresarial: foto ao fundo
 im = foto("consultoria", W, H, .5, .5); im.alpha_composite(grad(W, H, PRI2, 250, 175)); d = ImageDraw.Draw(im)
 kick(d, 120, 100, "Consultoria empresarial", AC); titulo(d, 120, 150, "Inteligência de gestão para quem opera e para quem contrata.", 1680, BR, 54)
 cs = [("Estruturação de operações", "Equipes, frota, rotas e turnos dimensionados."), ("Custos e formação de preços", "Planilhas, BDI e viabilidade econômico-financeira."),
@@ -202,11 +214,11 @@ im.alpha_composite(logo(o, 640, branco=True), (120, 150))
 d.text((120, 420), "Urbanex.", font=font("Inter-Light.otf", 84), fill=BR); d.text((120 + d.textlength("Urbanex. ", font=font("Inter-Light.otf", 84)), 420), "O futuro urbano, hoje.", font=font("Inter-Bold.otf", 84), fill=BR)
 for i, t in enumerate(["Thiago Nunes Pereira  |  Diretor Comercial", "+55 (77) [PREENCHER]", "[PREENCHER]@urbanex.com.br  |  www.urbanex.com.br", "Vitória da Conquista – BA  |  Brasil"]):
     d.text((120, 590 + i * 62), t, font=font("Inter-SemiBold.otf" if i == 0 else "Inter-Medium.otf", 34), fill=AC if i == 0 else (225, 236, 238))
-d.text((W - 120, 1030), "Imagens: Pexels", font=font("Inter-Regular.otf", 18), fill=(190, 210, 214), anchor="ra")
+d.text((W - 120, 1030), "Imagens: Pexels e Unsplash", font=font("Inter-Regular.otf", 18), fill=(190, 210, 214), anchor="ra")
 sl.append(im)
 
 for n, s in enumerate(sl, 1):
-    if 1 < n < len(sl): rodape(s, n, escuro=(n in (6, 7)), x0=940 if n == 2 else 120, x1=1000 if n == 9 else W - 120)
+    if 1 < n < len(sl): rodape(s, n, escuro=(n in (6, 7, 8)), x0=940 if n == 2 else 120, x1=1000 if n == 10 else W - 120)
 A = os.path.join(B, "apresentacao"); os.makedirs(A, exist_ok=True); rgb = [s.convert("RGB") for s in sl]
 rgb[0].save(f"{A}/urbanex-apresentacao-v3.pdf", save_all=True, append_images=rgb[1:], resolution=150)
 from pptx import Presentation

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urbanex Engenharia e Soluções Urbanas</title>
+<meta name="description" content="Urbanex: limpeza urbana, coleta e gestão de resíduos, pavimentação, drenagem, consultoria e cidade inteligente para prefeituras, estados, União e empresas.">
+<link rel="icon" href="simbolo.png">
+<style>
+:root{--navy:#071022;--deep:#0c1c38;--cyan:#00d4ff;--lime:#3dffb0;--grey:#96a8c4;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--navy);color:var(--w);line-height:1.6;
+ background-image:linear-gradient(rgba(0,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.05) 1px,transparent 1px);background-size:56px 56px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(7,16,34,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,212,255,.15)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+header img{height:40px}
+nav a{margin-left:28px;color:var(--grey);font-weight:500;font-size:15px}
+nav a:hover{color:var(--cyan)}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;background:linear-gradient(90deg,var(--cyan),var(--lime));color:var(--navy);box-shadow:0 0 30px rgba(0,212,255,.35)}
+.btn.out{background:transparent;color:var(--w);border:1px solid var(--cyan);box-shadow:none}
+.hero{position:relative;padding:120px 0 100px;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-200px;top:-200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(var(--cyan),transparent 65%);opacity:.18}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.tag{color:var(--cyan);font-weight:600;letter-spacing:.12em;font-size:13px;text-transform:uppercase}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.08;margin:16px 0 22px}
+h1 span{background:linear-gradient(90deg,var(--cyan),var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--grey);font-size:19px;max-width:560px;margin-bottom:34px}
+.hero .acts a{margin-right:14px}
+.hero img.sym{width:100%;max-width:420px;filter:drop-shadow(0 0 40px rgba(0,212,255,.45));animation:f 6s ease-in-out infinite}
+@keyframes f{50%{transform:translateY(-14px)}}
+section{padding:90px 0}
+h2{font-size:clamp(30px,3.6vw,44px);margin:12px 0 18px}
+.lead{color:var(--grey);max-width:720px;margin-bottom:46px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:rgba(12,28,56,.85);border:1px solid rgba(0,212,255,.22);border-radius:20px;padding:28px;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:var(--lime);box-shadow:0 10px 40px rgba(61,255,176,.12)}
+.card b{display:block;color:var(--lime);font-size:14px;margin-bottom:12px}
+.card h3{font-size:20px;margin-bottom:10px}
+.card p{color:var(--grey);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:s}
+.steps div{border-top:2px solid var(--cyan);padding-top:18px}
+.steps div:before{counter-increment:s;content:"0" counter(s);color:var(--lime);font-weight:800;font-size:28px;display:block}
+.steps h3{font-size:18px;margin:6px 0}.steps p{color:var(--grey);font-size:14px}
+.band{background:linear-gradient(90deg,rgba(0,212,255,.12),rgba(61,255,176,.10));border-top:1px solid rgba(0,212,255,.2);border-bottom:1px solid rgba(0,212,255,.2)}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.band h2{margin:0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px}
+input,select,textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(0,212,255,.3);background:var(--deep);color:var(--w);font:inherit}
+textarea{grid-column:1/-1;min-height:120px}
+form .btn{grid-column:1/-1;border:0;cursor:pointer;font-size:16px}
+footer{padding:40px 0;color:var(--grey);font-size:14px;border-top:1px solid rgba(0,212,255,.15)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+footer img{height:34px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero img.sym{max-width:240px}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}nav{display:none}form{grid-template-columns:1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="#"><img src="logo.png" alt="Urbanex Engenharia e Soluções Urbanas"></a>
+<nav><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#clientes">Para quem</a><a href="#metodo">Método</a><a href="#contato">Contato</a></nav></div></header>
+
+<section class="hero"><div class="wrap">
+<div><div class="tag">Engenharia e soluções urbanas</div>
+<h1>Engenharia que move <span>o futuro das cidades.</span></h1>
+<p>Limpeza urbana, gestão de resíduos, infraestrutura e tecnologia de gestão em uma só empresa. Para prefeituras, estados, União, consórcios públicos e empresas privadas.</p>
+<div class="acts"><a class="btn" href="#contato">Solicitar proposta</a><a class="btn out" href="#servicos">Conhecer serviços</a></div></div>
+<div style="text-align:center"><img class="sym" src="simbolo.png" alt=""></div>
+</div></section>
+
+<section id="servicos"><div class="wrap">
+<div class="tag">Serviços</div><h2>Da operação de campo à cidade inteligente.</h2>
+<p class="lead">Soluções integradas e dimensionadas para cada contrato, com equipe técnica, frota e indicadores de desempenho.</p>
+<div class="grid">
+<div class="card"><b>01</b><h3>Limpeza urbana</h3><p>Varrição, capina, roçagem, lavagem de vias, pintura de meio-fio e mutirões de limpeza.</p></div>
+<div class="card"><b>02</b><h3>Coleta de resíduos</h3><p>Coleta domiciliar, seletiva, de volumosos e de entulho, com rotas otimizadas.</p></div>
+<div class="card"><b>03</b><h3>Gestão de resíduos sólidos</h3><p>Transbordo, triagem, compostagem, destinação final e apoio a planos de gestão.</p></div>
+<div class="card"><b>04</b><h3>Áreas verdes e manutenção</h3><p>Praças, parques, canteiros, podas e conservação de espaços públicos.</p></div>
+<div class="card"><b>05</b><h3>Pavimentação e vias</h3><p>Pavimentação, recapeamento, manutenção viária e sinalização.</p></div>
+<div class="card"><b>06</b><h3>Terraplenagem e drenagem</h3><p>Movimentação de terra, drenagem urbana, galerias e obras de saneamento.</p></div>
+<div class="card"><b>07</b><h3>Consultoria e planejamento</h3><p>Estudos técnicos, diagnósticos, modelagem de serviços e gestão de contratos.</p></div>
+<div class="card"><b>08</b><h3>Cidade inteligente</h3><p>Monitoramento de frota por GPS, painéis de indicadores e fiscalização digital.</p></div>
+</div></div></section>
+
+<section id="diferenciais" class="band"><div class="wrap">
+<h2>Gestão por indicadores. Tecnologia embarcada.<br>Conformidade total.</h2>
+<a class="btn" href="#contato">Falar com a Urbanex</a></div></section>
+
+<section id="clientes"><div class="wrap">
+<div class="tag">Para quem</div><h2>Do município ao mercado global.</h2>
+<p class="lead">Operação alinhada à Lei 14.133/2021, à Política Nacional de Resíduos Sólidos e às normas ambientais e de segurança do trabalho.</p>
+<div class="grid">
+<div class="card"><b>Setor público</b><h3>Prefeituras</h3><p>Limpeza, coleta, manutenção e obras urbanas.</p></div>
+<div class="card"><b>Setor público</b><h3>Estados e União</h3><p>Infraestrutura, saneamento e apoio técnico a programas públicos.</p></div>
+<div class="card"><b>Setor público</b><h3>Consórcios públicos</h3><p>Soluções regionais de resíduos e serviços compartilhados.</p></div>
+<div class="card"><b>Setor privado</b><h3>Empresas</h3><p>Loteamentos, indústrias, condomínios e grandes empreendimentos.</p></div>
+</div></div></section>
+
+<section id="metodo"><div class="wrap">
+<div class="tag">Método</div><h2>Como trabalhamos.</h2><p class="lead">Cinco etapas, com metas e relatórios em cada uma.</p>
+<div class="steps">
+<div><h3>Diagnóstico</h3><p>Levantamento em campo e dados.</p></div>
+<div><h3>Planejamento</h3><p>Dimensionamento e cronograma.</p></div>
+<div><h3>Mobilização</h3><p>Equipe, frota e segurança.</p></div>
+<div><h3>Execução</h3><p>Operação com metas diárias.</p></div>
+<div><h3>Medição</h3><p>Indicadores e relatórios ao contratante.</p></div>
+</div></div></section>
+
+<section id="contato"><div class="wrap">
+<div class="tag">Contato</div><h2>Vamos construir a cidade do futuro juntos.</h2>
+<p class="lead">Envie sua demanda. Retornamos com diagnóstico preliminar e proposta.</p>
+<form onsubmit="event.preventDefault();var f=this,t='Olá, Urbanex! Sou '+f.nome.value+' ('+f.org.value+'). Interesse: '+f.serv.value+'. '+f.msg.value;window.open('https://wa.me/55[PREENCHER]?text='+encodeURIComponent(t))">
+<input name="nome" placeholder="Nome" required><input name="org" placeholder="Prefeitura, órgão ou empresa" required>
+<select name="serv"><option>Limpeza urbana</option><option>Coleta de resíduos</option><option>Gestão de resíduos sólidos</option><option>Áreas verdes e manutenção</option><option>Pavimentação e vias</option><option>Terraplenagem e drenagem</option><option>Consultoria e planejamento</option><option>Cidade inteligente</option></select>
+<input name="cidade" placeholder="Cidade / UF">
+<textarea name="msg" placeholder="Descreva a necessidade"></textarea>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button></form>
+</div></section>
+
+<footer><div class="wrap"><img src="logo.png" alt="Urbanex"><span>Urbanex Engenharia e Soluções Urbanas  |  CNPJ [PREENCHER]  |  Vitória da Conquista – BA, Brasil</span></div></footer>
+</body></html>
